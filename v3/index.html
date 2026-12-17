@@ -203,10 +203,20 @@ const $=id=>document.getElementById(id);
 const semAcento=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const f={ordem:'melhores',cat:'Todas',loja:'',data:'',busca:''};
 let ofertas=[];
-// Votos: por enquanto ficam só neste aparelho. Quando o lugar dos votos estiver pronto,
-// enviar(id, v) manda pro servidor e as contagens entram em o.votos.
+// Votos ficam no Supabase (projeto buscador-de-ofertas). A chave abaixo é a pública
+// (publishable): só deixa chamar votar() e contagens(); a tabela fica fechada.
+const SB='https://ucujbgkwzuednwfzhvbg.supabase.co',SBK='sb_publishable_MeKSVlQtUgXMzCJLf5g_fw_h4VbdPKx';
+const rpc=(fn,corpo)=>fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json'},body:JSON.stringify(corpo||{})});
 let meus={};try{meus=JSON.parse(localStorage.getItem('votos')||'{}')}catch(e){}
-function enviar(id,v){meus[id]=v;try{localStorage.setItem('votos',JSON.stringify(meus))}catch(e){}}
+let aparelho='';try{aparelho=localStorage.getItem('aparelho')||'';if(!aparelho){aparelho=crypto.randomUUID();localStorage.setItem('aparelho',aparelho)}}catch(e){aparelho=crypto.randomUUID()}
+const campo={1:'compras',2:'naovale','-1':'avisos'};
+function enviar(id,v){
+  const o=ofertas.find(x=>x.id===id),antes=meus[id]||0;
+  if(o){if(antes)o[campo[antes]]=Math.max(0,(o[campo[antes]]||0)-1);if(v)o[campo[v]]=(o[campo[v]]||0)+1;}
+  if(v)meus[id]=v;else delete meus[id];
+  try{localStorage.setItem('votos',JSON.stringify(meus))}catch(e){}
+  rpc('votar',{p_oferta:id,p_aparelho:aparelho,p_voto:v}).catch(()=>{});
+}
 const pct=o=>Math.round((1-o.hoje/o.costume)*100);
 const eco=o=>o.costume-o.hoje;
 const horas=o=>o.desde?(Date.now()-new Date(o.desde))/36e5:999;
@@ -272,7 +282,10 @@ $('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
 $('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
 $('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
 document.addEventListener('click',e=>{const b=e.target.closest('.voto button');if(!b)return;const id=b.parentElement.dataset.id;if(!id)return;const v=+b.dataset.v;enviar(id,meus[id]===v?0:v);desenha();});
-fetch('../ofertas.json',{cache:'no-store'}).then(r=>r.json()).then(monta).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar as ofertas agora. Tente de novo em instantes.</p>';});
+Promise.all([fetch('../ofertas.json',{cache:'no-store'}).then(r=>r.json()),rpc('contagens').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,c])=>{
+  const m={};c.forEach(x=>m[x.oferta_id]=x);
+  (d.ofertas||[]).forEach(o=>{const x=m[o.id];if(x){o.compras=x.compras;o.naovale=x.naovale;o.avisos=x.avisos;}});
+  monta(d);}).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar as ofertas agora. Tente de novo em instantes.</p>';});
 }
 </script>
 </body>
