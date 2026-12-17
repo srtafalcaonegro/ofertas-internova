@@ -103,6 +103,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .destaques .of .img{width:42%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--borda)}
 .destaques .of .por{font-size:26px}
 .destaques .voto span{display:none}
+.intro{margin:26px 0 4px}.intro h1{font:700 clamp(26px,3.4vw,38px)/1.1 'Space Grotesk',sans-serif;margin:0 0 8px}.intro p{margin:0;color:var(--tx2);max-width:680px;font-size:17px}
 .of .quando{font-size:12px;color:var(--tx3)}
 .voto{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;color:var(--tx3)}
 .voto button{display:inline-flex;align-items:center;gap:4px;font:700 13px Manrope,sans-serif;border:1px solid var(--borda);background:#fff;color:var(--tx2);border-radius:999px;padding:6px 10px;min-height:36px;cursor:pointer}
@@ -119,14 +120,14 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
     <a class="logo" href="https://www.internova.com.br/" aria-label="Internova IT Services, site principal"><img src="../logo/internova-logo-branca.svg" alt="Internova IT Services"></a>
     <span class="sep" aria-hidden="true"></span>
     <span class="nome">Buscador de ofertas</span>
-    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></label>
+    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="O que você tá procurando? Ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></label>
     <nav aria-label="Site da Internova"><a href="#como">Como funciona</a></nav>
   </div>
 </header>
 
 <div class="faixa"><div class="box">
-  <span><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><b>Desconto de verdade:</b> comparado com o preço de costume do próprio anúncio</span>
-  <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Só lojas com nota 4,5 ou mais</span>
+  <span><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><b>Desconto conferido no histórico,</b> não no "De:" da loja</span>
+  <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Só loja com nota 4,5 pra cima</span>
   <span id="atualizado"></span>
 </div></div>
 
@@ -154,6 +155,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 </div>
 
 <main class="box">
+  <div class="intro"><h1>Achados que valem o clique.</h1><p>Todo dia a gente vigia o preço de milhares de produtos. Quando um cai de verdade, e não só naquele "De R$ 999 por R$ 499" que todo mundo já conhece, ele aparece aqui.</p></div>
   <section id="blocoDestaques">
     <h2 class="sec">Destaques do dia</h2>
     <div class="destaques" id="destaques"></div>
@@ -161,19 +163,19 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <h2 class="sec" id="tituloLista">Todas as ofertas</h2>
   <div class="info"><span id="contagem"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
-  <p class="aviso">Os produtos são vendidos pelas próprias lojas, não pela Internova. Preço e estoque mudam rápido: confira na loja antes de comprar. Os links são de afiliado, então a Internova pode receber uma comissão da loja, sem custo a mais pra você.</p>
+  <p class="aviso">Quem vende é a loja, não a Internova. Preço muda rápido, então dá uma conferida lá antes de fechar. Os links são de afiliado: se você comprar, a loja paga uma comissãozinha pra gente e você não paga nada a mais por isso.</p>
 </main>
 
 <section class="como" id="como">
   <div class="box">
-    <h2>Como o buscador escolhe uma oferta</h2>
+    <h2>Por que dá pra confiar nessas ofertas</h2>
     <div class="passos">
-      <div><h3>Preço de costume</h3><p>A referência é o preço daquele mesmo anúncio nos dias anteriores, e não o "De:" que a loja mostra.</p></div>
-      <div><h3>Sem preço inflado</h3><p>Se o preço subiu pouco antes da promoção, vale o valor mais antigo, que é o mais baixo.</p></div>
-      <div><h3>Loja bem avaliada</h3><p>Só entram anúncios com nota 4,5 ou mais e muitas vendas. Peça avulsa, refil e usado ficam de fora.</p></div>
-      <div><h3>Você avalia</h3><p>Achou a oferta boa ou ruim? Vote no cartão. As mais bem votadas sobem em Melhores.</p></div>
+      <div><h3>A gente não cai no "De:"</h3><p>Loja adora inflar o preço antigo. Aqui a comparação é com o que aquele mesmo anúncio custou nos dias anteriores.</p></div>
+      <div><h3>Subiu pra descer? Não cola.</h3><p>Se o preço deu uma esticada logo antes da promoção, vale o valor de antes. Truque velho, filtro novo.</p></div>
+      <div><h3>Loja boa ou nada</h3><p>Só entra anúncio com nota 4,5 pra cima e muita venda. Peça avulsa, refil e usado ficam de fora.</p></div>
+      <div><h3>A palavra final é sua</h3><p>Achou boa? Achou furada? Vote no cartão. As mais bem votadas sobem pra Melhores.</p></div>
     </div>
-    <p class="feito">Esse buscador foi feito pela Internova. Quer uma automação assim pro seu negócio? <a href="https://www.internova.com.br/servicos.html">Conheça os serviços</a>.</p>
+    <p class="feito">Curtiu o robô? Foi a Internova que fez. Se o seu negócio precisa de uma automação esperta assim, <a href="https://www.internova.com.br/servicos.html">bora conversar</a>.</p>
   </div>
 </section>
 
@@ -211,9 +213,9 @@ function cartao(o){
   <span class="quando">${esc(quando(o))}</span>
   <div class="precos"><div class="por">${brl(o.hoje)}</div><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div></div>
   <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver na ${esc(o.loja)}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-  <div class="voto" data-id="${esc(o.id||'')}"><span>Boa oferta?</span>
+  <div class="voto" data-id="${esc(o.id||'')}"><span>Vale a pena?</span>
     <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" aria-label="Oferta boa">${ic.sim}Boa</button>
-    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" aria-label="Oferta ruim">${ic.nao}Ruim</button></div>
+    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" aria-label="Oferta furada">${ic.nao}Furada</button></div>
   </div></article>`;
 }
 const ordens={melhores:(a,b)=>nota(b)-nota(a),recentes:(a,b)=>horas(a)-horas(b),desc:(a,b)=>pct(b)-pct(a),menor:(a,b)=>a.hoje-b.hoje};
@@ -228,7 +230,7 @@ function desenha(){
   $('blocoDestaques').hidden=!top.length||ofertas.length<6;
   $('destaques').innerHTML=top.map(cartao).join('');
   $('tituloLista').textContent=f.busca.trim()?`Resultados para "${f.busca.trim()}"`:filtrando?'Ofertas filtradas':'Todas as ofertas';
-  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada encontrado com esses filtros agora. O buscador confere de novo a cada 6 horas.</p>';
+  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada por aqui com esses filtros. O robô dá outra volta a cada 6 horas, então vale voltar mais tarde.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'oferta':'ofertas'}`;
   document.querySelectorAll('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===f.cat));
   document.querySelectorAll('#abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.o===f.ordem));
