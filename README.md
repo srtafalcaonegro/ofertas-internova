@@ -6,7 +6,7 @@ Site estático de ofertas em https://ofertas.internova.com.br (GitHub Pages, ram
 - `ofertas.json`: lista de ofertas. Por enquanto é exemplo; depois será atualizado por um robô.
 - `style.css`, `effects.js`, `favicon.svg`: visual da Internova (cópia do site principal).
 - `CNAME`: domínio do Pages.
-- `robots.txt`: bloqueia o Google até as ofertas estarem ao vivo.
+- `robots.txt` e `sitemap.xml`: liberam a página pro Google.
 
 Nunca coloque chaves, senhas ou tokens neste repositório: ele é público.
 

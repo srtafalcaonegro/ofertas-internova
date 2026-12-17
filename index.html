@@ -3,16 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ofertas de verdade | Internova IT Services</title>
-<meta name="description" content="Produtos com preço bem abaixo do que costumam custar, achados pelo buscador de ofertas da Internova, que acompanha o preço de cada anúncio todo dia.">
+<title>Buscador de ofertas | Internova IT Services</title>
+<meta name="description" content="Buscador de ofertas da Internova: acompanha o preço de produtos da Shopee todos os dias e mostra só o que está bem abaixo do que aquele anúncio costuma custar.">
 <link rel="canonical" href="https://ofertas.internova.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Internova IT Services">
-<meta property="og:title" content="Ofertas de verdade | Internova">
+<meta property="og:title" content="Buscador de ofertas | Internova">
 <meta property="og:description" content="Produtos com preço bem abaixo do que costumam custar. O buscador da Internova confere o histórico de cada anúncio.">
 <meta property="og:url" content="https://ofertas.internova.com.br/">
 <meta property="og:image" content="https://www.internova.com.br/og-internova.png">
-<meta name="robots" content="noindex">
 <link rel="apple-touch-icon" href="logo/internova-icone-512.png">
 <meta name="theme-color" content="#12070d">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -62,7 +61,7 @@
       <a href="https://www.internova.com.br/servicos.html">Serviços</a>
       <a href="https://www.internova.com.br/sites.html">Sites e pacotes</a>
       <a href="https://www.internova.com.br/duvidas.html">Dúvidas</a>
-      <a href="/" aria-current="page">Ofertas</a>
+      <a href="/" aria-current="page">Buscador de ofertas</a>
     </nav>
     <a class="btn" href="https://wa.me/5531998300014?text=Oi%2C%20vi%20o%20site%20da%20Internova%20e%20quero%20saber%20mais" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#1a0811"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.6-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.8 1.1.2.1.4.1.5 0l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>Fale com a gente</span></a>
   </div>
@@ -71,8 +70,9 @@
 <main>
 <section class="of-topo">
   <div class="box">
+    <div class="titulo" style="margin-bottom:0"><small>Buscador de ofertas</small></div>
     <h1>Desconto de verdade, conferido no histórico.</h1>
-    <p>O buscador da Internova acompanha o preço de milhares de anúncios todos os dias. Aqui só aparece o que está bem abaixo do que aquele mesmo anúncio costuma custar, sem cair no "De R$ 999 por R$ 499" inventado.</p>
+    <p>O buscador da Internova acompanha o preço de milhares de anúncios todos os dias. Aqui só aparece o que está bem abaixo do que aquele mesmo anúncio costuma custar, sem cair no "De R$ 999 por R$ 499" inventado. Os produtos são vendidos pelas próprias lojas, como a Shopee, e não pela Internova.</p>
     <p class="aviso" id="atualizado"></p>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
     <div class="grade" id="grade" aria-live="polite"></div>
@@ -97,7 +97,7 @@
 <footer>
   <div class="box">
     <span>© 2026 Internova IT Services. Tecnologia sob medida para profissionais e pequenos negócios.</span>
-    <span><a href="https://www.internova.com.br/index.html">início</a> · <a href="https://www.internova.com.br/servicos.html">serviços</a> · <a href="https://www.internova.com.br/sites.html">sites e pacotes</a> · <a href="https://www.internova.com.br/duvidas.html">dúvidas</a> · <a href="/">ofertas</a></span>
+    <span><a href="https://www.internova.com.br/index.html">início</a> · <a href="https://www.internova.com.br/servicos.html">serviços</a> · <a href="https://www.internova.com.br/sites.html">sites e pacotes</a> · <a href="https://www.internova.com.br/duvidas.html">dúvidas</a> · <a href="/">buscador de ofertas</a></span>
   </div>
 </footer>
 
@@ -110,7 +110,7 @@ const grade=document.getElementById('grade'),filtros=document.getElementById('fi
 let ofertas=[],cat='Todas';
 function cartao(o){
   const pct=Math.round((1-o.hoje/o.costume)*100);
-  const img=o.img?`<img src="${esc(o.img)}" alt="" loading="lazy">`:`<span class="cat">${esc(o.cat)}</span>`;
+  const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="cat">${esc(o.cat)}</span>`;
   return `<article class="of"><div class="img">${img}<span class="desc">-${pct}%</span></div><div class="corpo">
   <span class="loja">${esc(o.loja)}${o.nota?' · nota '+esc(o.nota):''}</span><h3>${esc(o.t)}</h3>
   <div class="precos"><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="por">${brl(o.hoje)}</div></div>
