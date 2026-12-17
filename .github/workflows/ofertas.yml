@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: ofertas
@@ -26,6 +27,11 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python robo/atualizar_ofertas.py
+      - name: Conferir votos dos visitantes
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python robo/verificar_votos.py
       - name: Salvar se mudou
         run: |
           git config user.name "robo-ofertas"
