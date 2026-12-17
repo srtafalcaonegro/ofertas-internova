@@ -1,76 +1,28 @@
 {
- "atualizado": "2026-12-17T02:30:00-03:00",
- "exemplo": true,
+ "atualizado": "2026-12-17T03:20-03:00",
+ "exemplo": false,
  "ofertas": [
   {
-   "t": "Smart TV Semp 43\" 43S42R Full HD Roku TV Dolby Audio Wi-Fi",
+   "t": "Portátil Air Compressor 12v Power Bank Jump Starter Dispositivo De Partida Pneu Inflator Impulsionador De Emergência",
+   "loja": "Shopee",
+   "cat": "Eletrônicos",
+   "costume": 279.99,
+   "hoje": 162.99,
+   "link": "https://s.shopee.com.br/907bobLDzd",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mpcoh85dnpxi1c",
+   "nota": 4.9,
+   "desc": 42
+  },
+  {
+   "t": "Smart TV Semp 43” 43S42R Full HD Roku TV Dolby Audio Wi-Fi",
    "loja": "Shopee",
    "cat": "TV e vídeo",
    "costume": 2593.99,
    "hoje": 1539.99,
-   "link": "https://shopee.com.br/product/359168917/52118023642",
-   "img": "",
-   "nota": 4.9
-  },
-  {
-   "t": "Compressor de ar portátil 12V com power bank e auxiliar de partida",
-   "loja": "Shopee",
-   "cat": "Carro",
-   "costume": 279.99,
-   "hoje": 162.99,
-   "link": "https://shopee.com.br/product/1800842338/22995004907",
-   "img": "",
-   "nota": 4.8
-  },
-  {
-   "t": "Estojo rígido HEYSTOP para Nintendo Switch 2, com alça",
-   "loja": "Amazon",
-   "cat": "Games",
-   "costume": 169.0,
-   "hoje": 129.99,
-   "link": "https://www.amazon.com.br/dp/B0F2FJLBB2",
-   "img": "",
-   "nota": 4.7
-  },
-  {
-   "t": "Cafeteira elétrica com jarra, 600 ml, 15 xícaras, 550 W",
-   "loja": "Shopee",
-   "cat": "Casa",
-   "costume": 99.9,
-   "hoje": 79.99,
-   "link": "https://shopee.com.br/product/1542724420/56018568715",
-   "img": "",
-   "nota": 4.7
-  },
-  {
-   "t": "Mouse sem fio Logitech M240, Bluetooth, clique silencioso",
-   "loja": "Amazon",
-   "cat": "Informática",
-   "costume": 89.9,
-   "hoje": 71.92,
-   "link": "https://www.amazon.com.br/dp/B0DTJKLBBQ",
-   "img": "",
-   "nota": 4.8
-  },
-  {
-   "t": "Depurador de ar Suggar Slim de embutir 60 cm, inox, 110 V",
-   "loja": "Amazon",
-   "cat": "Casa",
-   "costume": 695.55,
-   "hoje": 570.08,
-   "link": "https://www.amazon.com.br/dp/B081FKSGPP",
-   "img": "",
-   "nota": 4.6
-  },
-  {
-   "t": "Secador de cabelo Taiff Style Profissional 2000 W",
-   "loja": "Shopee",
-   "cat": "Beleza",
-   "costume": 274.46,
-   "hoje": 233.29,
-   "link": "https://shopee.com.br/product/1186779187/18797677549",
-   "img": "",
-   "nota": 4.9
+   "link": "https://s.shopee.com.br/9V3sI2Ltca",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9lcuvgzf9cd3",
+   "nota": 5.0,
+   "desc": 41
   }
  ]
 }
