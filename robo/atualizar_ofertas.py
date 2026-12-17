@@ -150,14 +150,22 @@ def ofertas_de_fora(agora):
         if agora - quando > timedelta(hours=26):
             print(f"{arq.name}: velho demais ({dados.get('atualizado')}), ignorado")
             continue
+        aceitas = 0
         for o in dados.get("ofertas", []):
+            # promessa da página: só desconto comparado com o histórico do próprio anúncio.
+            # Oferta sem histórico conferido (desconto_conferido diferente de true) não entra.
+            if o.get("desconto_conferido") is not True:
+                continue
             try:
                 if not (o.get("link") and o.get("t") and float(o["hoje"]) < float(o["costume"])):
                     continue
             except (KeyError, TypeError, ValueError):
                 continue
-            juntas.append({k: o.get(k) for k in CAMPOS_PAGINA})
-        print(f"{arq.name}: {len(dados.get('ofertas', []))} ofertas lidas")
+            item = {k: o.get(k) for k in CAMPOS_PAGINA}
+            item["cat"] = item.get("cat") or "Outros"
+            juntas.append(item)
+            aceitas += 1
+        print(f"{arq.name}: {len(dados.get('ofertas', []))} ofertas lidas, {aceitas} com desconto conferido")
     return juntas
 
 
