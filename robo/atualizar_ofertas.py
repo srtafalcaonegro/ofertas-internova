@@ -33,7 +33,7 @@ REGRAS = {
     "dias_minimos": 3,          # dias anteriores de histórico exigidos
     "nota_minima": 4.5,
     "vendas_minimas": 20,
-    "termos_por_rodada": 12,
+    "termos_por_rodada": 49,   # todos os termos a cada rodada (a API aceita 8000 consultas por hora)
     "max_ofertas": 36,
     "guardar_dias": 90,
 }
