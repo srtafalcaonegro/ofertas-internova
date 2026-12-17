@@ -62,5 +62,41 @@ def main():
         print("aviso aberto:", o["id"])
 
 
+TIPOS = {"acabou": "O desconto acabou ou o preço mudou", "link": "O link não abre",
+         "erro": "A página deu erro", "outro": "Outra coisa"}
+
+
+def avisar_recados():
+    """Abre um aviso (issue, chega por e-mail) para cada recado novo da caixinha "Algo errado?".
+    O texto e o e-mail de quem escreveu NÃO vêm para cá (ficam fechados no Supabase)."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    novos = pedir(SB + "/rest/v1/rpc/recados_novos", "POST", {},
+                  {"apikey": SBK, "Content-Type": "application/json"}) or []
+    print(f"{len(novos)} recados nos últimos 3 dias")
+    if not novos or not token or not repo:
+        return
+    gh = {"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"}
+    ja = " ".join(i["title"] for i in pedir(
+        f"https://api.github.com/repos/{repo}/issues?state=all&labels=recado&per_page=100", cab=gh) or [])
+    ofertas = {o.get("id"): o for o in json.loads((RAIZ / "ofertas.json").read_text())["ofertas"]}
+    abertos = 0
+    for r in novos:
+        marca = f"[recado {r['id']}]"
+        if marca in ja or abertos >= 5:
+            continue
+        o = ofertas.get(r["oferta_id"])
+        sobre = f"**{o['t']}** ({o['loja']})\nLink: {o['link']}" if o else f"Oferta: {r['oferta_id']}"
+        corpo = (f"Chegou um recado pela caixinha \"Algo errado?\" do Buscador de ofertas.\n\n"
+                 f"Tipo: **{TIPOS.get(r['tipo'], r['tipo'])}**\n{sobre}\n\n"
+                 f"Para ler o texto e o e-mail (se a pessoa deixou), peça ao Claude: \"ler o recado {r['id']}\", "
+                 "ou abra a tabela recados no Supabase (projeto buscador-de-ofertas).")
+        pedir(f"https://api.github.com/repos/{repo}/issues", "POST",
+              {"title": f"Recado: {TIPOS.get(r['tipo'], r['tipo'])} {marca}", "body": corpo, "labels": ["recado"]}, gh)
+        abertos += 1
+        print("aviso de recado aberto:", r["id"])
+
+
 if __name__ == "__main__":
     main()
+    avisar_recados()

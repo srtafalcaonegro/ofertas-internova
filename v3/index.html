@@ -105,6 +105,24 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .destaques .voto span{display:none}
 .intro{margin:26px 0 4px}.intro h1{font:700 clamp(26px,3.4vw,38px)/1.1 'Space Grotesk',sans-serif;margin:0 0 8px}.intro p{margin:0;color:var(--tx2);max-width:680px;font-size:17px}
 .of .quando{font-size:12px;color:var(--tx3)}
+.recado-link{background:none;border:0;padding:6px 0 0;margin:0;font:600 12px Manrope,sans-serif;color:var(--tx3);text-decoration:underline;text-underline-offset:2px;cursor:pointer;align-self:center}
+.recado-link:hover{color:var(--vinho)}.recado-link.inline{font-size:inherit;padding:0;color:inherit;font-weight:700}
+.destaques .recado-link{display:none}
+#recado{border:0;border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);color:var(--tx);box-shadow:0 20px 60px rgba(42,15,28,.3)}
+#recado::backdrop{background:rgba(42,15,28,.45)}
+#recForm{padding:22px;display:flex;flex-direction:column;gap:12px;font:500 15px Manrope,sans-serif}
+#recForm h2{margin:0;font:700 20px 'Space Grotesk',sans-serif;color:var(--vinho)}
+.recSobre{margin:-6px 0 0;font-size:13px;color:var(--tx2)}
+#recForm fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+#recForm legend{font-weight:700;margin-bottom:6px}
+#recForm label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+#recForm .campo{flex-direction:column;gap:5px;font-weight:600;font-size:14px}
+#recForm textarea,#recForm input[type=email]{font:inherit;font-weight:500;border:1px solid var(--borda);border-radius:10px;padding:9px 11px;width:100%;box-sizing:border-box}
+.recPriv{margin:-4px 0 0;font-size:12px;color:var(--tx3)}
+.recBotoes{display:flex;gap:10px;justify-content:flex-end}
+.recBotoes button{font:700 15px Manrope,sans-serif;border-radius:10px;padding:10px 18px;cursor:pointer;border:1px solid var(--vinho);background:var(--vinho);color:#fff}
+.recBotoes .sec{background:#fff;color:var(--vinho);border-color:var(--borda)}
+.recOk{margin:0;font-size:14px;font-weight:700;color:var(--verde)}
 .voto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:6px}
 .prova{font-size:13px;font-weight:700;color:var(--vinho)}
 .origem{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}.origem.conf{color:#1f7a4d;background:#e8f5ee}.origem.loja-d{color:#5b4a52;background:#f1ecee}
@@ -186,8 +204,27 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
       <div><h3>Avaliação de quem compra</h3><p>Comprou? Clique em "Comprei". Desconto fraco ou falso? "Não vale". Esgotou ou subiu? "Acabou". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
     </div>
     <p class="feito">Este buscador é um projeto da Internova. Precisa de uma automação para o seu negócio? <a href="https://www.internova.com.br/servicos.html">Fale com a gente</a>.</p>
+    <p class="feito">Achou um erro na página ou quer sugerir algo? <button type="button" class="recado-link inline" data-id="geral" data-t="">Mande um recado</button>.</p>
   </div>
 </section>
+
+<dialog id="recado" aria-labelledby="recTit">
+  <form id="recForm" method="dialog">
+    <h2 id="recTit">Fale com a gente</h2>
+    <p class="recSobre" id="recSobre"></p>
+    <fieldset><legend>O que aconteceu?</legend>
+      <label><input type="radio" name="tipo" value="acabou" checked> O desconto acabou ou o preço mudou</label>
+      <label><input type="radio" name="tipo" value="link"> O link não abre</label>
+      <label><input type="radio" name="tipo" value="erro"> A página deu erro</label>
+      <label><input type="radio" name="tipo" value="outro"> Outra coisa</label>
+    </fieldset>
+    <label class="campo">Quer contar mais? (opcional)<textarea name="texto" maxlength="500" rows="3"></textarea></label>
+    <label class="campo">Seu e-mail, se quiser resposta (opcional)<input type="email" name="contato" maxlength="120" autocomplete="email"></label>
+    <p class="recPriv">Usamos o e-mail só para responder este recado.</p>
+    <div class="recBotoes"><button type="button" id="recFechar" class="sec">Cancelar</button><button type="submit" id="recEnviar">Enviar</button></div>
+    <p class="recOk" id="recOk" role="status"></p>
+  </form>
+</dialog>
 
 <footer>
   <div class="box">
@@ -246,6 +283,7 @@ function cartao(o){
     <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Comprei, valeu!">${ic.sim}Comprei</button>
     <button type="button" class="fraco" data-v="2" aria-pressed="${v===2}" title="Desconto fraco, preço inflado ou não é desconto de verdade">${ic.fraco}Não vale</button>
     <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="O preço subiu ou o produto esgotou">${ic.nao}Acabou</button></div>
+  <button type="button" class="recado-link" data-id="${esc(o.id||'')}" data-t="${esc(o.t)}" title="Avise a gente se algo estiver errado com esta oferta">Algo errado?</button>
   </div></article>`;
 }
 const ordens={melhores:(a,b)=>nota(b)-nota(a),recentes:(a,b)=>horas(a)-horas(b),desc:(a,b)=>pct(b)-pct(a),menor:(a,b)=>a.hoje-b.hoje};
@@ -284,6 +322,15 @@ $('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
 $('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
 $('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
 document.addEventListener('click',e=>{const b=e.target.closest('.voto button');if(!b)return;const id=b.parentElement.dataset.id;if(!id)return;const v=+b.dataset.v;enviar(id,meus[id]===v?0:v);desenha();});
+const dlg=$('recado');let recId='geral';
+document.addEventListener('click',e=>{const b=e.target.closest('.recado-link');if(!b)return;recId=b.dataset.id||'geral';
+  $('recForm').reset();$('recOk').textContent='';$('recEnviar').disabled=false;
+  $('recSobre').textContent=b.dataset.t?'Sobre: '+b.dataset.t:'Recado para a equipe do Buscador';dlg.showModal();});
+$('recFechar').addEventListener('click',()=>dlg.close());
+$('recForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);$('recEnviar').disabled=true;
+  rpc('enviar_recado',{p_oferta:recId,p_tipo:f.get('tipo'),p_texto:f.get('texto')||'',p_contato:f.get('contato')||''})
+  .then(r=>{if(!r.ok)throw 0;$('recOk').textContent='Recebido, obrigado! A gente confere em breve.';setTimeout(()=>dlg.close(),1800);})
+  .catch(()=>{$('recOk').textContent='Não deu pra enviar agora. Tente de novo em instantes.';$('recEnviar').disabled=false;});});
 Promise.all([fetch('../ofertas.json',{cache:'no-store'}).then(r=>r.json()),rpc('contagens').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,c])=>{
   const m={};c.forEach(x=>m[x.oferta_id]=x);
   (d.ofertas||[]).forEach(o=>{const x=m[o.id];if(x){o.compras=x.compras;o.naovale=x.naovale;o.avisos=x.avisos;}});
