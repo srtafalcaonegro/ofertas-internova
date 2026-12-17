@@ -55,7 +55,7 @@ def main():
                  f"Hoje R$ {o['hoje']:.2f} · costuma custar R$ {o['costume']:.2f} · -{pct}%\n\n"
                  f"Votos (30 dias): Comprei {c['compras']} · Não vale {c['naovale']} · Acabou {c['avisos']}\n\n"
                  f"Link: {o['link']}\n\n"
-                 "O que fazer: abra o link. Se o desconto não for real, me peça para bloquear este anúncio. "
+                 "O que fazer: abra o link. Se o desconto não for real, peça ao Claude para bloquear este anúncio (ou ponha o id em dados/bloqueados.json). "
                  "Se estiver tudo certo, feche este aviso.")
         pedir(f"https://api.github.com/repos/{repo}/issues", "POST",
               {"title": f"Conferir oferta: {o['t'][:60]} [{o['id']}]", "body": corpo, "labels": [ROTULO]}, gh)

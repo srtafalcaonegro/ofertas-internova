@@ -232,6 +232,10 @@ def main():
                             "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
                             "id": chave, "desde": item["od"]})
     ofertas += ofertas_de_fora(agora)
+    # anúncios bloqueados à mão (ex.: desconto falso confirmado depois de um aviso dos visitantes)
+    arq_bloq = RAIZ / "dados" / "bloqueados.json"
+    bloqueados = set(json.loads(arq_bloq.read_text(encoding="utf-8")).get("ids", [])) if arq_bloq.exists() else set()
+    ofertas = [o for o in ofertas if o.get("id") not in bloqueados]
     ofertas.sort(key=lambda o: -o["desc"])
     ofertas = ofertas[:REGRAS["max_ofertas"]]
 
