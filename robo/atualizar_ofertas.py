@@ -130,7 +130,7 @@ def preco_de_costume(dias, ate):
     return ref
 
 
-CAMPOS_PAGINA = ("t", "loja", "cat", "costume", "hoje", "link", "img", "nota", "desc", "id", "desde")
+CAMPOS_PAGINA = ("t", "loja", "cat", "costume", "hoje", "link", "img", "nota", "desc", "id", "desde", "conferido")
 
 
 def ofertas_de_fora(agora):
@@ -153,8 +153,10 @@ def ofertas_de_fora(agora):
         aceitas = 0
         for o in dados.get("ofertas", []):
             # promessa da página: só desconto comparado com o histórico do próprio anúncio.
-            # Oferta sem histórico conferido (desconto_conferido diferente de true) não entra.
-            if o.get("desconto_conferido") is not True:
+            # Exceção (Gabi, 17/12): oferta sem histórico entra se tiver link de afiliado
+            # ("afiliado": true) e desconto anunciado de 50%+; a página mostra "Desconto da loja".
+            conferido = o.get("desconto_conferido") is True
+            if not conferido and not (o.get("afiliado") is True and float(o.get("desc") or 0) >= 50):
                 continue
             try:
                 if not (o.get("link") and o.get("t") and float(o["hoje"]) < float(o["costume"])):
@@ -163,9 +165,10 @@ def ofertas_de_fora(agora):
                 continue
             item = {k: o.get(k) for k in CAMPOS_PAGINA}
             item["cat"] = item.get("cat") or "Outros"
+            item["conferido"] = conferido
             juntas.append(item)
             aceitas += 1
-        print(f"{arq.name}: {len(dados.get('ofertas', []))} ofertas lidas, {aceitas} com desconto conferido")
+        print(f"{arq.name}: {len(dados.get('ofertas', []))} ofertas lidas, {aceitas} aceitas")
     return juntas
 
 
@@ -238,13 +241,15 @@ def main():
             ofertas.append({"t": item["t"], "loja": "Shopee", "cat": item.get("c") or "Outros",
                             "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
                             "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
-                            "id": chave, "desde": item["od"]})
-    ofertas += ofertas_de_fora(agora)
+                            "id": chave, "desde": item["od"], "conferido": True})
+    # as conferidas no histórico vêm primeiro; as de fora completam até o máximo
+    ofertas.sort(key=lambda o: -o["desc"])
+    de_fora = sorted(ofertas_de_fora(agora), key=lambda o: (not o.get("conferido"), -float(o.get("desc") or 0)))
+    ofertas += de_fora[:max(0, REGRAS["max_ofertas"] - len(ofertas))]
     # anúncios bloqueados à mão (ex.: desconto falso confirmado depois de um aviso dos visitantes)
     arq_bloq = RAIZ / "dados" / "bloqueados.json"
     bloqueados = set(json.loads(arq_bloq.read_text(encoding="utf-8")).get("ids", [])) if arq_bloq.exists() else set()
     ofertas = [o for o in ofertas if o.get("id") not in bloqueados]
-    ofertas.sort(key=lambda o: -o["desc"])
     ofertas = ofertas[:REGRAS["max_ofertas"]]
 
     HISTORICO.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

@@ -107,6 +107,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .of .quando{font-size:12px;color:var(--tx3)}
 .voto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:6px}
 .prova{font-size:13px;font-weight:700;color:var(--vinho)}
+.origem{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}.origem.conf{color:#1f7a4d;background:#e8f5ee}.origem.loja-d{color:#5b4a52;background:#f1ecee}
 .aviso-verif{align-self:flex-start;font-size:12px;font-weight:700;color:#8a5a00;background:#fff3d6;border:1px solid #f0d08a;padding:2px 8px;border-radius:6px}
 .of.verif{opacity:.8}
 .voto button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px!important;border-radius:10px!important;font:700 12px Manrope,sans-serif;line-height:1.15;text-align:center;border:1px solid var(--borda);background:#fff;color:var(--tx2);border-radius:999px;padding:6px 10px;min-height:36px;cursor:pointer}
@@ -131,11 +132,11 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 
 <section class="banner">
   <div class="box">
-    <h1>Ofertas reais, <span>conferidas todo dia.</span></h1>
-    <p>Comparamos o preço de hoje com o histórico de cada produto. Só entra desconto de verdade.</p>
+    <h1>Os maiores descontos, <span>selecionados todo dia.</span></h1>
+    <p>Reunimos as melhores ofertas da Shopee e do Mercado Livre e mostramos de onde vem cada desconto.</p>
     <ul class="selos">
-      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Preço comparado com o histórico</li>
-      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Lojas com nota 4,5+</li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Shopee: preço conferido no histórico</li>
+      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Mercado Livre: só acima de 50% off</li>
       <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Compra direto na loja</li>
     </ul>
   </div>
@@ -179,9 +180,9 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <div class="box">
     <h2>Como selecionamos as ofertas</h2>
     <div class="passos">
-      <div><h3>Histórico de preço</h3><p>Comparamos com o preço dos dias anteriores, não com o "De:" da loja.</p></div>
-      <div><h3>Sem preço inflado</h3><p>Aumento logo antes da promoção não conta.</p></div>
-      <div><h3>Lojas bem avaliadas</h3><p>Nota 4,5+ e alto volume de vendas. Sem usados nem peças avulsas.</p></div>
+      <div><h3>Shopee: histórico de preço</h3><p>Comparamos com o preço dos dias anteriores, não com o "De:" da loja. Aumento logo antes da promoção não conta.</p></div>
+      <div><h3>Mercado Livre: desconto da loja</h3><p>Usamos o desconto anunciado pelo Mercado Livre e só mostramos a partir de 50%. Essas ofertas aparecem com o selo "Desconto da loja".</p></div>
+      <div><h3>Lojas bem avaliadas</h3><p>Na Shopee, nota 4,5+ e alto volume de vendas. Sem usados nem peças avulsas.</p></div>
       <div><h3>Avaliação de quem compra</h3><p>Comprou? Clique em "Comprei". Desconto fraco ou falso? "Não vale". Esgotou ou subiu? "Acabou". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
     </div>
     <p class="feito">Este buscador é um projeto da Internova. Precisa de uma automação para o seu negócio? <a href="https://www.internova.com.br/servicos.html">Fale com a gente</a>.</p>
@@ -236,9 +237,10 @@ function cartao(o){
   <div class="loja"><span>${esc(o.loja)}</span>${o.nota?`<span class="estrela">★ ${esc(String(o.nota).replace('.',','))}</span>`:''}</div>
   <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
   <span class="quando">${esc(quando(o))}</span>
+  ${o.conferido===false?'<span class="origem loja-d" title="Desconto anunciado pela própria loja, sem histórico nosso">Desconto da loja</span>':'<span class="origem conf" title="Preço comparado com o histórico do próprio produto">Preço conferido</span>'}
   ${ver?'<span class="aviso-verif" title="Leitores avisaram que o desconto pode ter acabado ou não ser real. Estamos conferindo o preço.">Em verificação</span>':''}
   <div class="precos"><div class="por">${brl(o.hoje)}</div><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div></div>
-  <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver na ${esc(o.loja)}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver ${/^Mercado/.test(o.loja)?"no":"na"} ${esc(o.loja)}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
   ${o.compras?`<span class="prova">${o.compras} ${o.compras===1?'pessoa comprou':'pessoas compraram'}</span>`:''}
   <div class="voto" data-id="${esc(o.id||'')}">
     <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Comprei, valeu!">${ic.sim}Comprei</button>
