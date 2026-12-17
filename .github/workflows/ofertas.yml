@@ -1,0 +1,35 @@
+name: Atualizar ofertas
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # a cada 6 horas (horário UTC)
+  workflow_dispatch:          # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ofertas
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar ofertas na Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python robo/atualizar_ofertas.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ofertas.json dados/historico.json
+          git diff --cached --quiet || git commit -m "Ofertas atualizadas"
+          git push

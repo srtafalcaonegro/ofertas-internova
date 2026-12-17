@@ -1,0 +1,207 @@
+"""Robô das ofertas da Internova (roda no GitHub Actions, sem depender do Mac).
+
+O que ele faz a cada rodada:
+1. Pergunta à API de afiliados da Shopee pelos produtos mais vendidos de alguns termos.
+2. Guarda o preço de hoje de cada anúncio em dados/historico.json.
+3. Compara o preço de hoje com o "preço de costume" do próprio anúncio (histórico),
+   nunca com o "De:" da loja.
+4. Escreve ofertas.json só com o que está bem abaixo do costume. A página lê esse arquivo.
+
+As chaves da Shopee vêm dos Secrets do GitHub (SHOPEE_APP_ID e SHOPEE_SECRET).
+Nunca escreva as chaves neste arquivo: o repositório é público.
+"""
+import hashlib
+import json
+import os
+import statistics
+import sys
+import time
+import unicodedata
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+HISTORICO = RAIZ / "dados" / "historico.json"
+OFERTAS = RAIZ / "ofertas.json"
+API = "https://open-api.affiliate.shopee.com.br/graphql"
+BRT = timezone(timedelta(hours=-3))
+
+REGRAS = {
+    "desconto_minimo": 20,      # % abaixo do preço de costume para entrar na página
+    "costume_minimo": 40.0,     # ignora produto de preço de costume menor que isso (R$)
+    "dias_minimos": 3,          # dias anteriores de histórico exigidos
+    "nota_minima": 4.5,
+    "vendas_minimas": 20,
+    "termos_por_rodada": 12,
+    "max_ofertas": 36,
+    "guardar_dias": 90,
+}
+
+# termo de busca -> categoria mostrada na página
+TERMOS = {
+    "fone bluetooth": "Eletrônicos", "smartwatch": "Eletrônicos", "caixa de som": "Eletrônicos",
+    "power bank": "Eletrônicos", "camera": "Eletrônicos", "celular": "Celulares", "tablet": "Celulares",
+    "smart tv": "TV e vídeo", "notebook": "Informática", "monitor": "Informática",
+    "teclado mecanico": "Informática", "mouse gamer": "Informática", "ssd": "Informática",
+    "videogame": "Games", "controle ps5": "Games", "cadeira gamer": "Games",
+    "air fryer": "Cozinha", "cafeteira": "Cozinha", "liquidificador": "Cozinha", "panela": "Cozinha",
+    "jogo de panelas": "Cozinha", "panela eletrica": "Cozinha", "micro-ondas": "Cozinha",
+    "aspirador robo": "Casa", "ventilador": "Casa", "jogo de cama": "Casa", "toalha": "Casa",
+    "colchao": "Casa", "geladeira": "Casa", "ar condicionado": "Casa",
+    "perfume": "Beleza", "perfume importado": "Beleza", "secador de cabelo": "Beleza",
+    "chapinha": "Beleza", "maquiagem": "Beleza", "protetor solar": "Beleza",
+    "tenis": "Moda", "mochila": "Moda", "relogio": "Moda", "oculos de sol": "Moda",
+    "bolsa feminina": "Moda", "mala de viagem": "Moda",
+    "lego": "Brinquedos", "boneca": "Brinquedos",
+    "furadeira": "Ferramentas", "parafusadeira": "Ferramentas", "kit ferramentas": "Ferramentas",
+    "creatina": "Esporte", "whey": "Esporte",
+}
+
+# palavras que indicam que não é o produto inteiro e novo
+PULAR = ["compativel", "compatible", "pelicula", "capinha", "adesivo", "skin", "manual", "livro",
+         "peca de reposicao", "pecas de reposicao", "refil", "reposicao", "usado", "usada",
+         "recondicionado", "seminovo", "vitrine", "mostruario", "replica", "amostra", "miniatura",
+         "chaveiro", "decant", "ebook", "assinatura", "vale presente", "gift card"]
+
+CAMPOS = ("nodes{itemId productName priceMin priceMax ratingStar sales shopName shopType "
+          "productLink offerLink imageUrl}")
+
+
+def sem_acento(texto):
+    t = unicodedata.normalize("NFKD", texto.lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def pular(titulo):
+    t = " " + sem_acento(titulo) + " "
+    return any(" " + p + " " in t or " " + p + "s " in t for p in PULAR)
+
+
+def consultar(app_id, segredo, termo):
+    payload = json.dumps({"query": "{productOfferV2(keyword:%s,sortType:2,page:1,limit:50){%s}}"
+                          % (json.dumps(termo), CAMPOS)}, separators=(",", ":"))
+    ultimo = None
+    for tentativa in range(3):
+        ts = int(time.time())
+        assinatura = hashlib.sha256(f"{app_id}{ts}{payload}{segredo}".encode()).hexdigest()
+        req = urllib.request.Request(API, data=payload.encode(), method="POST", headers={
+            "Content-Type": "application/json",
+            "Authorization": f"SHA256 Credential={app_id}, Timestamp={ts}, Signature={assinatura}"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                dados = json.loads(r.read().decode())
+            if not dados.get("errors"):
+                return dados["data"]["productOfferV2"]["nodes"]
+            ultimo = str(dados["errors"])[:160]
+        except Exception as e:  # a API às vezes responde "System Error" e passa na tentativa seguinte
+            ultimo = str(e)[:160]
+        time.sleep(4 + 4 * tentativa)
+    raise RuntimeError(ultimo)
+
+
+def anuncio_bom(n):
+    pmin, pmax = float(n.get("priceMin") or 0), float(n.get("priceMax") or 0)
+    if not pmin or (pmax and pmax > pmin * 1.3):
+        return False  # variações com preços muito diferentes: o "a partir de" engana
+    try:
+        nota = float(n.get("ratingStar") or 0)
+    except ValueError:
+        nota = 0
+    return (nota >= REGRAS["nota_minima"] and int(n.get("sales") or 0) >= REGRAS["vendas_minimas"]
+            and n.get("productLink") and n.get("offerLink") and not pular(n.get("productName") or ""))
+
+
+def preco_de_costume(dias, ate):
+    """Mediana dos dias antes de `ate`. Se o preço subiu logo antes, vale o valor mais antigo."""
+    hoje = datetime.fromisoformat(ate).date()
+    inicio = (hoje - timedelta(days=REGRAS["guardar_dias"])).isoformat()
+    semana = (hoje - timedelta(days=7)).isoformat()
+    antes = [(k, v) for k, v in dias.items() if inicio <= k < ate]
+    if len(antes) < REGRAS["dias_minimos"]:
+        return None
+    precos = [v for _, v in antes]
+    if max(precos) > 2.5 * min(precos):
+        return None  # preço instável: variação trocada ou anúncio reaproveitado
+    ref = statistics.median(precos)
+    antigos = [v for k, v in antes if k < semana]
+    if len(antigos) >= REGRAS["dias_minimos"]:
+        ref = min(ref, statistics.median(antigos))
+    return ref
+
+
+def main():
+    app_id, segredo = os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET")
+    if not app_id or not segredo:
+        print("Sem SHOPEE_APP_ID/SHOPEE_SECRET nos Secrets do GitHub: nada a fazer.")
+        return 0
+    agora = datetime.now(BRT)
+    hoje = agora.date().isoformat()
+    hist = json.loads(HISTORICO.read_text(encoding="utf-8")) if HISTORICO.exists() else {}
+    anuncios = hist.setdefault("listings", {})
+
+    lista = list(TERMOS)
+    inicio = hist.get("proximo_termo", 0) % len(lista)
+    termos = [lista[(inicio + i) % len(lista)] for i in range(REGRAS["termos_por_rodada"])]
+    hist["proximo_termo"] = (inicio + len(termos)) % len(lista)
+
+    lidos = erros = 0
+    for termo in termos:
+        try:
+            nos = consultar(app_id, segredo, termo)
+        except Exception as e:
+            erros += 1
+            print(f"'{termo}': erro {e}")
+            continue
+        for n in nos:
+            if not anuncio_bom(n):
+                continue
+            chave = "shopee:" + str(n["itemId"])
+            item = anuncios.setdefault(chave, {"t": "", "s": "shopee", "u": "", "d": {}})
+            preco = float(n["priceMin"])
+            item.update(t=(n.get("productName") or "")[:160], u=n["productLink"], a=n["offerLink"],
+                        i=n.get("imageUrl") or "", c=TERMOS[termo], r=n.get("ratingStar") or "",
+                        visto=agora.isoformat(timespec="minutes"))
+            item["d"][hoje] = min(preco, item["d"].get(hoje, preco))
+            lidos += 1
+        time.sleep(1.5)
+
+    # limpa histórico antigo
+    corte = (agora.date() - timedelta(days=REGRAS["guardar_dias"])).isoformat()
+    for chave in list(anuncios):
+        anuncios[chave]["d"] = {k: v for k, v in anuncios[chave]["d"].items() if k >= corte}
+        if not anuncios[chave]["d"]:
+            del anuncios[chave]
+
+    # ofertas: preço visto nas últimas 24 h, bem abaixo do costume
+    limite = (agora - timedelta(hours=24)).isoformat(timespec="minutes")
+    ofertas = []
+    for item in anuncios.values():
+        if not item.get("a") or item.get("visto", "") < limite:
+            continue
+        ultimo_dia = max(item["d"])
+        ref = preco_de_costume(item["d"], ultimo_dia)
+        if not ref or ref < REGRAS["costume_minimo"]:
+            continue
+        preco = item["d"][ultimo_dia]
+        desconto = (1 - preco / ref) * 100
+        if desconto >= REGRAS["desconto_minimo"]:
+            try:
+                nota = round(float(item.get("r") or 0), 1)
+            except ValueError:
+                nota = None
+            ofertas.append({"t": item["t"], "loja": "Shopee", "cat": item.get("c") or "Outros",
+                            "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
+                            "img": item.get("i") or "", "nota": nota, "desc": round(desconto)})
+    ofertas.sort(key=lambda o: -o["desc"])
+    ofertas = ofertas[:REGRAS["max_ofertas"]]
+
+    HISTORICO.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    OFERTAS.write_text(json.dumps({"atualizado": agora.isoformat(timespec="minutes"), "exemplo": False,
+                                   "ofertas": ofertas}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(termos)} termos, {lidos} anúncios lidos, {erros} erros, {len(ofertas)} ofertas na página.")
+    return 1 if erros == len(termos) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
