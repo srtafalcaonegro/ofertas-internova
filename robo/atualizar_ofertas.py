@@ -130,6 +130,37 @@ def preco_de_costume(dias, ate):
     return ref
 
 
+CAMPOS_PAGINA = ("t", "loja", "cat", "costume", "hoje", "link", "img", "nota", "desc", "id", "desde")
+
+
+def ofertas_de_fora(agora):
+    """Junta ofertas de outras lojas que o buscador do Mac envia para dados/<loja>_ofertas.json
+    (mesmo formato do ofertas.json). Só usa arquivo atualizado nas últimas 26 horas e só os
+    campos que a página mostra (a comissão, por exemplo, não vai para o site)."""
+    juntas = []
+    for arq in sorted((RAIZ / "dados").glob("*_ofertas.json")):
+        try:
+            dados = json.loads(arq.read_text(encoding="utf-8"))
+            quando = datetime.fromisoformat(dados.get("atualizado", ""))
+        except Exception as e:
+            print(f"{arq.name}: ignorado ({e})")
+            continue
+        if quando.tzinfo is None:
+            quando = quando.replace(tzinfo=BRT)
+        if agora - quando > timedelta(hours=26):
+            print(f"{arq.name}: velho demais ({dados.get('atualizado')}), ignorado")
+            continue
+        for o in dados.get("ofertas", []):
+            try:
+                if not (o.get("link") and o.get("t") and float(o["hoje"]) < float(o["costume"])):
+                    continue
+            except (KeyError, TypeError, ValueError):
+                continue
+            juntas.append({k: o.get(k) for k in CAMPOS_PAGINA})
+        print(f"{arq.name}: {len(dados.get('ofertas', []))} ofertas lidas")
+    return juntas
+
+
 def main():
     app_id, segredo = os.environ.get("SHOPEE_APP_ID"), os.environ.get("SHOPEE_SECRET")
     if not app_id or not segredo:
@@ -200,6 +231,7 @@ def main():
                             "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
                             "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
                             "id": chave, "desde": item["od"]})
+    ofertas += ofertas_de_fora(agora)
     ofertas.sort(key=lambda o: -o["desc"])
     ofertas = ofertas[:REGRAS["max_ofertas"]]
 
