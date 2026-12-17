@@ -105,13 +105,16 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .destaques .voto span{display:none}
 .intro{margin:26px 0 4px}.intro h1{font:700 clamp(26px,3.4vw,38px)/1.1 'Space Grotesk',sans-serif;margin:0 0 8px}.intro p{margin:0;color:var(--tx2);max-width:680px;font-size:17px}
 .of .quando{font-size:12px;color:var(--tx3)}
-.voto{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.voto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:6px}
 .prova{font-size:13px;font-weight:700;color:var(--vinho)}
-.voto button{display:inline-flex;align-items:center;justify-content:center;gap:4px;font:700 12px Manrope,sans-serif;line-height:1.15;text-align:center;border:1px solid var(--borda);background:#fff;color:var(--tx2);border-radius:999px;padding:6px 10px;min-height:36px;cursor:pointer}
+.aviso-verif{align-self:flex-start;font-size:12px;font-weight:700;color:#8a5a00;background:#fff3d6;border:1px solid #f0d08a;padding:2px 8px;border-radius:6px}
+.of.verif{opacity:.8}
+.voto button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px!important;border-radius:10px!important;font:700 12px Manrope,sans-serif;line-height:1.15;text-align:center;border:1px solid var(--borda);background:#fff;color:var(--tx2);border-radius:999px;padding:6px 10px;min-height:36px;cursor:pointer}
 .voto button svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
 .voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
+.voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
-@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:11px;letter-spacing:-.2px;white-space:nowrap;padding:6px 0!important}}
 </style>
 </head>
 <body>
@@ -179,7 +182,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
       <div><h3>Histórico de preço</h3><p>Comparamos com o preço dos dias anteriores, não com o "De:" da loja.</p></div>
       <div><h3>Sem preço inflado</h3><p>Aumento logo antes da promoção não conta.</p></div>
       <div><h3>Lojas bem avaliadas</h3><p>Nota 4,5+ e alto volume de vendas. Sem usados nem peças avulsas.</p></div>
-      <div><h3>Avaliação de quem compra</h3><p>Comprou? Clique em "Comprei". Acabou ou não era desconto? Avise e a oferta sai do ar.</p></div>
+      <div><h3>Avaliação de quem compra</h3><p>Comprou? Clique em "Comprei". Desconto fraco ou falso? "Não vale". Esgotou ou subiu? "Acabou". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
     </div>
     <p class="feito">Este buscador é um projeto da Internova. Precisa de uma automação para o seu negócio? <a href="https://www.internova.com.br/servicos.html">Fale com a gente</a>.</p>
   </div>
@@ -207,24 +210,30 @@ function enviar(id,v){meus[id]=v;try{localStorage.setItem('votos',JSON.stringify
 const pct=o=>Math.round((1-o.hoje/o.costume)*100);
 const eco=o=>o.costume-o.hoje;
 const horas=o=>o.desde?(Date.now()-new Date(o.desde))/36e5:999;
-const nota=o=>pct(o)+6*Math.log10(1+eco(o))+((o.compras||0)*4);
-// Oferta some quando pelo menos 3 pessoas avisam que acabou e os avisos passam das compras.
-const encerrada=o=>(o.avisos||0)>=3&&(o.avisos||0)>(o.compras||0);
+const nota=o=>pct(o)+6*Math.log10(1+eco(o))+((o.compras||0)*4)-((o.naovale||0)*5);
+// Ninguém tira oferta do ar só com cliques. Com 3+ alertas (Não vale + Acabou) e mais alertas
+// que compras, a oferta vai pro fim da lista com o selo "Em verificação". Quando os votos
+// estiverem no servidor, o robô confere o preço na hora e, se continuar em dúvida, avisa a Gabi por e-mail.
+const alertas=o=>(o.avisos||0)+(o.naovale||0);
+const emVerificacao=o=>alertas(o)>=3&&alertas(o)>(o.compras||0);
 function quando(o){if(!o.desde)return'';const h=horas(o);return h<1?'Oferta há menos de 1 h':h<24?'Oferta há '+Math.round(h)+' h':'Oferta há '+Math.round(h/24)+(Math.round(h/24)===1?' dia':' dias');}
-const ic={sim:'<svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/></svg>',nao:'<svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>'};
+const ic={sim:'<svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/></svg>',fraco:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 16s1.5-2 4-2 4 2 4 2M9 9h.01M15 9h.01"/></svg>',nao:'<svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>'};
 function cartao(o){
   const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.cat)}</span>`;
   const v=meus[o.id];
-  return `<article class="of"><div class="img">${img}</div><span class="desc">-${pct(o)}%</span><div class="corpo">
+  const ver=emVerificacao(o);
+  return `<article class="of${ver?' verif':''}"><div class="img">${img}</div><span class="desc">-${pct(o)}%</span><div class="corpo">
   <div class="loja"><span>${esc(o.loja)}</span>${o.nota?`<span class="estrela">★ ${esc(String(o.nota).replace('.',','))}</span>`:''}</div>
   <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
   <span class="quando">${esc(quando(o))}</span>
+  ${ver?'<span class="aviso-verif" title="Leitores avisaram que o desconto pode ter acabado ou não ser real. Estamos conferindo o preço.">Em verificação</span>':''}
   <div class="precos"><div class="por">${brl(o.hoje)}</div><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div></div>
   <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver na ${esc(o.loja)}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
   ${o.compras?`<span class="prova">${o.compras} ${o.compras===1?'pessoa comprou':'pessoas compraram'}</span>`:''}
   <div class="voto" data-id="${esc(o.id||'')}">
     <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Comprei, valeu!">${ic.sim}Comprei</button>
-    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="Avise se o preço subiu, acabou o estoque ou não era desconto">${ic.nao}Acabou</button></div>
+    <button type="button" class="fraco" data-v="2" aria-pressed="${v===2}" title="Desconto fraco, preço inflado ou não é desconto de verdade">${ic.fraco}Não vale</button>
+    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="O preço subiu ou o produto esgotou">${ic.nao}Acabou</button></div>
   </div></article>`;
 }
 const ordens={melhores:(a,b)=>nota(b)-nota(a),recentes:(a,b)=>horas(a)-horas(b),desc:(a,b)=>pct(b)-pct(a),menor:(a,b)=>a.hoje-b.hoje};
@@ -234,8 +243,8 @@ function filtradas(){
 }
 function desenha(){
   const filtrando=f.cat!=='Todas'||f.loja||f.data||f.busca.trim();
-  const l=filtradas().sort(ordens[f.ordem]);
-  const top=filtrando?[]:[...ofertas].sort(ordens.melhores).slice(0,3);
+  const l=filtradas().sort((a,b)=>(emVerificacao(a)-emVerificacao(b))||ordens[f.ordem](a,b));
+  const top=filtrando?[]:ofertas.filter(o=>!emVerificacao(o)).sort(ordens.melhores).slice(0,3);
   $('blocoDestaques').hidden=!top.length||ofertas.length<6;
   $('destaques').innerHTML=top.map(cartao).join('');
   $('tituloLista').textContent=f.busca.trim()?`Resultados para "${f.busca.trim()}"`:filtrando?'Ofertas filtradas':'Todas as ofertas';
@@ -247,7 +256,7 @@ function desenha(){
   $('limpar').hidden=!filtrando;
 }
 function monta(d){
-  ofertas=(d.ofertas||[]).filter(o=>o.hoje<o.costume&&!encerrada(o));
+  ofertas=(d.ofertas||[]).filter(o=>o.hoje<o.costume);
   const n={};ofertas.forEach(o=>n[o.cat]=(n[o.cat]||0)+1);
   $('cats').innerHTML=[['Todas',ofertas.length],...Object.entries(n).sort((a,b)=>b[1]-a[1])].map(([c,q])=>`<button type="button" data-c="${esc(c)}">${esc(c)}<span>${q}</span></button>`).join('');
   const lojas=[...new Set(ofertas.map(o=>o.loja))];
