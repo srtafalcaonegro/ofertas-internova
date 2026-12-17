@@ -34,7 +34,7 @@ REGRAS = {
     "nota_minima": 4.5,
     "vendas_minimas": 20,
     "termos_por_rodada": 49,   # todos os termos a cada rodada (a API aceita 8000 consultas por hora)
-    "max_ofertas": 36,
+    "max_ofertas": 60,
     "guardar_dias": 90,
 }
 
@@ -160,8 +160,9 @@ def main():
             item = anuncios.setdefault(chave, {"t": "", "s": "shopee", "u": "", "d": {}})
             preco = float(n["priceMin"])
             item.update(t=(n.get("productName") or "")[:160], u=n["productLink"], a=n["offerLink"],
-                        i=n.get("imageUrl") or "", c=TERMOS[termo], r=n.get("ratingStar") or "",
+                        i=n.get("imageUrl") or "", r=n.get("ratingStar") or "",
                         visto=agora.isoformat(timespec="minutes"))
+            item.setdefault("c", TERMOS[termo])  # categoria da 1ª busca que achou o anúncio
             item["d"][hoje] = min(preco, item["d"].get(hoje, preco))
             lidos += 1
         time.sleep(1.5)
@@ -176,23 +177,29 @@ def main():
     # ofertas: preço visto nas últimas 24 h, bem abaixo do costume
     limite = (agora - timedelta(hours=24)).isoformat(timespec="minutes")
     ofertas = []
-    for item in anuncios.values():
+    for chave, item in anuncios.items():
         if not item.get("a") or item.get("visto", "") < limite:
+            item.pop("od", None)
             continue
         ultimo_dia = max(item["d"])
         ref = preco_de_costume(item["d"], ultimo_dia)
         if not ref or ref < REGRAS["costume_minimo"]:
+            item.pop("od", None)
             continue
         preco = item["d"][ultimo_dia]
         desconto = (1 - preco / ref) * 100
-        if desconto >= REGRAS["desconto_minimo"]:
+        if desconto < REGRAS["desconto_minimo"]:
+            item.pop("od", None)  # deixou de ser oferta: o "desde" recomeça se voltar
+        else:
+            item.setdefault("od", agora.isoformat(timespec="minutes"))
             try:
                 nota = round(float(item.get("r") or 0), 1)
             except ValueError:
                 nota = None
             ofertas.append({"t": item["t"], "loja": "Shopee", "cat": item.get("c") or "Outros",
                             "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
-                            "img": item.get("i") or "", "nota": nota, "desc": round(desconto)})
+                            "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
+                            "id": chave, "desde": item["od"]})
     ofertas.sort(key=lambda o: -o["desc"])
     ofertas = ofertas[:REGRAS["max_ofertas"]]
 
