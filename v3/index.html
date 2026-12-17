@@ -134,7 +134,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
 .voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
-@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:11px;letter-spacing:-.2px;white-space:nowrap;padding:6px 0!important}}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:11px;letter-spacing:-.2px;white-space:normal;line-height:1.1;padding:6px 2px!important;min-height:46px}}
 </style>
 </head>
 <body>
@@ -200,7 +200,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
       <div><h3>Shopee: histórico de preço</h3><p>Comparamos com o preço dos dias anteriores, não com o "De:" da loja. Aumento logo antes da promoção não conta.</p></div>
       <div><h3>Mercado Livre: desconto da loja</h3><p>Usamos o desconto anunciado pelo Mercado Livre e só mostramos a partir de 50%. Essas ofertas aparecem com o selo "Desconto da loja".</p></div>
       <div><h3>Lojas bem avaliadas</h3><p>Na Shopee, nota 4,5+ e alto volume de vendas. Sem usados nem peças avulsas.</p></div>
-      <div><h3>Avaliação de quem compra</h3><p>Comprou? Clique em "Comprei". Desconto fraco ou falso? "Não vale". Esgotou ou subiu? "Acabou". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
+      <div><h3>Avaliação de quem compra</h3><p>Desconto bom de verdade? "No alvo!". Desconto fraco ou preço inflado? "Alarme falso". Esgotou ou o preço subiu? "Saiu do radar". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
     </div>
     <p class="feito">Este buscador é um projeto da Internova. Precisa de uma automação para o seu negócio? <a href="https://www.internova.com.br/servicos.html">Fale com a gente</a>.</p>
     <p class="feito">Achou um erro na página ou quer sugerir algo? <button type="button" class="recado-link inline" data-id="geral" data-t="">Mande um recado</button>.</p>
@@ -264,7 +264,7 @@ const nota=o=>pct(o)+6*Math.log10(1+eco(o))+((o.compras||0)*4)-((o.naovale||0)*5
 const alertas=o=>(o.avisos||0)+(o.naovale||0);
 const emVerificacao=o=>alertas(o)>=3&&alertas(o)>(o.compras||0);
 function quando(o){if(!o.desde)return'';const h=horas(o);return h<1?'Oferta há menos de 1 h':h<24?'Oferta há '+Math.round(h)+' h':'Oferta há '+Math.round(h/24)+(Math.round(h/24)===1?' dia':' dias');}
-const ic={sim:'<svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 8H6"/></svg>',fraco:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 16s1.5-2 4-2 4 2 4 2M9 9h.01M15 9h.01"/></svg>',nao:'<svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>'};
+const ic={sim:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>',fraco:'<svg viewBox="0 0 24 24"><path d="M8.7 3.6A6 6 0 0 1 18 8c0 4.3 1.2 6.6 2 7.6M6.3 6.3A6 6 0 0 0 6 8c0 7-3 9-3 9h14"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/><path d="m2 2 20 20"/></svg>',nao:'<svg viewBox="0 0 24 24"><path d="M19.1 4.9A10 10 0 1 1 4.9 19.1"/><path d="M16.2 7.8A6 6 0 1 1 7.8 16.2"/><circle cx="12" cy="12" r="1.5"/><path d="m13 11 6-6"/></svg>'};
 function cartao(o){
   const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.cat)}</span>`;
   const v=meus[o.id];
@@ -277,11 +277,11 @@ function cartao(o){
   ${ver?'<span class="aviso-verif" title="Leitores avisaram que o desconto pode ter acabado ou não ser real. Estamos conferindo o preço.">Em verificação</span>':''}
   <div class="precos"><div class="por">${brl(o.hoje)}</div><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div></div>
   <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver ${/^Mercado/.test(o.loja)?"no":"na"} ${esc(o.loja)}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-  ${o.compras?`<span class="prova">${o.compras} ${o.compras===1?'pessoa comprou':'pessoas compraram'}</span>`:''}
+  ${o.compras?`<span class="prova">${o.compras} ${o.compras===1?'pessoa acertou no alvo':'pessoas acertaram no alvo'}</span>`:''}
   <div class="voto" data-id="${esc(o.id||'')}">
-    <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Comprei, valeu!">${ic.sim}Comprei</button>
-    <button type="button" class="fraco" data-v="2" aria-pressed="${v===2}" title="Desconto fraco, preço inflado ou não é desconto de verdade">${ic.fraco}Não vale</button>
-    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="O preço subiu ou o produto esgotou">${ic.nao}Acabou</button></div>
+    <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Desconto bom de verdade">${ic.sim}No alvo!</button>
+    <button type="button" class="fraco" data-v="2" aria-pressed="${v===2}" title="Desconto fraco, preço inflado ou não é desconto de verdade">${ic.fraco}Alarme falso</button>
+    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="O preço subiu ou o produto esgotou">${ic.nao}Saiu do radar</button></div>
   <button type="button" class="recado-link" data-id="${esc(o.id||'')}" data-t="${esc(o.t)}" title="Avise a gente se algo estiver errado com esta oferta">Algo errado?</button>
   </div></article>`;
 }
