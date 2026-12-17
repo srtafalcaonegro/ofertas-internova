@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T03:20-03:00",
+ "atualizado": "2026-12-17T03:21-03:00",
  "exemplo": false,
  "ofertas": [
   {
@@ -23,6 +23,17 @@
    "img": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9lcuvgzf9cd3",
    "nota": 5.0,
    "desc": 41
+  },
+  {
+   "t": "Basic Whey 1kg Growth Supplements",
+   "loja": "Shopee",
+   "cat": "Esporte",
+   "costume": 74.9,
+   "hoje": 59.9,
+   "link": "https://s.shopee.com.br/4LLmG4stgw",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820mh-mvi38s34qg3n34",
+   "nota": 4.9,
+   "desc": 20
   }
  ]
 }
