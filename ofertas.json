@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T09:56-03:00",
+ "atualizado": "2026-12-17T11:53-03:00",
  "exemplo": false,
  "ofertas": [
   {
@@ -13,7 +13,8 @@
    "nota": 4.9,
    "desc": 42,
    "id": "shopee:22995004907",
-   "desde": "2026-12-17T04:42-03:00"
+   "desde": "2026-12-17T04:42-03:00",
+   "conferido": true
   },
   {
    "t": "Smart TV Semp 43” 43S42R Full HD Roku TV Dolby Audio Wi-Fi",
@@ -26,7 +27,8 @@
    "nota": 5.0,
    "desc": 41,
    "id": "shopee:52118023642",
-   "desde": "2026-12-17T04:42-03:00"
+   "desde": "2026-12-17T04:42-03:00",
+   "conferido": true
   },
   {
    "t": "Basic Whey 1kg Growth Supplements",
@@ -39,7 +41,8 @@
    "nota": 4.9,
    "desc": 20,
    "id": "shopee:47066824855",
-   "desde": "2026-12-17T04:42-03:00"
+   "desde": "2026-12-17T04:42-03:00",
+   "conferido": true
   }
  ]
 }
