@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T00:41-03:00",
+ "atualizado": "2026-12-18T02:15-03:00",
  "exemplo": false,
  "ofertas": [
   {
@@ -13,20 +13,6 @@
    "nota": 4.9,
    "desc": 42,
    "id": "shopee:22995004907",
-   "desde": "2026-12-17T04:42-03:00",
-   "conferido": true
-  },
-  {
-   "t": "Smart TV Semp 43” 43S42R Full HD Roku TV Dolby Audio Wi-Fi",
-   "loja": "Shopee",
-   "cat": "TV e vídeo",
-   "costume": 2593.99,
-   "hoje": 1539.99,
-   "link": "https://s.shopee.com.br/9V3sI2Ltca",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9lcuvgzf9cd3",
-   "nota": 5.0,
-   "desc": 41,
-   "id": "shopee:52118023642",
    "desde": "2026-12-17T04:42-03:00",
    "conferido": true
   },
@@ -839,6 +825,20 @@
    "nota": 4.9,
    "desc": 68,
    "id": "ml:MLB7664768532",
+   "desde": "2026-12-17T22:12-03:00",
+   "conferido": false
+  },
+  {
+   "t": "Legging Lupo Original Poliamida Texturizada Ar Sem Costura",
+   "loja": "Mercado Livre",
+   "cat": "Moda",
+   "costume": 415.39,
+   "hoje": 128.94,
+   "link": "https://meli.la/2cSAE4c",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_785886-MLB112801450448_072026-O.webp",
+   "nota": 4.9,
+   "desc": 68,
+   "id": "ml:MLB4765885103",
    "desde": "2026-12-17T22:12-03:00",
    "conferido": false
   }
