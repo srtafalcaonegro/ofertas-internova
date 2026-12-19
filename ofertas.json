@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T13:59-03:00",
+ "atualizado": "2026-12-19T18:13-03:00",
  "exemplo": false,
  "ofertas": [
   {
@@ -42,6 +42,20 @@
    "desc": 20,
    "id": "shopee:22894246754",
    "desde": "2026-12-18T00:03-03:00",
+   "conferido": true
+  },
+  {
+   "t": "Frigideira 24cm/28cm Antiaderente De Alumínio Revestimento Cerâmico Premium Funda Cabo Madeira Não Gruda",
+   "loja": "Shopee",
+   "cat": "Cozinha",
+   "costume": 78.98,
+   "hoje": 62.99,
+   "link": "https://s.shopee.com.br/7KzNugdMdO",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825zx-mju8266chxj894",
+   "nota": 4.9,
+   "desc": 20,
+   "id": "shopee:58253946940",
+   "desde": "2026-12-19T18:13-03:00",
    "conferido": true
   },
   {
@@ -825,20 +839,6 @@
    "nota": 4.5,
    "desc": 69,
    "id": "ml:MLB5999568272",
-   "desde": "2026-12-19T01:00-03:00",
-   "conferido": false
-  },
-  {
-   "t": "Pista De Trem Magnético Elétrico 80 Peças Caixa Presente 80 Peças,PENSAMENTO NERD",
-   "loja": "Mercado Livre",
-   "cat": "Outros",
-   "costume": 300.0,
-   "hoje": 95.99,
-   "link": "https://meli.la/1yjCM17",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_810678-MLA123106126415_122026-O.webp",
-   "nota": 5.0,
-   "desc": 68,
-   "id": "ml:MLB8102644386",
    "desde": "2026-12-19T01:00-03:00",
    "conferido": false
   }
