@@ -3,138 +3,347 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Buscador de ofertas | Internova IT Services</title>
-<meta name="description" content="Buscador de ofertas da Internova: acompanha o preço de produtos da Shopee todos os dias e mostra só o que está bem abaixo do que aquele anúncio costuma custar.">
+<title>Radar Internova | Buscador de ofertas</title>
+<meta name="description" content="Radar Internova: os melhores descontos da Shopee e do Mercado Livre, conferidos todo dia. Na Shopee, o preço é comparado com o histórico de cada produto.">
 <link rel="canonical" href="https://ofertas.internova.com.br/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Internova IT Services">
-<meta property="og:title" content="Buscador de ofertas | Internova">
-<meta property="og:description" content="Produtos com preço bem abaixo do que costumam custar. O buscador da Internova confere o histórico de cada anúncio.">
+<meta property="og:site_name" content="Radar Internova">
+<meta property="og:title" content="Radar Internova | Os melhores descontos, conferidos todo dia">
+<meta property="og:description" content="Nós vasculhamos e encontramos pra você. Ofertas da Shopee e do Mercado Livre, com a origem de cada desconto.">
 <meta property="og:url" content="https://ofertas.internova.com.br/">
-<meta property="og:image" content="https://www.internova.com.br/og-internova.png">
-<link rel="apple-touch-icon" href="logo/internova-icone-512.png">
-<meta name="theme-color" content="#12070d">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="theme-color" content="#2a0f1c">
+<link rel="icon" type="image/svg+xml" href="logo/radar-icone.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-.of-topo{padding:56px 0 18px}
-.of-topo h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;margin:0 0 14px;max-width:780px}
-.of-topo p{color:var(--tx2);max-width:640px;font-size:17px;margin:0}
-.of-topo .aviso{margin-top:18px;font:500 13px var(--mono);color:var(--tx3)}
-.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 22px}
-.filtros button{font:600 14px var(--mono);color:var(--tx2);background:var(--vidro);border:1px solid var(--borda);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
-.filtros button[aria-pressed=true]{background:var(--nova);color:#1a0811;border-color:var(--nova)}
-.filtros button:focus-visible{outline:2px solid var(--nova);outline-offset:2px}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
-.of{display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--borda);border-radius:var(--raio);overflow:hidden}
-.of .img{aspect-ratio:4/3;background:linear-gradient(135deg,var(--vinho),#3b1527);display:grid;place-items:center;position:relative}
-.of .img img{width:100%;height:100%;object-fit:contain;background:#fff}
-.of .img span.cat{font:600 15px var(--mono);color:var(--nova);opacity:.75}
-.of .desc{position:absolute;top:12px;left:12px;background:var(--nova);color:#1a0811;font:700 15px var(--mono);padding:6px 10px;border-radius:10px}
-.of .corpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.of .loja{font:500 13px var(--mono);color:var(--tx3)}
-.of h3{font-size:17px;line-height:1.3;margin:0;font-weight:600}
-.of .precos{margin-top:auto;padding-top:6px}
-.of .de{color:var(--tx3);font-size:14px}
-.of .de s{text-decoration-thickness:1px}
-.of .por{font:700 26px 'Space Grotesk',sans-serif;color:var(--tx)}
-.of .btn{justify-content:center;margin-top:10px;padding:12px 18px}
-.vazio{color:var(--tx2);padding:30px 0}
-.como{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
-.como div{background:var(--vidro);border:1px solid var(--borda);border-radius:var(--raio);padding:20px}
-.como h3{margin:0 0 6px;font-size:18px}
-.como p{margin:0;color:var(--tx2);font-size:15px}
-.feito{margin-top:28px;color:var(--tx2)}
-.feito a{color:var(--nova)}
+:root{--vinho:#2a0f1c;--vinho2:#3d1629;--pessego:#ffb86b;--fundo:#f6f3f4;--card:#fff;--tx:#1f1418;--tx2:#5c4b53;--tx3:#86747c;--borda:#e7dfe2;--verde:#127a3f;--raio:14px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--tx);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.box{max-width:1240px;margin:0 auto;padding:0 20px}
+/* barra de cima */
+.barra{background:var(--vinho);color:#fff}
+.barra .box{display:flex;align-items:center;gap:18px;min-height:64px}
+.barra .logo img{height:30px;display:block}
+.barra .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}.barra .marca img{width:40px;height:40px;display:block;border-radius:9px;box-shadow:0 0 0 1px rgba(255,184,107,.35)}.barra .marca>span{display:flex;flex-direction:column}.barra .tag{font:500 11px 'JetBrains Mono',monospace;color:var(--pessego);margin-top:3px}
+.barra .sep{width:1px;height:26px;background:rgba(255,255,255,.25)}
+.barra .nome{font:700 17px 'Space Grotesk',sans-serif;letter-spacing:.2px}
+.barra nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+.barra nav a{text-decoration:none;color:#f1dfe6}
+.barra nav a:hover{color:var(--pessego)}
+/* banner */
+.banner{background:linear-gradient(180deg,var(--vinho) 0,var(--vinho2) 100%);color:#fff;padding:22px 0 26px;border-top:1px solid rgba(255,255,255,.08)}
+.banner h1{font:700 clamp(26px,3.4vw,38px)/1.08 'Space Grotesk',sans-serif;margin:0 0 10px;max-width:760px}
+.banner h1 span{color:var(--pessego)}
+.banner p{margin:0;color:#ead6de;max-width:640px;font-size:17px}
+.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;padding:0;list-style:none}
+.selos li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* controles */
+.controles{position:sticky;top:0;z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
+.controles .box{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 400px}
+.chips button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--vinho);border-color:var(--vinho);color:#fff}
+.chips button span{opacity:.6;margin-left:4px}
+.ordem{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--tx2)}
+.ordem select{font:600 15px Manrope,sans-serif;padding:9px 12px;border:1px solid var(--borda);border-radius:10px;background:#fff;min-height:42px;color:var(--tx)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--pessego);outline-offset:2px}
+.info{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin:18px 0 14px;font-size:14px;color:var(--tx3)}
+.info strong{color:var(--tx)}
+/* cartões */
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,232px),1fr));gap:16px}
+.of{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);overflow:hidden;transition:box-shadow .15s,transform .15s}
+.of:hover{box-shadow:0 10px 28px -14px rgba(42,15,28,.35);transform:translateY(-2px)}
+.of .img{aspect-ratio:1;background:#fff;display:grid;place-items:center;border-bottom:1px solid var(--borda)}
+.of .img img{width:100%;height:100%;object-fit:contain;padding:10px}
+.of .img .ph{font:700 15px 'Space Grotesk',sans-serif;color:var(--tx3)}
+.of .desc{position:absolute;top:10px;left:10px;background:var(--verde);color:#fff;font:800 14px Manrope,sans-serif;padding:4px 9px;border-radius:8px}
+.of .corpo{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.of .loja{display:flex;justify-content:space-between;font-size:13px;color:var(--tx3);font-weight:600}
+.of .estrela{color:#b7791f}
+.of h3{font-size:15px;line-height:1.35;font-weight:600;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.of .precos{margin-top:auto;padding-top:4px}
+.of .por{font:800 24px Manrope,sans-serif;color:var(--tx);letter-spacing:-.3px}
+.of .de{font-size:14px;color:var(--tx2);font-weight:500}
+.of .eco{font-size:13px;color:var(--verde);font-weight:700}
+.of .btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px 14px;min-height:44px}
+.of .btn:hover{background:#43182d}
+.of .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
+.vazio{background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
+.aviso{font-size:13px;color:var(--tx3);margin:18px 0 0}
+/* como funciona */
+.como{padding:48px 0 56px}
+.como h2{font:700 clamp(24px,3vw,32px)/1.15 'Space Grotesk',sans-serif;margin:0 0 20px}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;counter-reset:p}
+.passos div{background:#fff;border:1px solid var(--borda);border-radius:var(--raio);padding:18px}
+.passos h3{margin:0 0 6px;font-size:16px}
+.passos p{margin:0;color:var(--tx2);font-size:15px}
+.feito{margin-top:22px;color:var(--tx2)}
+.feito a{color:var(--vinho);font-weight:700}
+footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
+footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:#fff}
+@media(max-width:700px){.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.of{transition:none}.of:hover{transform:none}}
+
+.barra .busca{flex:1 1 320px;max-width:460px;margin-left:auto;position:relative}
+.barra .busca input{width:100%;font:500 16px Manrope,sans-serif;padding:10px 14px 10px 40px;border-radius:10px;border:0;background:#fff;color:var(--tx);min-height:42px}
+.barra .busca svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--tx3);fill:none;stroke-width:2.2}
+.barra nav{margin-left:0}
+.faixa{background:var(--vinho2);color:#ead6de;font-size:14px}
+.faixa .box{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:9px;padding-bottom:9px}
+.faixa b{color:#fff}
+.faixa svg{width:14px;height:14px;stroke:var(--pessego);fill:none;stroke-width:2.6;vertical-align:-2px;margin-right:5px}
+.abas{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--borda);background:#fff}
+.abas .box{display:flex;gap:4px}
+.abas button{flex:none;font:700 15px Manrope,sans-serif;color:var(--tx2);background:none;border:0;border-bottom:3px solid transparent;padding:14px 14px 11px;cursor:pointer;min-height:48px}
+.abas button[aria-selected=true]{color:var(--vinho);border-bottom-color:var(--vinho)}
+.filtros2{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filtros2 select{font:600 15px Manrope,sans-serif;padding:9px 12px;border:1px solid var(--borda);border-radius:10px;background:#fff;min-height:42px;color:var(--tx)}
+.filtros2 select.ativo{border-color:var(--vinho);box-shadow:0 0 0 1px var(--vinho)}
+.limpar{font:700 14px Manrope,sans-serif;color:var(--vinho);background:none;border:0;cursor:pointer;padding:8px;text-decoration:underline}
+h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
+.destaques{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.destaques .of{flex-direction:row}
+.destaques .of .img{width:42%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--borda)}
+.destaques .of .por{font-size:26px}
+.destaques .voto span{display:none}
+.intro{margin:26px 0 4px}.intro h1{font:700 clamp(26px,3.4vw,38px)/1.1 'Space Grotesk',sans-serif;margin:0 0 8px}.intro p{margin:0;color:var(--tx2);max-width:680px;font-size:17px}
+.of .quando{font-size:12px;color:var(--tx3)}
+.recado-link{background:none;border:0;padding:6px 0 0;margin:0;font:600 12px Manrope,sans-serif;color:var(--tx3);text-decoration:underline;text-underline-offset:2px;cursor:pointer;align-self:center}
+.recado-link:hover{color:var(--vinho)}.recado-link.inline{font-size:inherit;padding:0;color:inherit;font-weight:700}
+.destaques .recado-link{display:none}
+#recado{border:0;border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);color:var(--tx);box-shadow:0 20px 60px rgba(42,15,28,.3)}
+#recado::backdrop{background:rgba(42,15,28,.45)}
+#recForm{padding:22px;display:flex;flex-direction:column;gap:12px;font:500 15px Manrope,sans-serif}
+#recForm h2{margin:0;font:700 20px 'Space Grotesk',sans-serif;color:var(--vinho)}
+.recSobre{margin:-6px 0 0;font-size:13px;color:var(--tx2)}
+#recForm fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
+#recForm legend{font-weight:700;margin-bottom:6px}
+#recForm label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+#recForm .campo{flex-direction:column;gap:5px;font-weight:600;font-size:14px}
+#recForm textarea,#recForm input[type=email]{font:inherit;font-weight:500;border:1px solid var(--borda);border-radius:10px;padding:9px 11px;width:100%;box-sizing:border-box}
+.recPriv{margin:-4px 0 0;font-size:12px;color:var(--tx3)}
+.recBotoes{display:flex;gap:10px;justify-content:flex-end}
+.recBotoes button{font:700 15px Manrope,sans-serif;border-radius:10px;padding:10px 18px;cursor:pointer;border:1px solid var(--vinho);background:var(--vinho);color:#fff}
+.recBotoes .sec{background:#fff;color:var(--vinho);border-color:var(--borda)}
+.recOk{margin:0;font-size:14px;font-weight:700;color:var(--verde)}
+.voto .c,.of .btn .c{display:none}
+.voto{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:6px}
+.prova{font-size:13px;font-weight:700;color:var(--vinho)}
+.origem{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}.origem.conf{color:#1f7a4d;background:#e8f5ee}.origem.loja-d{color:#5b4a52;background:#f1ecee}
+.aviso-verif{align-self:flex-start;font-size:12px;font-weight:700;color:#8a5a00;background:#fff3d6;border:1px solid #f0d08a;padding:2px 8px;border-radius:6px}
+.of.verif{opacity:.8}
+.voto button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px!important;border-radius:10px!important;font:700 12px Manrope,sans-serif;line-height:1.15;text-align:center;border:1px solid var(--borda);background:#fff;color:var(--tx2);border-radius:999px;padding:6px 10px;min-height:36px;cursor:pointer}
+.voto button svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
+.voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
+.voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
+.voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
 </style>
 </head>
 <body>
 
-<header>
+<header class="barra">
   <div class="box">
-    <a href="https://www.internova.com.br/index.html" class="marca" aria-label="Internova IT Services, início"><svg style="height:44px;width:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="-8 4 692 179" role="img" aria-label="Internova IT Services" xmlns:c2pa="http://c2pa.org/manifest"><path d="M7.6000000000000005 94.4V82.9L36.6 69.5Q38.6 68.6 40.55 67.94999999999999Q42.5 67.3 43.6 67.1Q42.5 66.9 40.5 66.35Q38.5 65.8 36.6 64.9L7.6000000000000005 51.4V39.699999999999996L52.400000000000006 60.8V73.3Z" fill="#ffb86b"/><path d="M67.6 100.0V88.6H86.8V56.3H70.1V45.0H98.80000000000001V88.6H115.80000000000001V100.0ZM91.8 35.8Q88.0 35.8 85.8 33.849999999999994Q83.6 31.89999999999999 83.6 28.599999999999994Q83.6 25.299999999999997 85.8 23.349999999999994Q88.0 21.39999999999999 91.8 21.39999999999999Q95.6 21.39999999999999 97.8 23.349999999999994Q100.0 25.299999999999997 100.0 28.599999999999994Q100.0 31.89999999999999 97.8 33.849999999999994Q95.6 35.8 91.8 35.8Z M127.7 100.0V45.0H139.9V55.5H143.3L139.9 58.4Q139.9 51.599999999999994 143.85000000000002 47.8Q147.8 44.0 154.7 44.0Q162.8 44.0 167.65 49.4Q172.5 54.8 172.5 63.9V100.0H160.0V65.19999999999999Q160.0 60.199999999999996 157.4 57.5Q154.8 54.8 150.1 54.8Q145.5 54.8 142.85 57.599999999999994Q140.2 60.4 140.2 65.6V100.0Z M216.0 100.0Q208.1 100.0 203.64999999999998 95.6Q199.2 91.2 199.2 83.5V56.3H184.3V45.0H199.2V29.5H211.8V45.0H232.9V56.3H211.8V83.5Q211.8 88.7 216.9 88.7H231.9V100.0Z M270.1 101.0Q263.1 101.0 257.9 98.3Q252.7 95.6 249.85 90.75Q247.0 85.9 247.0 79.4V65.6Q247.0 59.099999999999994 249.85 54.25Q252.7 49.4 257.9 46.7Q263.1 44.0 270.1 44.0Q277.0 44.0 282.15 46.7Q287.3 49.4 290.15 54.25Q293.0 59.099999999999994 293.0 65.6V75.5H259.1V79.4Q259.1 85.2 261.9 88.15Q264.7 91.1 270.2 91.1Q274.4 91.1 277.0 89.65Q279.6 88.2 280.3 85.4H292.6Q291.2 92.5 285.04999999999995 96.75Q278.9 101.0 270.1 101.0ZM280.9 68.5V65.5Q280.9 59.8 278.2 56.75Q275.5 53.699999999999996 270.1 53.699999999999996Q264.7 53.699999999999996 261.9 56.8Q259.1 59.9 259.1 65.6V67.69999999999999L281.8 67.5Z M309.4 100.0V45.0H321.2V55.5H324.3L320.6 61.9Q320.6 53.0 324.6 48.5Q328.6 44.0 336.4 44.0Q345.3 44.0 350.4 49.5Q355.5 55.0 355.5 64.69999999999999V68.7H342.4V65.6Q342.4 60.3 339.65 57.4Q336.9 54.5 332.1 54.5Q327.2 54.5 324.54999999999995 57.4Q321.9 60.3 321.9 65.6V100.0Z M367.7 100.0V45.0H379.9V55.5H383.3L379.9 58.4Q379.9 51.599999999999994 383.85 47.8Q387.8 44.0 394.7 44.0Q402.8 44.0 407.65 49.4Q412.5 54.8 412.5 63.9V100.0H400.0V65.19999999999999Q400.0 60.199999999999996 397.4 57.5Q394.8 54.8 390.1 54.8Q385.5 54.8 382.85 57.599999999999994Q380.2 60.4 380.2 65.6V100.0Z M450.0 100.9Q443.0 100.9 437.85 98.25Q432.7 95.6 429.85 90.75Q427.0 85.9 427.0 79.3V65.69999999999999Q427.0 59.099999999999994 429.85 54.25Q432.7 49.4 437.85 46.75Q443.0 44.099999999999994 450.0 44.099999999999994Q457.1 44.099999999999994 462.20000000000005 46.75Q467.3 49.4 470.15 54.25Q473.0 59.099999999999994 473.0 65.6V79.3Q473.0 85.9 470.15 90.75Q467.3 95.6 462.20000000000005 98.25Q457.1 100.9 450.0 100.9ZM450.0 90.0Q455.0 90.0 457.75 87.25Q460.5 84.5 460.5 79.3V65.69999999999999Q460.5 60.4 457.75 57.7Q455.0 55.0 450.0 55.0Q445.1 55.0 442.3 57.7Q439.5 60.4 439.5 65.69999999999999V79.3Q439.5 84.5 442.3 87.25Q445.1 90.0 450.0 90.0Z M502.0 100.0 483.9 45.0H496.7L507.2 78.4Q508.1 81.4 508.95000000000005 84.6Q509.8 87.8 510.2 89.7Q510.7 87.8 511.5 84.6Q512.3 81.4 513.1 78.5L523.4 45.0H536.1L518.1 100.0Z M563.9 101.0Q555.4 101.0 550.5 96.5Q545.6 92.0 545.6 84.4Q545.6 76.3 551.0 71.9Q556.4 67.5 566.3 67.5H580.0V62.8Q580.0 58.8 577.4 56.55Q574.8 54.3 570.3 54.3Q566.2 54.3 563.5 56.099999999999994Q560.8 57.9 560.3 61.0H548.1Q549.0 53.199999999999996 555.1 48.599999999999994Q561.2 44.0 570.7 44.0Q580.8 44.0 586.65 49.05Q592.5 54.099999999999994 592.5 62.699999999999996V100.0H580.4V90.4H578.4L580.4 87.7Q580.4 93.8 575.9 97.4Q571.4 101.0 563.9 101.0ZM568.0 91.6Q573.3 91.6 576.65 88.9Q580.0 86.2 580.0 81.9V75.2H566.5Q562.7 75.2 560.4000000000001 77.4Q558.1 79.6 558.1 83.2Q558.1 87.1 560.75 89.35Q563.4 91.6 568.0 91.6Z" fill="#ffffff"/><path d="M643.00 31.00C644.55 47.43 657.57 60.45 674.00 62.00C657.57 63.55 644.55 76.57 643.00 93.00C641.45 76.57 628.43 63.55 612.00 62.00C628.43 60.45 641.45 47.43 643.00 31.00Z" fill="#ffb86b"/><path d="M2.6250000000000004 165.85 15.05 132.95H18.375L5.95 165.85Z M23.625000000000004 165.85 36.050000000000004 132.95H39.375L26.950000000000003 165.85Z M65.97500000000001 162.0V159.13H72.80000000000001V145.62H66.85000000000001V142.75H75.95000000000002V159.13H82.42500000000001V162.0ZM74.02500000000002 139.285Q72.87000000000002 139.285 72.20500000000001 138.69Q71.54000000000002 138.095 71.54000000000002 137.07999999999998Q71.54000000000002 136.03 72.20500000000001 135.41750000000002Q72.87000000000002 134.805 74.02500000000002 134.805Q75.18 134.805 75.84500000000001 135.41750000000002Q76.51000000000002 136.03 76.51000000000002 137.07999999999998Q76.51000000000002 138.095 75.84500000000001 138.69Q75.18 139.285 74.02500000000002 139.285Z M96.60000000000002 162.0Q94.11500000000001 162.0 92.73250000000002 160.67000000000002Q91.35000000000001 159.34 91.35000000000001 156.925V145.62H85.92500000000001V142.75H91.35000000000001V137.325H94.50000000000001V142.75H102.20000000000002V145.62H94.50000000000001V156.925Q94.50000000000001 159.13 96.60000000000002 159.13H101.85000000000002V162.0Z M135.90500000000003 162.28Q133.94500000000002 162.28 132.4925 161.66750000000002Q131.04000000000002 161.055 130.1825 159.935Q129.32500000000002 158.815 129.15 157.275H132.3Q132.51000000000002 158.29 133.4375 158.885Q134.365 159.48 135.90500000000003 159.48H137.37500000000003Q139.23000000000002 159.48 140.14000000000001 158.7275Q141.05 157.975 141.05 156.715Q141.05 155.49 140.22750000000002 154.7725Q139.40500000000003 154.055 137.79500000000002 153.81L135.205 153.39Q132.37 152.9 130.9875 151.6225Q129.60500000000002 150.345 129.60500000000002 147.895Q129.60500000000002 145.305 131.25 143.8875Q132.895 142.47 136.185 142.47H137.51500000000001Q140.28000000000003 142.47 141.96000000000004 143.765Q143.64000000000001 145.06 143.99 147.265H140.84Q140.63000000000002 146.355 139.79000000000002 145.8125Q138.95000000000002 145.27 137.51500000000001 145.27H136.185Q134.4 145.27 133.57750000000001 145.935Q132.75500000000002 146.6 132.75500000000002 147.93Q132.75500000000002 149.12 133.45500000000004 149.68Q134.15500000000003 150.24 135.66000000000003 150.485L138.25000000000003 150.905Q141.365 151.395 142.78250000000003 152.72500000000002Q144.20000000000002 154.055 144.20000000000002 156.575Q144.20000000000002 159.235 142.5025 160.7575Q140.805 162.28 137.37500000000003 162.28Z M157.50000000000003 162.35Q155.22500000000002 162.35 153.52750000000003 161.44Q151.83000000000004 160.53 150.90250000000003 158.8675Q149.97500000000002 157.205 149.97500000000002 155.0V149.75Q149.97500000000002 147.51 150.90250000000003 145.865Q151.83000000000004 144.22 153.52750000000003 143.31Q155.22500000000002 142.4 157.50000000000003 142.4Q159.77500000000003 142.4 161.47250000000003 143.31Q163.17000000000002 144.22 164.09750000000003 145.865Q165.02500000000003 147.51 165.02500000000003 149.75V153.145H153.05500000000004V155.0Q153.05500000000004 157.275 154.21000000000004 158.48250000000002Q155.36500000000004 159.69 157.50000000000003 159.69Q159.32000000000002 159.69 160.44000000000003 159.04250000000002Q161.56000000000003 158.395 161.80500000000004 157.1H164.95500000000004Q164.64000000000004 159.515 162.59250000000003 160.9325Q160.54500000000002 162.35 157.50000000000003 162.35ZM161.94500000000002 151.045V149.75Q161.94500000000002 147.475 160.8075 146.25Q159.67000000000002 145.025 157.50000000000003 145.025Q155.36500000000004 145.025 154.21000000000004 146.25Q153.05500000000004 147.475 153.05500000000004 149.75V150.765H162.19000000000003Z M171.88500000000002 162.0V142.75H174.96500000000003V146.425H175.70000000000002L174.68500000000003 148.7Q174.68500000000003 145.585 176.03250000000003 143.9925Q177.38000000000002 142.4 180.04000000000002 142.4Q183.08500000000004 142.4 184.88750000000005 144.3075Q186.69000000000003 146.215 186.69000000000003 149.47V150.625H183.54000000000002V149.75Q183.54000000000002 147.475 182.43750000000003 146.26749999999998Q181.33500000000004 145.06 179.30500000000004 145.06Q177.31000000000003 145.06 176.1725 146.285Q175.03500000000003 147.51 175.03500000000003 149.75V162.0Z M197.36500000000004 162.0 190.92500000000004 142.75H194.14500000000004L198.41500000000002 155.7Q198.80000000000004 156.855 199.11500000000004 157.9225Q199.43000000000004 158.99 199.57000000000002 159.585Q199.74500000000003 158.99 200.06000000000003 157.9225Q200.37500000000003 156.855 200.72500000000002 155.7L204.89000000000004 142.75H208.07500000000005L201.63500000000002 162.0Z M212.97500000000002 162.0V159.13H219.80000000000004V145.62H213.85000000000002V142.75H222.95000000000002V159.13H229.42500000000004V162.0ZM221.02500000000003 139.285Q219.87000000000003 139.285 219.20500000000004 138.69Q218.54000000000002 138.095 218.54000000000002 137.07999999999998Q218.54000000000002 136.03 219.20500000000004 135.41750000000002Q219.87000000000003 134.805 221.02500000000003 134.805Q222.18000000000004 134.805 222.84500000000003 135.41750000000002Q223.51000000000005 136.03 223.51000000000005 137.07999999999998Q223.51000000000005 138.095 222.84500000000003 138.69Q222.18000000000004 139.285 221.02500000000003 139.285Z M241.64000000000004 162.35Q239.33000000000004 162.35 237.59750000000003 161.475Q235.86500000000004 160.6 234.92000000000002 158.9375Q233.97500000000002 157.275 233.97500000000002 155.0V149.75Q233.97500000000002 147.44 234.92000000000002 145.79500000000002Q235.86500000000004 144.15 237.59750000000003 143.275Q239.33000000000004 142.4 241.64000000000004 142.4Q244.96500000000003 142.4 246.99500000000003 144.185Q249.02500000000003 145.97 249.13000000000002 149.05H245.98000000000002Q245.87500000000003 147.195 244.7375 146.1975Q243.60000000000002 145.2 241.64000000000004 145.2Q239.57500000000002 145.2 238.35000000000002 146.3725Q237.12500000000003 147.545 237.12500000000003 149.715V155.0Q237.12500000000003 157.17 238.35000000000002 158.36Q239.57500000000002 159.55 241.64000000000004 159.55Q243.60000000000002 159.55 244.7375 158.53500000000003Q245.87500000000003 157.52 245.98000000000002 155.7H249.13000000000002Q249.02500000000003 158.78 246.99500000000003 160.565Q244.96500000000003 162.35 241.64000000000004 162.35Z M262.50000000000006 162.35Q260.225 162.35 258.52750000000003 161.44Q256.83000000000004 160.53 255.90250000000003 158.8675Q254.97500000000002 157.205 254.97500000000002 155.0V149.75Q254.97500000000002 147.51 255.90250000000003 145.865Q256.83000000000004 144.22 258.52750000000003 143.31Q260.225 142.4 262.50000000000006 142.4Q264.77500000000003 142.4 266.4725 143.31Q268.17 144.22 269.0975 145.865Q270.02500000000003 147.51 270.02500000000003 149.75V153.145H258.055V155.0Q258.055 157.275 259.21000000000004 158.48250000000002Q260.365 159.69 262.50000000000006 159.69Q264.32000000000005 159.69 265.44000000000005 159.04250000000002Q266.56000000000006 158.395 266.805 157.1H269.95500000000004Q269.64000000000004 159.515 267.59250000000003 160.9325Q265.545 162.35 262.50000000000006 162.35ZM266.94500000000005 151.045V149.75Q266.94500000000005 147.475 265.8075 146.25Q264.67 145.025 262.50000000000006 145.025Q260.365 145.025 259.21000000000004 146.25Q258.055 147.475 258.055 149.75V150.765H267.19000000000005Z M282.9050000000001 162.28Q280.94500000000005 162.28 279.49250000000006 161.66750000000002Q278.0400000000001 161.055 277.18250000000006 159.935Q276.32500000000005 158.815 276.15000000000003 157.275H279.30000000000007Q279.51000000000005 158.29 280.43750000000006 158.885Q281.36500000000007 159.48 282.9050000000001 159.48H284.37500000000006Q286.2300000000001 159.48 287.1400000000001 158.7275Q288.05000000000007 157.975 288.05000000000007 156.715Q288.05000000000007 155.49 287.2275000000001 154.7725Q286.4050000000001 154.055 284.7950000000001 153.81L282.20500000000004 153.39Q279.37000000000006 152.9 277.98750000000007 151.6225Q276.6050000000001 150.345 276.6050000000001 147.895Q276.6050000000001 145.305 278.25000000000006 143.8875Q279.89500000000004 142.47 283.18500000000006 142.47H284.51500000000004Q287.2800000000001 142.47 288.96000000000004 143.765Q290.64000000000004 145.06 290.99000000000007 147.265H287.84000000000003Q287.63000000000005 146.355 286.7900000000001 145.8125Q285.95000000000005 145.27 284.51500000000004 145.27H283.18500000000006Q281.40000000000003 145.27 280.57750000000004 145.935Q279.75500000000005 146.6 279.75500000000005 147.93Q279.75500000000005 149.12 280.45500000000004 149.68Q281.1550000000001 150.24 282.6600000000001 150.485L285.25000000000006 150.905Q288.36500000000007 151.395 289.7825 152.72500000000002Q291.20000000000005 154.055 291.20000000000005 156.575Q291.20000000000005 159.235 289.50250000000005 160.7575Q287.80500000000006 162.28 284.37500000000006 162.28Z" fill="#ffffff" fill-opacity=".72"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxY2E1N2ZlOC0xYWU0LTRiYzEtYTk0NC05ZWMyNjA4MzRmM2QAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJUj8C4S+2N02huvw4WmRlUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowNjE5YWViZS02ODRmLTRjYTUtOGJhNy0wNWE1MWIyNWQzOTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo7DzkPffuAFMXiXcM75xpJwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9khCAFbjDPR7VIoo8SABS6lkxKgS1nPBRsQIVzl/nZmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGAliYjpK1VxpcojbYMcqQoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHeVNvqGBMz8tfbhRpnpBd7iyJ5/G37sJ4LsNGK/bdLKZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTI2Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFjYTU3ZmU4LTFhZTQtNGJjMS1hOTQ0LTllYzI2MDgzNGYzZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY5YTkyMDE2LTM3YTEtNDQ0Mi05Y2VhLTZkMGZmY2Q4YmRjNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD2SEIAVuMM9HtUiijxIAFLqWTEqBLWc8FGxAhXOX+dmaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+Bwoq8s1BUok8DwNiPOFevBym5lK70Uy+eZJCtomW9eiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgge0vfZjKprXBFjTWT/SL0ObhHjgNHF2yIYjOYUlRB+nB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBy1nPRYlVxCvm9/i+paCY7lDAvRgmOE1h92iWpKxq7xK/3IaxWFHHlB7zpNKq+lyfMYBtbP8hT2R4sKkhzRIpg=</c2pa:manifest></metadata></svg></a>
-    <nav>
-      <a href="https://www.internova.com.br/index.html">Início</a>
-      <a href="https://www.internova.com.br/servicos.html">Serviços</a>
-      <a href="https://www.internova.com.br/sites.html">Sites e pacotes</a>
-      <a href="https://www.internova.com.br/duvidas.html">Dúvidas</a>
-      <a href="/" aria-current="page">Buscador de ofertas</a>
-    </nav>
-    <a class="btn" href="https://wa.me/5531998300014?text=Oi%2C%20vi%20o%20site%20da%20Internova%20e%20quero%20saber%20mais" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#1a0811"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.6-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.8 1.1.2.1.4.1.5 0l.8-.9c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>Fale com a gente</span></a>
+    <a class="marca" href="./" aria-label="Radar Internova, início"><img src="logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
+    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></label>
+    <nav aria-label="Site da Internova"><a href="#como">Como funciona</a></nav>
   </div>
 </header>
 
-<main>
-<section class="of-topo">
+<section class="banner">
   <div class="box">
-    <div class="titulo" style="margin-bottom:0"><small>Buscador de ofertas</small></div>
-    <h1>Desconto de verdade, conferido no histórico.</h1>
-    <p>O buscador da Internova acompanha o preço de milhares de anúncios todos os dias. Aqui só aparece o que está bem abaixo do que aquele mesmo anúncio costuma custar, sem cair no "De R$ 999 por R$ 499" inventado. Os produtos são vendidos pelas próprias lojas, como a Shopee, e não pela Internova.</p>
-    <p class="aviso" id="atualizado"></p>
-    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria"></div>
-    <div class="grade" id="grade" aria-live="polite"></div>
-    <p class="aviso">Preços e estoque mudam rápido. Confira o valor na loja antes de comprar. Os links são de afiliado: se você comprar por eles, a Internova recebe uma pequena comissão da loja, sem custo a mais pra você.</p>
+    <h1>Os melhores descontos. <span>Nós vasculhamos e encontramos pra você.</span></h1>
+    <p>Reunimos as melhores ofertas da Shopee e do Mercado Livre e mostramos de onde vem cada desconto.</p>
+    <ul class="selos">
+      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Shopee: preço conferido no histórico</li>
+      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Mercado Livre: só acima de 50% off</li>
+      <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Compra direto na loja</li>
+    </ul>
   </div>
 </section>
 
-<section>
+<div class="abas" role="tablist" aria-label="Ordem das ofertas"><div class="box" id="abas">
+  <button role="tab" data-o="melhores" aria-selected="true">Melhores</button>
+  <button role="tab" data-o="recentes" aria-selected="false">Mais recentes</button>
+  <button role="tab" data-o="desc" aria-selected="false">Maior desconto</button>
+  <button role="tab" data-o="menor" aria-selected="false">Menor preço</button>
+</div></div>
+
+<div class="controles">
   <div class="box">
-    <div class="titulo"><small>Como a gente escolhe</small><h2>Quatro filtros antes de uma oferta entrar aqui.</h2></div>
-    <div class="como">
-      <div><h3>Preço de costume</h3><p>A referência é o histórico do próprio anúncio, de pelo menos três dias, e não o "De:" que a loja mostra.</p></div>
-      <div><h3>Sem preço inflado</h3><p>Se o preço subiu pouco antes da promoção, vale o valor mais antigo, que é o mais baixo.</p></div>
-      <div><h3>Loja bem avaliada</h3><p>Só entram anúncios com nota alta e muitas vendas. Peça avulsa, refil e usado ficam de fora.</p></div>
-      <div><h3>Conferido de novo</h3><p>Antes de publicar, o buscador abre o anúncio outra vez para confirmar preço e estoque.</p></div>
+    <div class="chips" id="cats" role="group" aria-label="Categorias"></div>
+    <div class="filtros2">
+      <select id="loja" aria-label="Loja"></select>
+      <select id="data" aria-label="Data">
+        <option value="">Qualquer data</option>
+        <option value="24">Últimas 24 horas</option>
+        <option value="72">Últimos 3 dias</option>
+        <option value="168">Últimos 7 dias</option>
+      </select>
+      <button class="limpar" id="limpar" type="button" hidden>Limpar filtros</button>
     </div>
-    <p class="feito">Esse buscador foi feito pela Internova. Quer uma automação assim para o seu negócio? <a href="https://www.internova.com.br/servicos.html#automacoes">Veja os serviços</a>.</p>
+  </div>
+</div>
+
+<main class="box">
+  <section id="blocoDestaques">
+    <h2 class="sec">Destaques do dia</h2>
+    <div class="destaques" id="destaques"></div>
+  </section>
+  <h2 class="sec" id="tituloLista">Todas as ofertas</h2>
+  <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
+  <div class="grade" id="grade" aria-live="polite"></div>
+  <p class="aviso">Os produtos são vendidos pelas lojas parceiras. Confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
+</main>
+
+<section class="como" id="como">
+  <div class="box">
+    <h2>Como selecionamos as ofertas</h2>
+    <div class="passos">
+      <div><h3>Shopee: histórico de preço</h3><p>Comparamos com o preço dos dias anteriores, não com o "De:" da loja. Aumento logo antes da promoção não conta.</p></div>
+      <div><h3>Mercado Livre: desconto da loja</h3><p>Usamos o desconto anunciado pelo Mercado Livre e só mostramos a partir de 50%. Essas ofertas aparecem com o selo "Desconto da loja".</p></div>
+      <div><h3>Lojas bem avaliadas</h3><p>Na Shopee, nota 4,5+ e alto volume de vendas. Sem usados nem peças avulsas.</p></div>
+      <div><h3>Avaliação de quem compra</h3><p>Desconto bom de verdade? "No alvo!". Desconto fraco ou preço inflado? "Alarme falso". Esgotou ou o preço subiu? "Saiu do radar". Ofertas com muitos alertas vão para o fim da lista e são conferidas pela nossa equipe.</p></div>
+    </div>
+    <p class="feito">Este buscador é um projeto da Internova. Precisa de uma automação para o seu negócio? <a href="https://www.internova.com.br/servicos.html">Fale com a gente</a>.</p>
+    <p class="feito">Achou um erro na página ou quer sugerir algo? <button type="button" class="recado-link inline" data-id="geral" data-t="">Mande um recado</button>.</p>
   </div>
 </section>
-</main>
+
+<dialog id="recado" aria-labelledby="recTit">
+  <form id="recForm" method="dialog">
+    <h2 id="recTit">Fale com a gente</h2>
+    <p class="recSobre" id="recSobre"></p>
+    <fieldset><legend>O que aconteceu?</legend>
+      <label><input type="radio" name="tipo" value="acabou" checked> O desconto acabou ou o preço mudou</label>
+      <label><input type="radio" name="tipo" value="link"> O link não abre</label>
+      <label><input type="radio" name="tipo" value="erro"> A página deu erro</label>
+      <label><input type="radio" name="tipo" value="outro"> Outra coisa</label>
+    </fieldset>
+    <label class="campo">Quer contar mais? (opcional)<textarea name="texto" maxlength="500" rows="3"></textarea></label>
+    <label class="campo">Seu e-mail, se quiser resposta (opcional)<input type="email" name="contato" maxlength="120" autocomplete="email"></label>
+    <p class="recPriv">Usamos o e-mail só para responder este recado.</p>
+    <div class="recBotoes"><button type="button" id="recFechar" class="sec">Cancelar</button><button type="submit" id="recEnviar">Enviar</button></div>
+    <p class="recOk" id="recOk" role="status"></p>
+  </form>
+</dialog>
 
 <footer>
   <div class="box">
-    <span>© 2026 Internova IT Services. Tecnologia sob medida para profissionais e pequenos negócios.</span>
-    <span><a href="https://www.internova.com.br/index.html">início</a> · <a href="https://www.internova.com.br/servicos.html">serviços</a> · <a href="https://www.internova.com.br/sites.html">sites e pacotes</a> · <a href="https://www.internova.com.br/duvidas.html">dúvidas</a> · <a href="/">buscador de ofertas</a></span>
+    <span>© 2026 Internova IT Services</span>
+    <span><a href="https://www.internova.com.br/">www.internova.com.br</a></span>
   </div>
 </footer>
 
-<script id="dados" type="application/json">{"atualizado": "2026-12-17T02:30:00-03:00", "exemplo": true, "ofertas": [{"t": "Smart TV Semp 43\" 43S42R Full HD Roku TV Dolby Audio Wi-Fi", "loja": "Shopee", "cat": "TV e vídeo", "costume": 2593.99, "hoje": 1539.99, "link": "https://shopee.com.br/product/359168917/52118023642", "img": "", "nota": 4.9}, {"t": "Compressor de ar portátil 12V com power bank e auxiliar de partida", "loja": "Shopee", "cat": "Carro", "costume": 279.99, "hoje": 162.99, "link": "https://shopee.com.br/product/1800842338/22995004907", "img": "", "nota": 4.8}, {"t": "Estojo rígido HEYSTOP para Nintendo Switch 2, com alça", "loja": "Amazon", "cat": "Games", "costume": 169.0, "hoje": 129.99, "link": "https://www.amazon.com.br/dp/B0F2FJLBB2", "img": "", "nota": 4.7}, {"t": "Cafeteira elétrica com jarra, 600 ml, 15 xícaras, 550 W", "loja": "Shopee", "cat": "Casa", "costume": 99.9, "hoje": 79.99, "link": "https://shopee.com.br/product/1542724420/56018568715", "img": "", "nota": 4.7}, {"t": "Mouse sem fio Logitech M240, Bluetooth, clique silencioso", "loja": "Amazon", "cat": "Informática", "costume": 89.9, "hoje": 71.92, "link": "https://www.amazon.com.br/dp/B0DTJKLBBQ", "img": "", "nota": 4.8}, {"t": "Depurador de ar Suggar Slim de embutir 60 cm, inox, 110 V", "loja": "Amazon", "cat": "Casa", "costume": 695.55, "hoje": 570.08, "link": "https://www.amazon.com.br/dp/B081FKSGPP", "img": "", "nota": 4.6}, {"t": "Secador de cabelo Taiff Style Profissional 2000 W", "loja": "Shopee", "cat": "Beleza", "costume": 274.46, "hoje": 233.29, "link": "https://shopee.com.br/product/1186779187/18797677549", "img": "", "nota": 4.9}]}</script>
 <script>
 {
 const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const grade=document.getElementById('grade'),filtros=document.getElementById('filtros');
-let ofertas=[],cat='Todas';
+const $=id=>document.getElementById(id);
+const semAcento=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const f={ordem:'melhores',cat:'Todas',loja:'',data:'',busca:''};
+let ofertas=[];
+// Votos ficam no Supabase (projeto buscador-de-ofertas). A chave abaixo é a pública
+// (publishable): só deixa chamar votar() e contagens(); a tabela fica fechada.
+const SB='https://ucujbgkwzuednwfzhvbg.supabase.co',SBK='sb_publishable_MeKSVlQtUgXMzCJLf5g_fw_h4VbdPKx';
+const rpc=(fn,corpo)=>fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json'},body:JSON.stringify(corpo||{})});
+let meus={};try{meus=JSON.parse(localStorage.getItem('votos')||'{}')}catch(e){}
+let aparelho='';try{aparelho=localStorage.getItem('aparelho')||'';if(!aparelho){aparelho=crypto.randomUUID();localStorage.setItem('aparelho',aparelho)}}catch(e){aparelho=crypto.randomUUID()}
+const campo={1:'compras',2:'naovale','-1':'avisos'};
+function enviar(id,v){
+  const o=ofertas.find(x=>x.id===id),antes=meus[id]||0;
+  if(o){if(antes)o[campo[antes]]=Math.max(0,(o[campo[antes]]||0)-1);if(v)o[campo[v]]=(o[campo[v]]||0)+1;}
+  if(v)meus[id]=v;else delete meus[id];
+  try{localStorage.setItem('votos',JSON.stringify(meus))}catch(e){}
+  rpc('votar',{p_oferta:id,p_aparelho:aparelho,p_voto:v}).catch(()=>{});
+}
+const pct=o=>Math.round((1-o.hoje/o.costume)*100);
+const eco=o=>o.costume-o.hoje;
+const horas=o=>o.desde?(Date.now()-new Date(o.desde))/36e5:999;
+const nota=o=>pct(o)+6*Math.log10(1+eco(o))+((o.compras||0)*4)-((o.naovale||0)*5);
+// Ninguém tira oferta do ar só com cliques. Com 3+ alertas (Não vale + Acabou) e mais alertas
+// que compras, a oferta vai pro fim da lista com o selo "Em verificação". Quando os votos
+// estiverem no servidor, o robô confere o preço na hora e, se continuar em dúvida, avisa a Gabi por e-mail.
+const alertas=o=>(o.avisos||0)+(o.naovale||0);
+const emVerificacao=o=>alertas(o)>=3&&alertas(o)>(o.compras||0);
+function quando(o){if(!o.desde)return'';const h=horas(o);return h<1?'Oferta há menos de 1 h':h<24?'Oferta há '+Math.round(h)+' h':'Oferta há '+Math.round(h/24)+(Math.round(h/24)===1?' dia':' dias');}
+const ic={sim:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>',fraco:'<svg viewBox="0 0 24 24"><path d="M8.7 3.6A6 6 0 0 1 18 8c0 4.3 1.2 6.6 2 7.6M6.3 6.3A6 6 0 0 0 6 8c0 7-3 9-3 9h14"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/><path d="m2 2 20 20"/></svg>',nao:'<svg viewBox="0 0 24 24"><path d="M19.1 4.9A10 10 0 1 1 4.9 19.1"/><path d="M16.2 7.8A6 6 0 1 1 7.8 16.2"/><circle cx="12" cy="12" r="1.5"/><path d="m13 11 6-6"/></svg>'};
 function cartao(o){
-  const pct=Math.round((1-o.hoje/o.costume)*100);
-  const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="cat">${esc(o.cat)}</span>`;
-  return `<article class="of"><div class="img">${img}<span class="desc">-${pct}%</span></div><div class="corpo">
-  <span class="loja">${esc(o.loja)}${o.nota?' · nota '+esc(o.nota):''}</span><h3>${esc(o.t)}</h3>
-  <div class="precos"><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="por">${brl(o.hoje)}</div></div>
-  <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver na ${esc(o.loja)}</a></div></article>`;
+  const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.cat)}</span>`;
+  const v=meus[o.id];
+  const ver=emVerificacao(o);
+  return `<article class="of${ver?' verif':''}"><div class="img">${img}</div><span class="desc">-${pct(o)}%</span><div class="corpo">
+  <div class="loja"><span>${esc(o.loja)}</span>${o.nota?`<span class="estrela">★ ${esc(String(o.nota).replace('.',','))}</span>`:''}</div>
+  <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
+  <span class="quando">${esc(quando(o))}</span>
+  ${o.conferido===false?'<span class="origem loja-d" title="Desconto anunciado pela própria loja, sem histórico nosso">Desconto da loja</span>':'<span class="origem conf" title="Preço comparado com o histórico do próprio produto">Preço conferido</span>'}
+  ${ver?'<span class="aviso-verif" title="Leitores avisaram que o desconto pode ter acabado ou não ser real. Estamos conferindo o preço.">Em verificação</span>':''}
+  <div class="precos"><div class="por">${brl(o.hoje)}</div><div class="de">Costuma custar <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div></div>
+  <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener"><span class="l">Ver ${/^Mercado/.test(o.loja)?"no":"na"} ${esc(o.loja)}</span><span class="c">Ver ${/^Mercado/.test(o.loja)?"no ML":"na "+esc(o.loja)}</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  ${o.compras?`<span class="prova">${o.compras} ${o.compras===1?'pessoa acertou no alvo':'pessoas acertaram no alvo'}</span>`:''}
+  <div class="voto" data-id="${esc(o.id||'')}">
+    <button type="button" class="sim" data-v="1" aria-pressed="${v===1}" title="Desconto bom de verdade">${ic.sim}<span class="l">No alvo!</span><span class="c">Alvo!</span></button>
+    <button type="button" class="fraco" data-v="2" aria-pressed="${v===2}" title="Desconto fraco, preço inflado ou não é desconto de verdade">${ic.fraco}<span class="l">Alarme falso</span><span class="c">Falso</span></button>
+    <button type="button" class="nao" data-v="-1" aria-pressed="${v===-1}" title="O preço subiu ou o produto esgotou">${ic.nao}<span class="l">Saiu do radar</span><span class="c">Saiu</span></button></div>
+  <button type="button" class="recado-link" data-id="${esc(o.id||'')}" data-t="${esc(o.t)}" title="Avise a gente se algo estiver errado com esta oferta">Algo errado?</button>
+  </div></article>`;
+}
+const ordens={melhores:(a,b)=>nota(b)-nota(a),recentes:(a,b)=>horas(a)-horas(b),desc:(a,b)=>pct(b)-pct(a),menor:(a,b)=>a.hoje-b.hoje};
+function filtradas(){
+  const q=semAcento(f.busca.trim());
+  return ofertas.filter(o=>(f.cat==='Todas'||o.cat===f.cat)&&(!f.loja||o.loja===f.loja)&&(!f.data||horas(o)<=+f.data)&&(!q||q.split(/\s+/).every(p=>semAcento(o.t+' '+o.cat).includes(p))));
 }
 function desenha(){
-  const lista=ofertas.filter(o=>cat==='Todas'||o.cat===cat);
-  grade.innerHTML=lista.length?lista.map(cartao).join(''):'<p class="vazio">Nenhuma oferta boa nessa categoria agora. O buscador confere de novo em algumas horas.</p>';
-  filtros.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+  const filtrando=f.cat!=='Todas'||f.loja||f.data||f.busca.trim();
+  const l=filtradas().sort((a,b)=>(emVerificacao(a)-emVerificacao(b))||ordens[f.ordem](a,b));
+  const top=filtrando?[]:ofertas.filter(o=>!emVerificacao(o)).sort(ordens.melhores).slice(0,3);
+  $('blocoDestaques').hidden=!top.length||ofertas.length<6;
+  $('destaques').innerHTML=top.map(cartao).join('');
+  $('tituloLista').textContent=f.busca.trim()?`Resultados para "${f.busca.trim()}"`:filtrando?'Ofertas filtradas':'Todas as ofertas';
+  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhuma oferta com esses filtros agora. Novas ofertas a cada 6 horas.</p>';
+  $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'oferta':'ofertas'}`;
+  document.querySelectorAll('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===f.cat));
+  document.querySelectorAll('#abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.o===f.ordem));
+  $('loja').classList.toggle('ativo',!!f.loja);$('data').classList.toggle('ativo',!!f.data);
+  $('limpar').hidden=!filtrando;
 }
 function monta(d){
-  ofertas=(d.ofertas||[]).filter(o=>o.hoje<o.costume).sort((a,b)=>b.hoje/b.costume<a.hoje/a.costume?1:-1);
-  const cats=['Todas',...new Set(ofertas.map(o=>o.cat))];
-  filtros.innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}">${esc(c)}</button>`).join('');
-  const quando=d.atualizado?new Date(d.atualizado).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short',timeZone:'America/Sao_Paulo'}):'';
-  document.getElementById('atualizado').textContent=(quando?'Atualizado em '+quando+'. ':'')+(d.exemplo?'Exemplo com preços que o buscador achou em 16 e 17/12. As ofertas ao vivo entram em breve.':'');
+  ofertas=(d.ofertas||[]).filter(o=>o.hoje<o.costume);
+  const n={};ofertas.forEach(o=>n[o.cat]=(n[o.cat]||0)+1);
+  $('cats').innerHTML=[['Todas',ofertas.length],...Object.entries(n).sort((a,b)=>b[1]-a[1])].map(([c,q])=>`<button type="button" data-c="${esc(c)}">${esc(c)}<span>${q}</span></button>`).join('');
+  const lojas=[...new Set(ofertas.map(o=>o.loja))];
+  $('loja').innerHTML='<option value="">Todas as lojas</option>'+lojas.map(l=>`<option>${esc(l)}</option>`).join('');
+  if(d.atualizado){const h=Math.max(0,Math.round((Date.now()-new Date(d.atualizado))/36e5));
+    $('atualizado').textContent='Preços conferidos '+(h<1?'há menos de 1 hora':h===1?'há 1 hora':'há '+h+' horas');}
   desenha();
 }
-filtros.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;desenha();}});
-const reserva=JSON.parse(document.getElementById('dados').textContent);
-monta(reserva);
-fetch('ofertas.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.ofertas)monta(d)}).catch(()=>{});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f.cat=b.dataset.c;desenha();}});
+$('abas').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f.ordem=b.dataset.o;desenha();}});
+$('loja').addEventListener('change',e=>{f.loja=e.target.value;desenha();});
+$('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
+$('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
+$('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
+document.addEventListener('click',e=>{const b=e.target.closest('.voto button');if(!b)return;const id=b.parentElement.dataset.id;if(!id)return;const v=+b.dataset.v;enviar(id,meus[id]===v?0:v);desenha();});
+const dlg=$('recado');let recId='geral';
+document.addEventListener('click',e=>{const b=e.target.closest('.recado-link');if(!b)return;recId=b.dataset.id||'geral';
+  $('recForm').reset();$('recOk').textContent='';$('recEnviar').disabled=false;
+  $('recSobre').textContent=b.dataset.t?'Sobre: '+b.dataset.t:'Recado para a equipe do Buscador';dlg.showModal();});
+$('recFechar').addEventListener('click',()=>dlg.close());
+$('recForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);$('recEnviar').disabled=true;
+  rpc('enviar_recado',{p_oferta:recId,p_tipo:f.get('tipo'),p_texto:f.get('texto')||'',p_contato:f.get('contato')||''})
+  .then(r=>{if(!r.ok)throw 0;$('recOk').textContent='Recebido, obrigado! A gente confere em breve.';setTimeout(()=>dlg.close(),1800);})
+  .catch(()=>{$('recOk').textContent='Não deu pra enviar agora. Tente de novo em instantes.';$('recEnviar').disabled=false;});});
+Promise.all([fetch('ofertas.json',{cache:'no-store'}).then(r=>r.json()),rpc('contagens').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,c])=>{
+  const m={};c.forEach(x=>m[x.oferta_id]=x);
+  (d.ofertas||[]).forEach(o=>{const x=m[o.id];if(x){o.compras=x.compras;o.naovale=x.naovale;o.avisos=x.avisos;}});
+  monta(d);}).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar as ofertas agora. Tente de novo em instantes.</p>';});
 }
 </script>
-<script src="effects.js" defer></script>
 </body>
 </html>

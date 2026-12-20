@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /v2/
-Disallow: /v3/
 
 Sitemap: https://ofertas.internova.com.br/sitemap.xml

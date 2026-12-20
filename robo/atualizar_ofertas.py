@@ -133,6 +133,44 @@ def preco_de_costume(dias, ate):
 CAMPOS_PAGINA = ("t", "loja", "cat", "costume", "hoje", "link", "img", "nota", "desc", "id", "desde", "conferido")
 
 
+PALAVRAS_EXTRAS = {"tenis": "Moda", "tênis": "Moda", "camiseta": "Moda", "jaqueta": "Moda", "bota": "Moda",
+                   "sandalia": "Moda", "mochila": "Moda", "relogio": "Moda", "perfume": "Beleza",
+                   "secador": "Beleza", "chapinha": "Beleza", "fone": "Eletrônicos", "caixa de som": "Eletrônicos",
+                   "carregador": "Eletrônicos", "notebook": "Informática", "monitor": "Informática",
+                   "teclado": "Informática", "mouse": "Informática", "ssd": "Informática", "babá eletrônica": "Casa",
+                   "baba eletronica": "Casa", "aspirador": "Casa", "ventilador": "Casa", "cafeteira": "Cozinha",
+                   "liquidificador": "Cozinha", "panela": "Cozinha", "fritadeira": "Cozinha", "air fryer": "Cozinha",
+                   "furadeira": "Ferramentas", "parafusadeira": "Ferramentas", "bicicleta": "Esporte",
+                   "halter": "Esporte", "brinquedo": "Brinquedos", "lego": "Brinquedos", "boneca": "Brinquedos",
+                   "natal": "Casa", "lixeira": "Casa", "banheiro": "Casa", "pet": "Casa", "luminaria": "Casa",
+                   "lampada": "Casa", "led": "Casa", "organizador": "Casa", "toalha": "Casa", "lencol": "Casa",
+                   "travesseiro": "Casa", "edredom": "Casa", "cadeira": "Casa", "mesa": "Casa", "cortina": "Casa",
+                   "tapete": "Casa", "cueca": "Moda", "calcinha": "Moda", "meia": "Moda", "vestido": "Moda",
+                   "calca": "Moda", "bermuda": "Moda", "short": "Moda", "blusa": "Moda", "moletom": "Moda",
+                   "chinelo": "Moda", "sapato": "Moda", "bolsa": "Moda", "oculos": "Moda", "gloss": "Beleza",
+                   "batom": "Beleza", "serum": "Beleza", "creme": "Beleza", "shampoo": "Beleza", "maquiagem": "Beleza",
+                   "hidratante": "Beleza", "protetor solar": "Beleza", "massageador": "Beleza", "barbeador": "Beleza",
+                   "carrinho": "Brinquedos", "dinossauro": "Brinquedos", "controle remoto": "Brinquedos",
+                   "pelucia": "Brinquedos", "quebra-cabeca": "Brinquedos", "camping": "Esporte", "pesca": "Esporte",
+                   "garrafa": "Cozinha", "copo": "Cozinha", "pote": "Cozinha", "faca": "Cozinha", "frigideira": "Cozinha",
+                   "smartwatch": "Eletrônicos", "camera": "Eletrônicos", "celular": "Celulares", "capinha": "Celulares",
+                   "ps5": "Games", "xbox": "Games", "nintendo": "Games", "suplemento": "Esporte", "creatina": "Esporte"}
+
+
+def categoria_pelo_titulo(titulo):
+    """Oferta de fora sem categoria: tenta adivinhar pelas palavras do título (termos de busca da
+    Shopee + algumas palavras comuns). Só usa categorias que já existem na página."""
+    t = " " + sem_acento(titulo or "") + " "
+    existentes = set(TERMOS.values())
+    for termo, cat in sorted(TERMOS.items(), key=lambda kv: -len(kv[0])):
+        if " " + sem_acento(termo) in t:
+            return cat
+    for palavra, cat in sorted(PALAVRAS_EXTRAS.items(), key=lambda kv: -len(kv[0])):
+        if " " + sem_acento(palavra) in t and cat in existentes:
+            return cat
+    return "Outros"
+
+
 def ofertas_de_fora(agora):
     """Junta ofertas de outras lojas que o buscador do Mac envia para dados/<loja>_ofertas.json
     (mesmo formato do ofertas.json). Só usa arquivo atualizado nas últimas 26 horas e só os
@@ -164,7 +202,7 @@ def ofertas_de_fora(agora):
             except (KeyError, TypeError, ValueError):
                 continue
             item = {k: o.get(k) for k in CAMPOS_PAGINA}
-            item["cat"] = item.get("cat") or "Outros"
+            item["cat"] = item.get("cat") or categoria_pelo_titulo(item["t"])
             item["conferido"] = conferido
             juntas.append(item)
             aceitas += 1
