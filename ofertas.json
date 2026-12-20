@@ -1,28 +1,14 @@
 {
- "atualizado": "2026-12-19T18:13-03:00",
+ "atualizado": "2026-12-20T01:54-03:00",
  "exemplo": false,
  "ofertas": [
-  {
-   "t": "Portátil Air Compressor 12v Power Bank Jump Starter Dispositivo De Partida Pneu Inflator Impulsionador De Emergência",
-   "loja": "Shopee",
-   "cat": "Eletrônicos",
-   "costume": 221.49,
-   "hoje": 162.99,
-   "link": "https://s.shopee.com.br/60U2HjJmMp",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mpcoh85dnpxi1c",
-   "nota": 4.9,
-   "desc": 26,
-   "id": "shopee:22995004907",
-   "desde": "2026-12-17T04:42-03:00",
-   "conferido": true
-  },
   {
    "t": "Kit Casal 2 Mala De Viagem De Bordo de Mão Anac 10kg Giratórias Para Levar Na Cabine Do Avião Dubai",
    "loja": "Shopee",
    "cat": "Moda",
    "costume": 321.7,
    "hoje": 249.99,
-   "link": "https://s.shopee.com.br/6q376F1XLX",
+   "link": "https://s.shopee.com.br/4B2Qlovz4x",
    "img": "https://cf.shopee.com.br/file/br-11134207-820ls-mm24y1o0e5mva6",
    "nota": 4.9,
    "desc": 22,
@@ -36,7 +22,7 @@
    "cat": "Beleza",
    "costume": 43.54,
    "hoje": 34.7,
-   "link": "https://s.shopee.com.br/4qI6ObmVJo",
+   "link": "https://s.shopee.com.br/8AYZX6rW2I",
    "img": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
    "nota": 4.7,
    "desc": 20,
@@ -50,7 +36,7 @@
    "cat": "Cozinha",
    "costume": 78.98,
    "hoje": 62.99,
-   "link": "https://s.shopee.com.br/7KzNugdMdO",
+   "link": "https://s.shopee.com.br/3LTJmA2O7t",
    "img": "https://cf.shopee.com.br/file/sg-11134201-825zx-mju8266chxj894",
    "nota": 4.9,
    "desc": 20,
@@ -69,7 +55,7 @@
    "nota": null,
    "desc": 80,
    "id": "ml:MLB4911063607",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -83,7 +69,7 @@
    "nota": null,
    "desc": 79,
    "id": "ml:MLB5056494607",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -97,7 +83,7 @@
    "nota": 4.7,
    "desc": 79,
    "id": "ml:MLB6682301404",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -111,21 +97,7 @@
    "nota": 4.8,
    "desc": 79,
    "id": "ml:MLB7748149620",
-   "desde": "2026-12-19T01:00-03:00",
-   "conferido": false
-  },
-  {
-   "t": "Barraca de Acampamento Northmarch Instantânea para 8 Pessoas Verde com Proteção UPF50+",
-   "loja": "Mercado Livre",
-   "cat": "Outros",
-   "costume": 1599.0,
-   "hoje": 325.0,
-   "link": "https://meli.la/1NAQe6m",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_748941-MLA117027409785_092026-O.webp",
-   "nota": 4.7,
-   "desc": 79,
-   "id": "ml:MLB7575166368",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -139,7 +111,7 @@
    "nota": 4.9,
    "desc": 78,
    "id": "ml:MLB4032583437",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -153,7 +125,7 @@
    "nota": 4.8,
    "desc": 76,
    "id": "ml:MLB4825345270",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -167,7 +139,7 @@
    "nota": 4.8,
    "desc": 76,
    "id": "ml:MLB7631416772",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -181,7 +153,7 @@
    "nota": 4.9,
    "desc": 76,
    "id": "ml:MLB5125198951",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -195,7 +167,7 @@
    "nota": 4.8,
    "desc": 75,
    "id": "ml:MLB4737632999",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -209,7 +181,7 @@
    "nota": 5.0,
    "desc": 75,
    "id": "ml:MLB5324924027",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -223,7 +195,7 @@
    "nota": 4.7,
    "desc": 75,
    "id": "ml:MLB4005021841",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -237,7 +209,7 @@
    "nota": 4.8,
    "desc": 75,
    "id": "ml:MLB5235494871",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -251,7 +223,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB5242231824",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -265,7 +237,7 @@
    "nota": null,
    "desc": 75,
    "id": "ml:MLB7117420358",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -279,7 +251,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB5216513913",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -293,7 +265,7 @@
    "nota": 4.5,
    "desc": 74,
    "id": "ml:MLB4542401423",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -307,7 +279,7 @@
    "nota": null,
    "desc": 74,
    "id": "ml:MLB5698239711",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -321,7 +293,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB5487858133",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -335,7 +307,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB7131892396",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -343,13 +315,13 @@
    "loja": "Mercado Livre",
    "cat": "Outros",
    "costume": 2499.0,
-   "hoje": 673.98,
+   "hoje": 666.73,
    "link": "https://meli.la/2LHaYog",
    "img": "https://http2.mlstatic.com/D_NQ_NP_945055-MLA116993330678_102026-O.webp",
    "nota": 4.8,
    "desc": 73,
    "id": "ml:MLB5620129101",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -363,7 +335,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB7438978194",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -377,7 +349,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB5658894271",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -391,7 +363,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB5496735768",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -405,7 +377,7 @@
    "nota": 4.8,
    "desc": 72,
    "id": "ml:MLB5270050920",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -419,7 +391,7 @@
    "nota": 4.6,
    "desc": 72,
    "id": "ml:MLB7897336574",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -433,7 +405,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB8142750542",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -447,7 +419,7 @@
    "nota": 3.7,
    "desc": 72,
    "id": "ml:MLB7539042328",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -461,7 +433,21 @@
    "nota": 4.8,
    "desc": 72,
    "id": "ml:MLB7437021960",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
+   "conferido": false
+  },
+  {
+   "t": "Mochila À Prova D'água Reforçada Expansível Para Viagens Diá",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 289.0,
+   "hoje": 79.99,
+   "link": "https://meli.la/2AE7jCx",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_842378-MLB112840987547_062026-O.webp",
+   "nota": 4.9,
+   "desc": 72,
+   "id": "ml:MLB6726357704",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -475,7 +461,7 @@
    "nota": 4.9,
    "desc": 71,
    "id": "ml:MLB4246177665",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -489,21 +475,7 @@
    "nota": null,
    "desc": 71,
    "id": "ml:MLB8106770948",
-   "desde": "2026-12-19T01:00-03:00",
-   "conferido": false
-  },
-  {
-   "t": "Parafusadeira Furadeira Sem Fio com 2 Baterias, 35 Nm, 2 Velocidades até 1400 RPM, Mandril 10 mm, LED e 24 Acessórios para Montagem de Móveis e Reparos",
-   "loja": "Mercado Livre",
-   "cat": "Outros",
-   "costume": 268.24,
-   "hoje": 78.99,
-   "link": "https://meli.la/2EmmQxp",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_755922-MLB120579825876_112026-O.webp",
-   "nota": 4.4,
-   "desc": 70,
-   "id": "ml:MLB5293724784",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -517,7 +489,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB3396420525",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -531,7 +503,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB2692246054",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -545,7 +517,7 @@
    "nota": 4.5,
    "desc": 70,
    "id": "ml:MLB5726104673",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -559,7 +531,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB4586939271",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -573,7 +545,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB4189368533",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -581,13 +553,13 @@
    "loja": "Mercado Livre",
    "cat": "Outros",
    "costume": 156.0,
-   "hoje": 46.8,
+   "hoje": 45.39,
    "link": "https://meli.la/2Jmx9uE",
    "img": "https://http2.mlstatic.com/D_NQ_NP_873945-MLB118553574324_102026-O.webp",
    "nota": null,
    "desc": 70,
    "id": "ml:MLB4550953831",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -598,10 +570,10 @@
    "hoje": 209.97,
    "link": "https://meli.la/2bHzj7s",
    "img": "https://http2.mlstatic.com/D_NQ_NP_806746-MLA117863842327_092026-O.webp",
-   "nota": 4.6,
+   "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB7513685936",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -615,7 +587,7 @@
    "nota": 4.9,
    "desc": 70,
    "id": "ml:MLB5461309698",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -629,7 +601,7 @@
    "nota": null,
    "desc": 70,
    "id": "ml:MLB8060715862",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -643,7 +615,7 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB2033517109",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -657,7 +629,7 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB6795522308",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -671,7 +643,7 @@
    "nota": null,
    "desc": 69,
    "id": "ml:MLB7894692408",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -682,10 +654,10 @@
    "hoje": 46.97,
    "link": "https://meli.la/1V5vu6J",
    "img": "https://http2.mlstatic.com/D_NQ_NP_965634-MLB103354835021_012026-O.webp",
-   "nota": 4.7,
+   "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB4397051199",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -699,7 +671,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6989123036",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -713,7 +685,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5815749184",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -727,7 +699,7 @@
    "nota": 4.9,
    "desc": 69,
    "id": "ml:MLB4020233311",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -741,7 +713,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5695777691",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -755,7 +727,7 @@
    "nota": 4.2,
    "desc": 69,
    "id": "ml:MLB4647559684",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -769,7 +741,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5357566840",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -783,7 +755,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6633853064",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -797,7 +769,7 @@
    "nota": 4.9,
    "desc": 69,
    "id": "ml:MLB3251290863",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -811,7 +783,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB8096650750",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -825,7 +797,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB5293430012",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   },
   {
@@ -839,7 +811,35 @@
    "nota": 4.5,
    "desc": 69,
    "id": "ml:MLB5999568272",
-   "desde": "2026-12-19T01:00-03:00",
+   "desde": "2026-12-19T18:26-03:00",
+   "conferido": false
+  },
+  {
+   "t": "Mini Mixer Elétrico Recarregável USB 3 Velocidades – Espumador de Leite Profissional em Aço Inoxidável – Misturador Portátil para Cappuccino, Café, Matcha, Shakes e Ovos",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 69.99,
+   "hoje": 21.99,
+   "link": "https://meli.la/28L7vWQ",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_666811-MLA123125677845_122026-O.webp",
+   "nota": 4.7,
+   "desc": 68,
+   "id": "ml:MLB7825886696",
+   "desde": "2026-12-19T18:26-03:00",
+   "conferido": false
+  },
+  {
+   "t": "Bicicleta Ergométrica Spinning Bike Ergométrica It's X11",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 1399.0,
+   "hoje": 446.31,
+   "link": "https://meli.la/2rExbD6",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_707080-MLB114235277164_082026-O.webp",
+   "nota": 4.8,
+   "desc": 68,
+   "id": "ml:MLB4990152001",
+   "desde": "2026-12-19T18:26-03:00",
    "conferido": false
   }
  ]
