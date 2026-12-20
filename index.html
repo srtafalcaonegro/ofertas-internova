@@ -146,6 +146,8 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
 @media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
 </style>
+<!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
+<script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -330,6 +332,8 @@ $('loja').addEventListener('change',e=>{f.loja=e.target.value;desenha();});
 $('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
 $('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
 $('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
+// Conta no GoatCounter cada clique em "Ver na loja" (só o produto e a loja, nada de quem clicou).
+document.addEventListener('click',e=>{const a=e.target.closest('a.btn');if(!a||!window.goatcounter||!goatcounter.count)return;const c=a.closest('article');const t=c?.querySelector('h3')?.textContent||'';const l=c?.querySelector('.loja span')?.textContent||'';goatcounter.count({path:'clique-loja/'+l+'/'+t.slice(0,80),title:'Clique: '+l+' - '+t.slice(0,80),event:true});});
 document.addEventListener('click',e=>{const b=e.target.closest('.voto button');if(!b)return;const id=b.parentElement.dataset.id;if(!id)return;const v=+b.dataset.v;enviar(id,meus[id]===v?0:v);desenha();});
 const dlg=$('recado');let recId='geral';
 document.addEventListener('click',e=>{const b=e.target.closest('.recado-link');if(!b)return;recId=b.dataset.id||'geral';

@@ -128,6 +128,8 @@ def pagina(o, dias, atualizado):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../oferta.css">
+<!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
+<script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="barra"><div class="box">
@@ -148,7 +150,7 @@ def pagina(o, dias, atualizado):
         <div class="de">Costuma custar <s>{esc(brl(o["costume"]))}</s></div>
         <div class="eco">Economia de {esc(brl(eco))}</div>
       </div>
-      <a class="btn" href="{esc(o["link"])}" target="_blank" rel="sponsored nofollow noopener">Ver {prep} {esc(loja)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn" href="{esc(o["link"])}" target="_blank" rel="sponsored nofollow noopener" data-goatcounter-click="{esc("clique-loja/" + loja + "/" + o["t"][:80])}" data-goatcounter-title="{esc("Clique: " + loja + " - " + o["t"][:80])}">Ver {prep} {esc(loja)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <p class="quando">{esc(desde)} · preços conferidos em {esc(atualizado)}</p>
       <span class="prova" hidden></span>
       <div class="voto" data-id="{esc(o["id"])}">
