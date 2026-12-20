@@ -27,6 +27,8 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python robo/atualizar_ofertas.py
+      - name: Gerar página de cada produto
+        run: python robo/gerar_paginas.py
       - name: Conferir votos dos visitantes
         continue-on-error: true
         env:
@@ -36,7 +38,7 @@ jobs:
         run: |
           git config user.name "robo-ofertas"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ofertas.json dados/historico.json
+          git add -A ofertas.json dados/historico.json oferta sitemap.xml
           git diff --cached --quiet && exit 0
           git commit -m "Ofertas atualizadas"
           for i in 1 2 3; do

@@ -258,6 +258,8 @@ def main():
     limite = (agora - timedelta(hours=24)).isoformat(timespec="minutes")
     ofertas = []
     for chave, item in anuncios.items():
+        if not chave.startswith("shopee:"):
+            continue  # outras lojas só guardam histórico (para o gráfico), as ofertas vêm de dados/*_ofertas.json
         if not item.get("a") or item.get("visto", "") < limite:
             item.pop("od", None)
             continue
@@ -289,6 +291,14 @@ def main():
     bloqueados = set(json.loads(arq_bloq.read_text(encoding="utf-8")).get("ids", [])) if arq_bloq.exists() else set()
     ofertas = [o for o in ofertas if o.get("id") not in bloqueados]
     ofertas = ofertas[:REGRAS["max_ofertas"]]
+
+    # guarda o preço do dia das ofertas de outras lojas, para o gráfico de 30 dias da página do produto
+    for o in ofertas:
+        if o.get("id", "").startswith("shopee:") or not o.get("id"):
+            continue
+        item = anuncios.setdefault(o["id"], {"t": "", "s": o["id"].split(":")[0], "u": "", "d": {}})
+        item.update(t=o["t"][:160], i=o.get("img") or "", visto=agora.isoformat(timespec="minutes"))
+        item["d"][hoje] = min(float(o["hoje"]), item["d"].get(hoje, float(o["hoje"])))
 
     HISTORICO.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     OFERTAS.write_text(json.dumps({"atualizado": agora.isoformat(timespec="minutes"), "exemplo": False,

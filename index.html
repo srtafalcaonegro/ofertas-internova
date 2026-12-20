@@ -64,6 +64,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .of .desc{position:absolute;top:10px;left:10px;background:var(--verde);color:#fff;font:800 14px Manrope,sans-serif;padding:4px 9px;border-radius:8px}
 .of .corpo{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .of .loja{display:flex;justify-content:space-between;font-size:13px;color:var(--tx3);font-weight:600}
+.of h3 .tit{text-decoration:none;color:inherit}.of h3 .tit:hover{color:var(--vinho);text-decoration:underline}.of .img a{display:contents}
 .of .estrela{color:#b7791f}
 .of h3{font-size:15px;line-height:1.35;font-weight:600;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .of .precos{margin-top:auto;padding-top:4px}
@@ -278,9 +279,9 @@ function cartao(o){
   const img=o.img?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.cat)}</span>`;
   const v=meus[o.id];
   const ver=emVerificacao(o);
-  return `<article class="of${ver?' verif':''}"><div class="img">${img}</div><span class="desc">-${pct(o)}%</span><div class="corpo">
+  return `<article class="of${ver?' verif':''}"><div class="img">${o.pg?`<a href="${esc(o.pg)}" tabindex="-1" aria-hidden="true">${img}</a>`:img}</div><span class="desc">-${pct(o)}%</span><div class="corpo">
   <div class="loja"><span>${esc(o.loja)}</span>${o.nota?`<span class="estrela">★ ${esc(String(o.nota).replace('.',','))}</span>`:''}</div>
-  <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
+  <h3 title="${esc(o.t)}">${o.pg?`<a class="tit" href="${esc(o.pg)}">${esc(o.t)}</a>`:esc(o.t)}</h3>
   <span class="quando">${esc(quando(o))}</span>
   ${o.conferido===false?'<span class="origem loja-d" title="Desconto anunciado pela própria loja, sem histórico nosso">Desconto da loja</span>':'<span class="origem conf" title="Preço comparado com o histórico do próprio produto">Preço conferido</span>'}
   ${ver?'<span class="aviso-verif" title="Leitores avisaram que o desconto pode ter acabado ou não ser real. Estamos conferindo o preço.">Em verificação</span>':''}
