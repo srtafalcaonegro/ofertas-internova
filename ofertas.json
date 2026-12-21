@@ -1,22 +1,7 @@
 {
- "atualizado": "2026-12-20T18:31-03:00",
+ "atualizado": "2026-12-21T02:30-03:00",
  "exemplo": false,
  "ofertas": [
-  {
-   "t": "Kit Casal 2 Mala De Viagem De Bordo de Mão Anac 10kg Giratórias Para Levar Na Cabine Do Avião Dubai",
-   "loja": "Shopee",
-   "cat": "Moda",
-   "costume": 321.7,
-   "hoje": 249.99,
-   "link": "https://s.shopee.com.br/4B2Qlovz4x",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820ls-mm24y1o0e5mva6",
-   "nota": 4.9,
-   "desc": 22,
-   "id": "shopee:50357477598",
-   "desde": "2026-12-18T18:55-03:00",
-   "conferido": true,
-   "pg": "oferta/kit-casal-2-mala-de-viagem-de-bordo-de-mao-anac-10kg-50357477598/"
-  },
   {
    "t": "BODY SPLASH MASCULINO BARBARIUS 200ML - PRIMACIAL PERFUME AMADEIRADO",
    "loja": "Shopee",
@@ -31,6 +16,21 @@
    "desde": "2026-12-18T00:03-03:00",
    "conferido": true,
    "pg": "oferta/body-splash-masculino-barbarius-200ml-primacial-perfume-22894246754/"
+  },
+  {
+   "t": "Kit Casal 2 Mala De Viagem De Bordo de Mão Anac 10kg Giratórias Para Levar Na Cabine Do Avião Dubai",
+   "loja": "Shopee",
+   "cat": "Moda",
+   "costume": 312.99,
+   "hoje": 249.99,
+   "link": "https://s.shopee.com.br/4B2Qlovz4x",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820ls-mm24y1o0e5mva6",
+   "nota": 4.9,
+   "desc": 20,
+   "id": "shopee:50357477598",
+   "desde": "2026-12-18T18:55-03:00",
+   "conferido": true,
+   "pg": "oferta/kit-casal-2-mala-de-viagem-de-bordo-de-mao-anac-10kg-50357477598/"
   },
   {
    "t": "Frigideira 24cm/28cm Antiaderente De Alumínio Revestimento Cerâmico Premium Funda Cabo Madeira Não Gruda",
@@ -58,24 +58,9 @@
    "nota": null,
    "desc": 80,
    "id": "ml:MLB4911063607",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/caneca-mixer-eletrica-usb-c-recarregavel-whey-cafe-380ml-4911063607/"
-  },
-  {
-   "t": "Tenis Para Homem Mizuno Wave Creation Corrida Couro Macio",
-   "loja": "Mercado Livre",
-   "cat": "Esporte",
-   "costume": 499.0,
-   "hoje": 99.9,
-   "link": "https://meli.la/2snEbqZ",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_687516-MLB116868574363_082026-O.webp",
-   "nota": null,
-   "desc": 79,
-   "id": "ml:MLB5056494607",
-   "desde": "2026-12-20T09:15-03:00",
-   "conferido": false,
-   "pg": "oferta/tenis-para-homem-mizuno-wave-creation-corrida-couro-macio-5056494607/"
   },
   {
    "t": "Lisinha Sérum Popozuda Pós Depilação Pele Macia Pelos Finos",
@@ -88,7 +73,7 @@
    "nota": 4.7,
    "desc": 79,
    "id": "ml:MLB6682301404",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/lisinha-serum-popozuda-pos-depilacao-pele-macia-pelos-finos-6682301404/"
   },
@@ -103,7 +88,7 @@
    "nota": 4.8,
    "desc": 79,
    "id": "ml:MLB7748149620",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/cascata-de-natal-estrela-com-138-leds-de-3-metros-quente-7748149620/"
   },
@@ -118,7 +103,7 @@
    "nota": 4.9,
    "desc": 78,
    "id": "ml:MLB4032583437",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/baba-eletronica-video-baby-noturna-sem-fio-recarregavel-4032583437/"
   },
@@ -133,9 +118,24 @@
    "nota": 4.8,
    "desc": 76,
    "id": "ml:MLB4825345270",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/whey-isolado-zero-carb-900g-morango-dark-lab-low-carb-4825345270/"
+  },
+  {
+   "t": "Gloss Fran By Franciny Ehlke Liphoney Mel",
+   "loja": "Mercado Livre",
+   "cat": "Beleza",
+   "costume": 69.99,
+   "hoje": 16.47,
+   "link": "https://meli.la/1zFhEsx",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_968574-MLB118595705952_102026-O.webp",
+   "nota": 4.8,
+   "desc": 76,
+   "id": "ml:MLB5270050920",
+   "desde": "2026-12-20T21:28-03:00",
+   "conferido": false,
+   "pg": "oferta/gloss-fran-by-franciny-ehlke-liphoney-mel-5270050920/"
   },
   {
    "t": "Banqueta Dobrável Royal Tech para Camping e Pesca com Apoio de Braços, Cinza",
@@ -148,7 +148,7 @@
    "nota": 4.9,
    "desc": 76,
    "id": "ml:MLB5125198951",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/banqueta-dobravel-royal-tech-para-camping-e-pesca-com-apoio-5125198951/"
   },
@@ -163,7 +163,7 @@
    "nota": 4.8,
    "desc": 75,
    "id": "ml:MLB4737632999",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/lixeira-quadrada-preta-16l-inteligente-automatica-com-sensor-4737632999/"
   },
@@ -178,24 +178,9 @@
    "nota": 4.7,
    "desc": 75,
    "id": "ml:MLB4005021841",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/rolo-tira-pelos-fiapos-reutilizavel-lavavel-pets-roupas-4005021841/"
-  },
-  {
-   "t": "Gloss Fran By Franciny Ehlke Lip Honey",
-   "loja": "Mercado Livre",
-   "cat": "Beleza",
-   "costume": 78.9,
-   "hoje": 18.99,
-   "link": "https://meli.la/2dNB3x8",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_675825-MLB93549007452_102025-O.webp",
-   "nota": 4.9,
-   "desc": 75,
-   "id": "ml:MLB5242231824",
-   "desde": "2026-12-20T09:15-03:00",
-   "conferido": false,
-   "pg": "oferta/gloss-fran-by-franciny-ehlke-lip-honey-5242231824/"
   },
   {
    "t": "Massageador Pescoço Ombros Sem Fio Com Aquecimento",
@@ -208,7 +193,7 @@
    "nota": null,
    "desc": 75,
    "id": "ml:MLB7117420358",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/massageador-pescoco-ombros-sem-fio-com-aquecimento-7117420358/"
   },
@@ -223,7 +208,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB5216513913",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/arvore-de-natal-1-50m-300-galhos-verde-base-metal-pinheiro-5216513913/"
   },
@@ -238,7 +223,7 @@
    "nota": null,
    "desc": 74,
    "id": "ml:MLB5698239711",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-4-cuecas-lupo-boxer-poliamida-sem-costura-box-masculina-5698239711/"
   },
@@ -253,7 +238,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB5487858133",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-5487858133/"
   },
@@ -268,7 +253,7 @@
    "nota": 4.8,
    "desc": 73,
    "id": "ml:MLB5620129101",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/bicicleta-ergometrica-spinning-mzy-680-15-kg-bluetooth-preto-5620129101/"
   },
@@ -283,7 +268,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB7438978194",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/carrinho-de-controle-remoto-infantil-acrobatico-recarregavel-7438978194/"
   },
@@ -298,7 +283,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB5658894271",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/tenis-masculino-mizuno-12s-treino-macio-oferta-caminhada-5658894271/"
   },
@@ -313,7 +298,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB5496735768",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/parafusadeira-furadeira-2-baterias-12v-bivolt-lith-5496735768/"
   },
@@ -328,7 +313,7 @@
    "nota": 4.6,
    "desc": 72,
    "id": "ml:MLB7897336574",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/escorredor-de-louca-expansivel-para-8-pratos-com-porta-7897336574/"
   },
@@ -343,7 +328,7 @@
    "nota": 3.7,
    "desc": 72,
    "id": "ml:MLB7539042328",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-2-7000w-luminaria-poste-solar-com-sensor-refletor-led-7539042328/"
   },
@@ -358,9 +343,24 @@
    "nota": 4.7,
    "desc": 72,
    "id": "ml:MLB7437021960",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/cascata-natal-com-8-funcoes-400-leds-10-metros-110v-branco-7437021960/"
+  },
+  {
+   "t": "Tênis Masculino Asics Revelation Academia Caminhada Macio",
+   "loja": "Mercado Livre",
+   "cat": "Esporte",
+   "costume": 349.9,
+   "hoje": 99.9,
+   "link": "https://meli.la/26pe9Pu",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_838064-MLB121823328178_122026-O.webp",
+   "nota": null,
+   "desc": 71,
+   "id": "ml:MLB8142750542",
+   "desde": "2026-12-20T21:28-03:00",
+   "conferido": false,
+   "pg": "oferta/tenis-masculino-asics-revelation-academia-caminhada-macio-8142750542/"
   },
   {
    "t": "Tabua De Corte Para Cortar Dupla Face Aço Inox 304 Livre Bpa",
@@ -373,7 +373,7 @@
    "nota": 4.9,
    "desc": 71,
    "id": "ml:MLB4246177665",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/tabua-de-corte-para-cortar-dupla-face-aco-inox-304-livre-bpa-4246177665/"
   },
@@ -388,7 +388,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB3396420525",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/cesto-de-roupa-suja-de-bambu-com-tampa-e-alcas-50-litros-3396420525/"
   },
@@ -403,7 +403,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB2692246054",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-2-poltronas-confortaveis-pra-recepcao-promocao-relampago-2692246054/"
   },
@@ -418,7 +418,7 @@
    "nota": 4.5,
    "desc": 70,
    "id": "ml:MLB5726104673",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/espelho-organico-grande-com-moldura-lapidado-100x50-preto-5726104673/"
   },
@@ -433,7 +433,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB4189368533",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/balanca-digital-bioimpedancia-profissional-smart-imc-4189368533/"
   },
@@ -442,13 +442,13 @@
    "loja": "Mercado Livre",
    "cat": "Casa",
    "costume": 156.0,
-   "hoje": 46.8,
+   "hoje": 45.39,
    "link": "https://meli.la/2Jmx9uE",
    "img": "https://http2.mlstatic.com/D_NQ_NP_873945-MLB118553574324_102026-O.webp",
    "nota": null,
    "desc": 70,
    "id": "ml:MLB4550953831",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/led-3-luminaria-solar-com-sensor-de-movimento-lampadas-210-4550953831/"
   },
@@ -463,24 +463,39 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB7513685936",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/balcao-de-cozinha-vida-inova-magazine-com-tampo-3-portas-e-1-7513685936/"
   },
   {
-   "t": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Roxo",
+   "t": "Tênis Mizuno Wave Creation Masculino Para Corrida E Academia",
    "loja": "Mercado Livre",
-   "cat": "Brinquedos",
-   "costume": 309.0,
-   "hoje": 89.91,
-   "link": "https://meli.la/2qjursC",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_845666-MLA99598112378_122025-O.webp",
-   "nota": 4.9,
+   "cat": "Esporte",
+   "costume": 339.9,
+   "hoje": 99.9,
+   "link": "https://meli.la/2WczpHc",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_907363-MLB122497055117_112026-O.webp",
+   "nota": null,
    "desc": 70,
-   "id": "ml:MLB5461309698",
-   "desde": "2026-12-20T09:15-03:00",
+   "id": "ml:MLB8060715862",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
-   "pg": "oferta/caminhao-dinossauro-pista-com-carrinhos-maleta-transporte-5461309698/"
+   "pg": "oferta/tenis-mizuno-wave-creation-masculino-para-corrida-e-academia-8060715862/"
+  },
+  {
+   "t": "Depilatória sem fio Philco Aqua Deluxe rosa 127V",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 549.0,
+   "hoje": 164.7,
+   "link": "https://meli.la/2HK4Qc6",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_757852-MLU70084636811_062023-O.webp",
+   "nota": null,
+   "desc": 70,
+   "id": "ml:MLB8151348240",
+   "desde": "2026-12-20T21:28-03:00",
+   "conferido": false,
+   "pg": "oferta/depilatoria-sem-fio-philco-aqua-deluxe-rosa-127v-8151348240/"
   },
   {
    "t": "Kit Semijoia Feminino Colar Brincos Pérola Banhado Ouro 18k",
@@ -493,7 +508,7 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB2033517109",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-semijoia-feminino-colar-brincos-perola-banhado-ouro-18k-2033517109/"
   },
@@ -508,7 +523,7 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB6795522308",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-4-camisetas-dry-fit-masculina-academia-leve-confortavel-6795522308/"
   },
@@ -523,7 +538,7 @@
    "nota": null,
    "desc": 69,
    "id": "ml:MLB7894692408",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/top-puma-original-feminino-alta-sustentacao-academia-fitness-7894692408/"
   },
@@ -538,7 +553,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB4397051199",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-3-unid-porta-sabao-em-po-2-5l-dispenser-amaciante-lavan-4397051199/"
   },
@@ -553,7 +568,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6989123036",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/dispenser-giratorio-de-graos-e-alimentos-com-6-divisorias-6989123036/"
   },
@@ -568,7 +583,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5815749184",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/camisa-social-masculina-slim-fit-premium-passa-facil-5815749184/"
   },
@@ -577,13 +592,13 @@
    "loja": "Mercado Livre",
    "cat": "Esporte",
    "costume": 166.3,
-   "hoje": 49.99,
+   "hoje": 49.98,
    "link": "https://meli.la/1d1gNZJ",
    "img": "https://http2.mlstatic.com/D_NQ_NP_652802-MLB112125649748_062026-O.webp",
    "nota": 4.9,
    "desc": 69,
    "id": "ml:MLB4020233311",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/bermuda-termica-poliamida-corrida-bike-anti-assadura-selene-4020233311/"
   },
@@ -598,7 +613,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5695777691",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/escova-eletrica-de-limpeza-12-em-1-giratoria-recarregavel-5695777691/"
   },
@@ -613,7 +628,7 @@
    "nota": 4.2,
    "desc": 69,
    "id": "ml:MLB4647559684",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-2-travesseiro-magnetico-ortopedico-macio-soft-alto-20-cm-4647559684/"
   },
@@ -628,7 +643,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5357566840",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/meia-puma-cano-alto-3-4-feminina-canelada-esportiva-academia-5357566840/"
   },
@@ -643,7 +658,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6633853064",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/secador-de-cabelo-de-alta-velocidade-profissional-127v-220v-6633853064/"
   },
@@ -658,7 +673,7 @@
    "nota": 4.9,
    "desc": 69,
    "id": "ml:MLB3251290863",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/beta-alanina-200g-formula-avancada-100-pura-com-117-doses-3251290863/"
   },
@@ -670,10 +685,10 @@
    "hoje": 183.69,
    "link": "https://meli.la/1oxW3gC",
    "img": "https://http2.mlstatic.com/D_NQ_NP_629401-MLA101441180069_122025-O.webp",
-   "nota": 4.7,
+   "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB8096650750",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/trampolim-jump-profissional-com-capa-saia-diametro-1-m-200kg-8096650750/"
   },
@@ -688,7 +703,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB5293430012",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/lanterna-mais-forte-do-mundo-tatica-militar-2km-recarregavel-5293430012/"
   },
@@ -703,7 +718,7 @@
    "nota": 4.5,
    "desc": 69,
    "id": "ml:MLB5999568272",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/bolsa-de-cosmeticos-lavavel-32-em-1-para-criancas-5999568272/"
   },
@@ -718,7 +733,7 @@
    "nota": 4.7,
    "desc": 68,
    "id": "ml:MLB7825886696",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/mini-mixer-eletrico-recarregavel-usb-3-velocidades-espumador-7825886696/"
   },
@@ -733,7 +748,7 @@
    "nota": 4.8,
    "desc": 68,
    "id": "ml:MLB4990152001",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/bicicleta-ergometrica-spinning-bike-ergometrica-it-s-x11-4990152001/"
   },
@@ -748,7 +763,7 @@
    "nota": 4.8,
    "desc": 68,
    "id": "ml:MLB4002993741",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/kit-10-cuecas-mash-boxer-original-masculino-algodao-atacado-4002993741/"
   },
@@ -763,7 +778,7 @@
    "nota": 4.9,
    "desc": 68,
    "id": "ml:MLB6726357704",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/mochila-a-prova-d-agua-reforcada-expansivel-para-viagens-dia-6726357704/"
   },
@@ -778,9 +793,24 @@
    "nota": 4.6,
    "desc": 68,
    "id": "ml:MLB7446696784",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/brinquedo-magnetico-labirinto-educativo-infantil-montessori-7446696784/"
+  },
+  {
+   "t": "Kit 6 Carrinhos De Corrida Com Fricção Brinquedo Carros 3",
+   "loja": "Mercado Livre",
+   "cat": "Esporte",
+   "costume": 59.99,
+   "hoje": 18.99,
+   "link": "https://meli.la/1gudJap",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_824146-MLB110590214177_042026-O.webp",
+   "nota": null,
+   "desc": 68,
+   "id": "ml:MLB4616885789",
+   "desde": "2026-12-20T21:28-03:00",
+   "conferido": false,
+   "pg": "oferta/kit-6-carrinhos-de-corrida-com-friccao-brinquedo-carros-3-4616885789/"
   },
   {
    "t": "Cama Box Baú Casal Com Colchão Pillow Angel Molas Ensacadas",
@@ -790,10 +820,10 @@
    "hoje": 395.67,
    "link": "https://meli.la/1n1cbaJ",
    "img": "https://http2.mlstatic.com/D_NQ_NP_723238-MLA95700707152_102025-O.webp",
-   "nota": 4.5,
+   "nota": 4.6,
    "desc": 67,
    "id": "ml:MLB4080564733",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/cama-box-bau-casal-com-colchao-pillow-angel-molas-ensacadas-4080564733/"
   },
@@ -808,7 +838,7 @@
    "nota": 4.2,
    "desc": 67,
    "id": "ml:MLB8102644386",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/pista-de-trem-magnetico-eletrico-80-pecas-caixa-presente-80-8102644386/"
   },
@@ -823,7 +853,7 @@
    "nota": 4.5,
    "desc": 67,
    "id": "ml:MLB6244084644",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/proteina-bodybuilders-whey-concentrado-em-po-sabor-baunilha-6244084644/"
   },
@@ -838,9 +868,24 @@
    "nota": null,
    "desc": 67,
    "id": "ml:MLB5617358699",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/tenis-mizuno-confortavel-wave-leve-sky-masculino-5617358699/"
+  },
+  {
+   "t": "Esteira Elétrica Ergométrica Dobrável Keepvital 3.0hp Bivolt",
+   "loja": "Mercado Livre",
+   "cat": "Esporte",
+   "costume": 3499.0,
+   "hoje": 1153.0,
+   "link": "https://meli.la/2wtqrKw",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_935979-MLB120130573676_112026-O.webp",
+   "nota": null,
+   "desc": 67,
+   "id": "ml:MLB7931240382",
+   "desde": "2026-12-20T21:28-03:00",
+   "conferido": false,
+   "pg": "oferta/esteira-eletrica-ergometrica-dobravel-keepvital-3-0hp-bivolt-7931240382/"
   },
   {
    "t": "Perfume Árabe Masculino Dhahab Asad Green 100ml Original",
@@ -853,54 +898,9 @@
    "nota": null,
    "desc": 67,
    "id": "ml:MLB7875652634",
-   "desde": "2026-12-20T09:15-03:00",
+   "desde": "2026-12-20T21:28-03:00",
    "conferido": false,
    "pg": "oferta/perfume-arabe-masculino-dhahab-asad-green-100ml-original-7875652634/"
-  },
-  {
-   "t": "Kit Organizadores Com 14 Multiuso Gavetas Empilhavel",
-   "loja": "Mercado Livre",
-   "cat": "Casa",
-   "costume": 139.9,
-   "hoje": 45.9,
-   "link": "https://meli.la/25aNnQB",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_876411-MLA85220468958_062025-O.webp",
-   "nota": 4.9,
-   "desc": 67,
-   "id": "ml:MLB5413776368",
-   "desde": "2026-12-20T09:15-03:00",
-   "conferido": false,
-   "pg": "oferta/kit-organizadores-com-14-multiuso-gavetas-empilhavel-5413776368/"
-  },
-  {
-   "t": "Mesa De Jantar Retangular Moderna Off White - Blue Moby",
-   "loja": "Mercado Livre",
-   "cat": "Casa",
-   "costume": 899.0,
-   "hoje": 295.75,
-   "link": "https://meli.la/14UkieH",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_869482-MLB121574499956_122026-O.webp",
-   "nota": 4.4,
-   "desc": 67,
-   "id": "ml:MLB6907610402",
-   "desde": "2026-12-20T09:15-03:00",
-   "conferido": false,
-   "pg": "oferta/mesa-de-jantar-retangular-moderna-off-white-blue-moby-6907610402/"
-  },
-  {
-   "t": "Kit 2 Body Feminino Mula Manca Em Suplex Premium Um Ombro Só",
-   "loja": "Mercado Livre",
-   "cat": "Moda",
-   "costume": 99.98,
-   "hoje": 32.99,
-   "link": "https://meli.la/2BD6EL1",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_712608-MLB114244408047_072026-O.webp",
-   "nota": 4.6,
-   "desc": 67,
-   "id": "ml:MLB7038033360",
-   "desde": "2026-12-20T09:15-03:00",
-   "conferido": false,
-   "pg": "oferta/kit-2-body-feminino-mula-manca-em-suplex-premium-um-ombro-so-7038033360/"
   }
  ]
 }
