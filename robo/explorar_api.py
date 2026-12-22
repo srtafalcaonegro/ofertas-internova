@@ -15,15 +15,19 @@ def q(query):
     except Exception as e:
         return {"erro": str(e)[:300]}
 
+T='{nodes{itemId productName priceMin priceDiscountRate sales ratingStar} pageInfo{hasNextPage}}'
 for nome, query in [
-    ("raiz", '{__type(name:"Query"){fields{name args{name type{name kind ofType{name}}}}}}'),
-    ("ProductOfferV2", '{__type(name:"ProductOfferV2"){fields{name}}}'),
-    ("ShopeeOfferV2", '{__type(name:"ShopeeOfferV2"){fields{name}}}'),
-    ("ShopOfferV2", '{__type(name:"ShopOfferV2"){fields{name}}}'),
-    ("teste_desconto", '{productOfferV2(keyword:"air fryer",sortType:2,page:1,limit:3){nodes{itemId productName priceMin priceDiscountRate}}}'),
-    ("teste_shopeeOffer", '{shopeeOfferV2(sortType:1,page:1,limit:5){nodes{offerName offerType offerLink imageUrl periodStartTime periodEndTime commissionRate}}}'),
-    ("teste_listType", '{productOfferV2(listType:2,sortType:2,page:1,limit:3){nodes{itemId productName priceMin priceDiscountRate}}}'),
-]:
+    ("campanhas_tipo1_relampago", '{shopeeOfferV2(keyword:"relampago",sortType:1,page:1,limit:20){nodes{offerName offerType offerLink periodStartTime periodEndTime commissionRate}}}'),
+    ("campanhas_flash", '{shopeeOfferV2(keyword:"flash",sortType:1,page:1,limit:20){nodes{offerName offerType offerLink periodStartTime periodEndTime commissionRate}}}'),
+    ("campanhas_todas_sort2", '{shopeeOfferV2(sortType:2,page:1,limit:50){nodes{offerName offerType periodStartTime periodEndTime commissionRate}}}'),
+    ("lojas", '{shopOfferV2(sortType:2,page:1,limit:10){nodes{shopName commissionRate ratingStar shopType periodEndTime offerLink}}}'),
+]+[("listType%d"%k, '{productOfferV2(listType:%d,sortType:2,page:1,limit:50)%s}'%(k,T)) for k in (0,1,2,3,4)]:
     print("=====", nome)
-    print(json.dumps(q(query), ensure_ascii=False)[:3000])
+    r=q(query)
+    if nome.startswith("listType") and "data" in r and r["data"].get("productOfferV2"):
+        ns=r["data"]["productOfferV2"]["nodes"]
+        ds=sorted([n.get("priceDiscountRate") or 0 for n in ns],reverse=True)
+        print(len(ns),"itens; descontos:",ds[:25], "| exemplos:", [n["productName"][:40] for n in ns[:4]])
+    else:
+        print(json.dumps(r, ensure_ascii=False)[:2500])
     time.sleep(2)
