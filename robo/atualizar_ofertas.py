@@ -35,6 +35,7 @@ REGRAS = {
     "vendas_minimas": 20,
     "termos_por_rodada": 30,   # termos em rodízio: a API às vezes demora; todos passam em ~3 rodadas
     "desconto_loja_minimo": 50,  # vitrine da Shopee: desconto anunciado pela própria loja (selo "Desconto da loja")
+    "desconto_loja_maximo": 80,  # acima disso o "De:" quase sempre é inflado (ex.: R$ 699 -> R$ 69)
     "paginas_vitrine": 10,       # páginas de 50 produtos em cada lista da vitrine (sem termo de busca)
     "max_ofertas": 60,
     "guardar_dias": 90,
@@ -214,7 +215,8 @@ def ofertas_de_fora(agora):
             # Exceção (Gabi, 17/12): oferta sem histórico entra se tiver link de afiliado
             # ("afiliado": true) e desconto anunciado de 50%+; a página mostra "Desconto da loja".
             conferido = o.get("desconto_conferido") is True
-            if not conferido and not (o.get("afiliado") is True and float(o.get("desc") or 0) >= 50):
+            if not conferido and not (o.get("afiliado") is True and REGRAS["desconto_loja_minimo"]
+                                      <= float(o.get("desc") or 0) <= REGRAS["desconto_loja_maximo"]):
                 continue
             try:
                 if not (o.get("link") and o.get("t") and float(o["hoje"]) < float(o["costume"])):
@@ -333,7 +335,8 @@ def main():
             # sem histórico suficiente: entra só com desconto anunciado pela loja de 50%+ (como no ML)
             dl = item.get("dl", 0) if ultimo_dia == hoje else 0
             ref = preco / (1 - dl / 100) if 0 < dl < 95 else None
-            if not ref or dl < REGRAS["desconto_loja_minimo"] or ref < REGRAS["costume_minimo"]:
+            if (not ref or dl < REGRAS["desconto_loja_minimo"] or dl > REGRAS["desconto_loja_maximo"]
+                    or ref < REGRAS["costume_minimo"]):
                 item.pop("od", None)  # deixou de ser oferta: o "desde" recomeça se voltar
                 continue
         desconto = (1 - preco / ref) * 100
