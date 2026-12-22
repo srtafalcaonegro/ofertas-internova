@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Internova | Buscador de ofertas</title>
-<meta name="description" content="Radar Internova: os melhores descontos da Shopee e do Mercado Livre, conferidos todo dia. Na Shopee, o preço é comparado com o histórico de cada produto.">
+<meta name="description" content="Radar Internova: os melhores descontos da Shopee e do Mercado Livre, conferidos todo dia. Preço conferido no histórico de cada produto ou desconto da loja a partir de 50%.">
 <link rel="canonical" href="https://ofertas.internova.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Radar Internova">
@@ -41,6 +41,7 @@ a{color:inherit}
 .banner p{margin:0;color:#ead6de;max-width:640px;font-size:17px}
 .selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;padding:0;list-style:none}
 .selos li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.relampago{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:var(--pessego);color:var(--vinho);text-decoration:none;border-radius:12px;padding:10px 16px;font-size:15px}.relampago b{font-weight:800}.relampago svg{width:20px;height:20px;flex:none;fill:var(--vinho)}.relampago:hover{filter:brightness(1.05)}
 .selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 /* controles */
 .controles{position:sticky;top:0;z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
@@ -88,7 +89,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
 footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:#fff}
-@media(max-width:700px){.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
+@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.of{transition:none}.of:hover{transform:none}}
 
 .barra .busca{flex:1 1 320px;max-width:460px;margin-left:auto;position:relative}
@@ -164,10 +165,11 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
     <h1>Os melhores descontos. <span>Nós vasculhamos e encontramos pra você.</span></h1>
     <p>Reunimos as melhores ofertas da Shopee e do Mercado Livre e mostramos de onde vem cada desconto.</p>
     <ul class="selos">
-      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Shopee: preço conferido no histórico</li>
-      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Mercado Livre: só acima de 50% off</li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Preço conferido: comparado com o histórico do produto</li>
+      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Desconto da loja: só a partir de 50% off</li>
       <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Compra direto na loja</li>
     </ul>
+    <a class="relampago" id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b>Ofertas relâmpago da Shopee</b> <span class="l">Mudam ao longo do dia. Veja as de agora</span></span><span aria-hidden="true">→</span></a>
   </div>
 </section>
 
@@ -322,6 +324,7 @@ function monta(d){
   $('cats').innerHTML=[['Todas',ofertas.length],...Object.entries(n).sort((a,b)=>b[1]-a[1])].map(([c,q])=>`<button type="button" data-c="${esc(c)}">${esc(c)}<span>${q}</span></button>`).join('');
   const lojas=[...new Set(ofertas.map(o=>o.loja))];
   $('loja').innerHTML='<option value="">Todas as lojas</option>'+lojas.map(l=>`<option>${esc(l)}</option>`).join('');
+  if(d.relampago&&/^https:\/\/s\.shopee\.com\.br\//.test(d.relampago)){const a=$('relampago');a.href=d.relampago;a.hidden=false;}
   if(d.atualizado){const h=Math.max(0,Math.round((Date.now()-new Date(d.atualizado))/36e5));
     $('atualizado').textContent='Preços conferidos '+(h<1?'há menos de 1 hora':h===1?'há 1 hora':'há '+h+' horas');}
   desenha();
@@ -333,6 +336,7 @@ $('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
 $('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
 $('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
 // Conta no GoatCounter cada clique em "Ver na loja" (só o produto e a loja, nada de quem clicou).
+document.addEventListener('click',e=>{if(e.target.closest('#relampago')&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-relampago',title:'Clique: ofertas relâmpago Shopee',event:true});});
 document.addEventListener('click',e=>{const a=e.target.closest('a.btn');if(!a||!window.goatcounter||!goatcounter.count)return;const c=a.closest('article');const t=c?.querySelector('h3')?.textContent||'';const l=c?.querySelector('.loja span')?.textContent||'';goatcounter.count({path:'clique-loja/'+l+'/'+t.slice(0,80),title:'Clique: '+l+' - '+t.slice(0,80),event:true});});
 document.addEventListener('click',e=>{const b=e.target.closest('.voto button');if(!b)return;const id=b.parentElement.dataset.id;if(!id)return;const v=+b.dataset.v;enviar(id,meus[id]===v?0:v);desenha();});
 const dlg=$('recado');let recId='geral';

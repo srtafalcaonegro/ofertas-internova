@@ -166,7 +166,7 @@ def pagina(o, dias, atualizado):
     <h2 id="tGraf">Preço nos últimos {DIAS} dias</h2>
     {grafico(dias, o["costume"], o["hoje"])}
     {resumo}
-    <p class="nota-graf">{"Na Shopee, o preço de costume é a mediana dos dias anteriores deste mesmo anúncio." if conferido else "No Mercado Livre, o preço de costume é o informado pela loja. O gráfico mostra os preços que nós vimos."}</p>
+    <p class="nota-graf">{"O preço de costume é a mediana dos dias anteriores deste mesmo anúncio." if conferido else "Aqui o preço de costume é o informado pela loja (ainda não temos histórico suficiente). O gráfico mostra os preços que nós vimos."}</p>
   </section>
 
   <p class="aviso">Os produtos são vendidos pelas próprias lojas, e não pela Internova. Este link é de afiliado: se você comprar, podemos ganhar uma comissão, sem custo extra para você. O preço pode mudar a qualquer momento na loja.</p>

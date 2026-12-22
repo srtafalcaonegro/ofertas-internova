@@ -33,7 +33,9 @@ REGRAS = {
     "dias_minimos": 3,          # dias anteriores de histórico exigidos
     "nota_minima": 4.5,
     "vendas_minimas": 20,
-    "termos_por_rodada": 49,   # todos os termos a cada rodada (a API aceita 8000 consultas por hora)
+    "termos_por_rodada": 999,  # todos os termos a cada rodada (a API aceita 8000 consultas por hora)
+    "desconto_loja_minimo": 50,  # vitrine da Shopee: desconto anunciado pela própria loja (selo "Desconto da loja")
+    "paginas_vitrine": 20,       # páginas de 50 produtos em cada lista da vitrine (sem termo de busca)
     "max_ofertas": 60,
     "guardar_dias": 90,
 }
@@ -56,6 +58,16 @@ TERMOS = {
     "lego": "Brinquedos", "boneca": "Brinquedos",
     "furadeira": "Ferramentas", "parafusadeira": "Ferramentas", "kit ferramentas": "Ferramentas",
     "creatina": "Esporte", "whey": "Esporte",
+    # mais termos (22/12): bebê, pet, games, casa, esporte
+    "fralda": "Bebê", "carrinho de bebe": "Bebê", "cadeirinha carro": "Bebê", "baba eletronica": "Bebê",
+    "mamadeira": "Bebê", "bomba tira leite": "Bebê", "kit berco": "Bebê",
+    "racao": "Pet", "areia para gato": "Pet", "arranhador": "Pet", "cama pet": "Pet", "petisco cachorro": "Pet",
+    "headset gamer": "Games", "nintendo switch": "Games", "jogo ps5": "Games",
+    "robo aspirador": "Casa", "organizador": "Casa", "luminaria": "Casa", "edredom": "Casa",
+    "garrafa termica": "Cozinha", "mixer": "Cozinha", "sanduicheira": "Cozinha",
+    "bicicleta": "Esporte", "esteira": "Esporte", "tapete yoga": "Esporte",
+    "escova secadora": "Beleza", "barbeador": "Beleza", "skincare": "Beleza",
+    "carregador portatil": "Eletrônicos", "echo dot": "Eletrônicos", "kindle": "Eletrônicos",
 }
 
 # palavras que indicam que não é o produto inteiro e novo
@@ -65,7 +77,7 @@ PULAR = ["compativel", "compatible", "pelicula", "capinha", "adesivo", "skin", "
          "chaveiro", "decant", "ebook", "assinatura", "vale presente", "gift card"]
 
 CAMPOS = ("nodes{itemId productName priceMin priceMax ratingStar sales shopName shopType "
-          "productLink offerLink imageUrl}")
+          "productLink offerLink imageUrl priceDiscountRate}")
 
 
 def sem_acento(texto):
@@ -78,9 +90,15 @@ def pular(titulo):
     return any(" " + p + " " in t or " " + p + "s " in t for p in PULAR)
 
 
-def consultar(app_id, segredo, termo):
-    payload = json.dumps({"query": "{productOfferV2(keyword:%s,sortType:2,page:1,limit:50){%s}}"
-                          % (json.dumps(termo), CAMPOS)}, separators=(",", ":"))
+def consultar(app_id, segredo, termo=None, lista=None, pagina=1):
+    """Busca por termo, ou (lista=0/2) a vitrine de afiliados da Shopee sem termo, página a página."""
+    filtro = "keyword:%s" % json.dumps(termo) if termo else "listType:%d" % lista
+    return chamar(app_id, segredo, "{productOfferV2(%s,sortType:2,page:%d,limit:50){%s}}"
+                  % (filtro, pagina, CAMPOS))["productOfferV2"]["nodes"]
+
+
+def chamar(app_id, segredo, query):
+    payload = json.dumps({"query": query}, separators=(",", ":"))
     ultimo = None
     for tentativa in range(3):
         ts = int(time.time())
@@ -92,7 +110,7 @@ def consultar(app_id, segredo, termo):
             with urllib.request.urlopen(req, timeout=30) as r:
                 dados = json.loads(r.read().decode())
             if not dados.get("errors"):
-                return dados["data"]["productOfferV2"]["nodes"]
+                return dados["data"]
             ultimo = str(dados["errors"])[:160]
         except Exception as e:  # a API às vezes responde "System Error" e passa na tentativa seguinte
             ultimo = str(e)[:160]
@@ -142,7 +160,7 @@ PALAVRAS_EXTRAS = {"tenis": "Moda", "tênis": "Moda", "camiseta": "Moda", "jaque
                    "liquidificador": "Cozinha", "panela": "Cozinha", "fritadeira": "Cozinha", "air fryer": "Cozinha",
                    "furadeira": "Ferramentas", "parafusadeira": "Ferramentas", "bicicleta": "Esporte",
                    "halter": "Esporte", "brinquedo": "Brinquedos", "lego": "Brinquedos", "boneca": "Brinquedos",
-                   "natal": "Casa", "lixeira": "Casa", "banheiro": "Casa", "pet": "Casa", "luminaria": "Casa",
+                   "natal": "Casa", "lixeira": "Casa", "banheiro": "Casa", "pet": "Pet", "luminaria": "Casa",
                    "lampada": "Casa", "led": "Casa", "organizador": "Casa", "toalha": "Casa", "lencol": "Casa",
                    "travesseiro": "Casa", "edredom": "Casa", "cadeira": "Casa", "mesa": "Casa", "cortina": "Casa",
                    "tapete": "Casa", "cueca": "Moda", "calcinha": "Moda", "meia": "Moda", "vestido": "Moda",
@@ -154,7 +172,9 @@ PALAVRAS_EXTRAS = {"tenis": "Moda", "tênis": "Moda", "camiseta": "Moda", "jaque
                    "pelucia": "Brinquedos", "quebra-cabeca": "Brinquedos", "camping": "Esporte", "pesca": "Esporte",
                    "garrafa": "Cozinha", "copo": "Cozinha", "pote": "Cozinha", "faca": "Cozinha", "frigideira": "Cozinha",
                    "smartwatch": "Eletrônicos", "camera": "Eletrônicos", "celular": "Celulares", "capinha": "Celulares",
-                   "ps5": "Games", "xbox": "Games", "nintendo": "Games", "suplemento": "Esporte", "creatina": "Esporte"}
+                   "ps5": "Games", "xbox": "Games", "nintendo": "Games", "suplemento": "Esporte", "creatina": "Esporte",
+                   "bebe": "Bebê", "berco": "Bebê", "infantil": "Bebê", "maternidade": "Bebê", "chupeta": "Bebê",
+                   "cachorro": "Pet", "gato": "Pet", "caes": "Pet", "coleira": "Pet", "aquario": "Pet"}
 
 
 def categoria_pelo_titulo(titulo):
@@ -222,30 +242,67 @@ def main():
 
     lista = list(TERMOS)
     inicio = hist.get("proximo_termo", 0) % len(lista)
-    termos = [lista[(inicio + i) % len(lista)] for i in range(REGRAS["termos_por_rodada"])]
+    termos = [lista[(inicio + i) % len(lista)] for i in range(min(REGRAS["termos_por_rodada"], len(lista)))]
     hist["proximo_termo"] = (inicio + len(termos)) % len(lista)
 
     lidos = erros = 0
+
+    def guardar(n, cat):
+        nonlocal lidos
+        if not anuncio_bom(n):
+            return
+        chave = "shopee:" + str(n["itemId"])
+        item = anuncios.setdefault(chave, {"t": "", "s": "shopee", "u": "", "d": {}})
+        preco = float(n["priceMin"])
+        item.update(t=(n.get("productName") or "")[:160], u=n["productLink"], a=n["offerLink"],
+                    i=n.get("imageUrl") or "", r=n.get("ratingStar") or "",
+                    visto=agora.isoformat(timespec="minutes"))
+        try:
+            dl = int(n.get("priceDiscountRate") or 0)
+        except (TypeError, ValueError):
+            dl = 0
+        if dl > 0:
+            item["dl"] = dl  # desconto anunciado pela loja hoje (%)
+        else:
+            item.pop("dl", None)
+        item.setdefault("c", cat or categoria_pelo_titulo(item["t"]))  # categoria da 1ª vez que achou
+        item["d"][hoje] = min(preco, item["d"].get(hoje, preco))
+        lidos += 1
+
     for termo in termos:
         try:
-            nos = consultar(app_id, segredo, termo)
+            nos = consultar(app_id, segredo, termo=termo)
         except Exception as e:
             erros += 1
             print(f"'{termo}': erro {e}")
             continue
         for n in nos:
-            if not anuncio_bom(n):
-                continue
-            chave = "shopee:" + str(n["itemId"])
-            item = anuncios.setdefault(chave, {"t": "", "s": "shopee", "u": "", "d": {}})
-            preco = float(n["priceMin"])
-            item.update(t=(n.get("productName") or "")[:160], u=n["productLink"], a=n["offerLink"],
-                        i=n.get("imageUrl") or "", r=n.get("ratingStar") or "",
-                        visto=agora.isoformat(timespec="minutes"))
-            item.setdefault("c", TERMOS[termo])  # categoria da 1ª busca que achou o anúncio
-            item["d"][hoje] = min(preco, item["d"].get(hoje, preco))
-            lidos += 1
+            guardar(n, TERMOS[termo])
         time.sleep(1.5)
+
+    # vitrine de afiliados da Shopee, sem termo: pega o que está vendendo, de qualquer categoria
+    vitrine = 0
+    for lista in (2, 0):
+        for pagina in range(1, REGRAS["paginas_vitrine"] + 1):
+            try:
+                nos = consultar(app_id, segredo, lista=lista, pagina=pagina)
+            except Exception as e:
+                print(f"vitrine {lista} pág. {pagina}: erro {e}")
+                break
+            for n in nos:
+                guardar(n, None)
+            vitrine += len(nos)
+            time.sleep(1.2)
+            if len(nos) < 50:
+                break
+
+    # link de afiliado da página de ofertas relâmpago da Shopee (para o botão no topo da página)
+    relampago = None
+    try:
+        relampago = chamar(app_id, segredo, 'mutation{generateShortLink(input:{originUrl:"https://shopee.com.br/flash_sale",'
+                           'subIds:["radar"]}){shortLink}}')["generateShortLink"]["shortLink"]
+    except Exception as e:
+        print(f"link das ofertas relâmpago: erro {e}")
 
     # limpa histórico antigo
     corte = (agora.date() - timedelta(days=REGRAS["guardar_dias"])).isoformat()
@@ -264,28 +321,40 @@ def main():
             item.pop("od", None)
             continue
         ultimo_dia = max(item["d"])
-        ref = preco_de_costume(item["d"], ultimo_dia)
-        if not ref or ref < REGRAS["costume_minimo"]:
-            item.pop("od", None)
-            continue
         preco = item["d"][ultimo_dia]
+        ref = preco_de_costume(item["d"], ultimo_dia)
+        conferido = bool(ref and ref >= REGRAS["costume_minimo"]
+                         and (1 - preco / ref) * 100 >= REGRAS["desconto_minimo"])
+        if not conferido:
+            # sem histórico suficiente: entra só com desconto anunciado pela loja de 50%+ (como no ML)
+            dl = item.get("dl", 0) if ultimo_dia == hoje else 0
+            ref = preco / (1 - dl / 100) if 0 < dl < 95 else None
+            if not ref or dl < REGRAS["desconto_loja_minimo"] or ref < REGRAS["costume_minimo"]:
+                item.pop("od", None)  # deixou de ser oferta: o "desde" recomeça se voltar
+                continue
         desconto = (1 - preco / ref) * 100
-        if desconto < REGRAS["desconto_minimo"]:
-            item.pop("od", None)  # deixou de ser oferta: o "desde" recomeça se voltar
-        else:
-            item.setdefault("od", agora.isoformat(timespec="minutes"))
-            try:
-                nota = round(float(item.get("r") or 0), 1)
-            except ValueError:
-                nota = None
-            ofertas.append({"t": item["t"], "loja": "Shopee", "cat": item.get("c") or "Outros",
-                            "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
-                            "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
-                            "id": chave, "desde": item["od"], "conferido": True})
-    # as conferidas no histórico vêm primeiro; as de fora completam até o máximo
-    ofertas.sort(key=lambda o: -o["desc"])
-    de_fora = sorted(ofertas_de_fora(agora), key=lambda o: (not o.get("conferido"), -float(o.get("desc") or 0)))
-    ofertas += de_fora[:max(0, REGRAS["max_ofertas"] - len(ofertas))]
+        item.setdefault("od", agora.isoformat(timespec="minutes"))
+        try:
+            nota = round(float(item.get("r") or 0), 1)
+        except ValueError:
+            nota = None
+        ofertas.append({"t": item["t"], "loja": "Shopee", "cat": item.get("c") or "Outros",
+                        "costume": round(ref, 2), "hoje": round(preco, 2), "link": item["a"],
+                        "img": item.get("i") or "", "nota": nota, "desc": round(desconto),
+                        "id": chave, "desde": item["od"], "conferido": conferido})
+    # preço conferido no histórico vem primeiro; depois "desconto da loja" da Shopee e do ML,
+    # intercalados (uma de cada loja) para nenhuma tomar a página sozinha
+    conferidas = sorted([o for o in ofertas if o["conferido"]], key=lambda o: -o["desc"])
+    de_fora = ofertas_de_fora(agora)
+    conferidas += sorted([o for o in de_fora if o.get("conferido")], key=lambda o: -float(o.get("desc") or 0))
+    filas = [sorted([o for o in ofertas if not o["conferido"]], key=lambda o: -o["desc"]),
+             sorted([o for o in de_fora if not o.get("conferido")], key=lambda o: -float(o.get("desc") or 0))]
+    da_loja = []
+    while any(filas):
+        for fila in filas:
+            if fila:
+                da_loja.append(fila.pop(0))
+    ofertas = conferidas + da_loja
     # anúncios bloqueados à mão (ex.: desconto falso confirmado depois de um aviso dos visitantes)
     arq_bloq = RAIZ / "dados" / "bloqueados.json"
     bloqueados = set(json.loads(arq_bloq.read_text(encoding="utf-8")).get("ids", [])) if arq_bloq.exists() else set()
@@ -302,8 +371,10 @@ def main():
 
     HISTORICO.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     OFERTAS.write_text(json.dumps({"atualizado": agora.isoformat(timespec="minutes"), "exemplo": False,
-                                   "ofertas": ofertas}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(termos)} termos, {lidos} anúncios lidos, {erros} erros, {len(ofertas)} ofertas na página.")
+                                   "relampago": relampago, "ofertas": ofertas}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(termos)} termos + vitrine ({vitrine} produtos), {lidos} anúncios lidos, {erros} erros, "
+          f"{len(ofertas)} ofertas na página ({sum(o['conferido'] for o in ofertas)} com preço conferido, "
+          f"{sum(o['loja'] == 'Shopee' for o in ofertas)} da Shopee).")
     return 1 if erros == len(termos) else 0
 
 
