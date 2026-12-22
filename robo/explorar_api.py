@@ -15,19 +15,10 @@ def q(query):
     except Exception as e:
         return {"erro": str(e)[:300]}
 
-T='{nodes{itemId productName priceMin priceDiscountRate sales ratingStar} pageInfo{hasNextPage}}'
 for nome, query in [
-    ("campanhas_tipo1_relampago", '{shopeeOfferV2(keyword:"relampago",sortType:1,page:1,limit:20){nodes{offerName offerType offerLink periodStartTime periodEndTime commissionRate}}}'),
-    ("campanhas_flash", '{shopeeOfferV2(keyword:"flash",sortType:1,page:1,limit:20){nodes{offerName offerType offerLink periodStartTime periodEndTime commissionRate}}}'),
-    ("campanhas_todas_sort2", '{shopeeOfferV2(sortType:2,page:1,limit:50){nodes{offerName offerType periodStartTime periodEndTime commissionRate}}}'),
-    ("lojas", '{shopOfferV2(sortType:2,page:1,limit:10){nodes{shopName commissionRate ratingStar shopType periodEndTime offerLink}}}'),
-]+[("listType%d"%k, '{productOfferV2(listType:%d,sortType:2,page:1,limit:50)%s}'%(k,T)) for k in (0,1,2,3,4)]:
-    print("=====", nome)
-    r=q(query)
-    if nome.startswith("listType") and "data" in r and r["data"].get("productOfferV2"):
-        ns=r["data"]["productOfferV2"]["nodes"]
-        ds=sorted([n.get("priceDiscountRate") or 0 for n in ns],reverse=True)
-        print(len(ns),"itens; descontos:",ds[:25], "| exemplos:", [n["productName"][:40] for n in ns[:4]])
-    else:
-        print(json.dumps(r, ensure_ascii=False)[:2500])
-    time.sleep(2)
+    ("link_relampago", 'mutation{generateShortLink(input:{originUrl:"https://shopee.com.br/flash_sale",subIds:["radar"]}){shortLink}}'),
+    ("lt2_pag20", '{productOfferV2(listType:2,sortType:2,page:20,limit:50){nodes{itemId priceDiscountRate} pageInfo{page hasNextPage}}}'),
+    ("lt0_pag60", '{productOfferV2(listType:0,sortType:2,page:60,limit:50){nodes{itemId priceDiscountRate} pageInfo{page hasNextPage}}}'),
+    ("termo_sort_desconto?", '{productOfferV2(keyword:"fralda",sortType:2,page:1,limit:50){nodes{productName priceMin priceDiscountRate sales}}}'),
+]:
+    print("=====", nome); r=q(query); print(json.dumps(r, ensure_ascii=False)[:1500]); time.sleep(2)
