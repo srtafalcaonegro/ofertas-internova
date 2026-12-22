@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T19:41-03:00",
+ "atualizado": "2026-12-22T19:51-03:00",
  "ofertas": [
   {
    "t": "Escorredor De Louça 3 Andares Em Aço Inoxidável Organizador Preto",
@@ -12,7 +12,7 @@
    "nota": 4.6,
    "desc": 80,
    "id": "ml:MLB7941031314",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -28,7 +28,7 @@
    "nota": null,
    "desc": 80,
    "id": "ml:MLB4911063607",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -44,7 +44,7 @@
    "nota": 4.7,
    "desc": 79,
    "id": "ml:MLB6682301404",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -60,7 +60,7 @@
    "nota": 4.4,
    "desc": 78,
    "id": "ml:MLB5700892484",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -76,23 +76,7 @@
    "nota": 4.9,
    "desc": 78,
    "id": "ml:MLB4032583437",
-   "desde": "2026-12-22T19:41-03:00",
-   "comissao": 12.0,
-   "afiliado": true,
-   "desconto_conferido": false
-  },
-  {
-   "t": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
-   "loja": "Mercado Livre",
-   "cat": "Brinquedos",
-   "costume": 309.0,
-   "hoje": 67.49,
-   "link": "https://meli.la/33SA152",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
-   "nota": 4.9,
-   "desc": 78,
-   "id": "ml:MLB4111453547",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -108,7 +92,7 @@
    "nota": 4.9,
    "desc": 76,
    "id": "ml:MLB6238105888",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -124,7 +108,7 @@
    "nota": 4.8,
    "desc": 76,
    "id": "ml:MLB4818587639",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -140,7 +124,7 @@
    "nota": 4.8,
    "desc": 75,
    "id": "ml:MLB5235494871",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -156,7 +140,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB7913128550",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -172,7 +156,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB5242231824",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -188,7 +172,7 @@
    "nota": null,
    "desc": 75,
    "id": "ml:MLB7117420358",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -204,7 +188,7 @@
    "nota": 4.9,
    "desc": 75,
    "id": "ml:MLB5216513913",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -220,7 +204,7 @@
    "nota": 4.4,
    "desc": 75,
    "id": "ml:MLB6737405802",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -236,7 +220,23 @@
    "nota": 4.8,
    "desc": 75,
    "id": "ml:MLB5792472804",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 12.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul",
+   "loja": "Mercado Livre",
+   "cat": "Brinquedos",
+   "costume": 309.0,
+   "hoje": 74.99,
+   "link": "https://meli.la/33SA152",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-O.webp",
+   "nota": 4.9,
+   "desc": 75,
+   "id": "ml:MLB4111453547",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -252,7 +252,7 @@
    "nota": 5.0,
    "desc": 74,
    "id": "ml:MLB7130941074",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -268,7 +268,7 @@
    "nota": 4.7,
    "desc": 73,
    "id": "ml:MLB5487858133",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -284,7 +284,7 @@
    "nota": 4.8,
    "desc": 73,
    "id": "ml:MLB1871146249",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -300,7 +300,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB8111029960",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -316,7 +316,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB7862905034",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -332,7 +332,7 @@
    "nota": 4.8,
    "desc": 72,
    "id": "ml:MLB7665236294",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -348,7 +348,7 @@
    "nota": 4.6,
    "desc": 72,
    "id": "ml:MLB7610366840",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -364,7 +364,7 @@
    "nota": 4.9,
    "desc": 72,
    "id": "ml:MLB5364236645",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -380,7 +380,7 @@
    "nota": null,
    "desc": 72,
    "id": "ml:MLB5658894271",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -396,7 +396,7 @@
    "nota": 4.5,
    "desc": 72,
    "id": "ml:MLB4955223848",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -412,7 +412,7 @@
    "nota": 4.7,
    "desc": 71,
    "id": "ml:MLB5514106952",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -428,7 +428,7 @@
    "nota": 4.9,
    "desc": 71,
    "id": "ml:MLB4246177665",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -444,7 +444,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB4189368533",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -460,7 +460,7 @@
    "nota": 4.4,
    "desc": 70,
    "id": "ml:MLB4656834259",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -476,7 +476,7 @@
    "nota": 4.9,
    "desc": 70,
    "id": "ml:MLB7581693568",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -492,7 +492,7 @@
    "nota": 4.7,
    "desc": 70,
    "id": "ml:MLB5075784673",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 15.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -508,7 +508,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB5540679983",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -524,7 +524,7 @@
    "nota": 4.6,
    "desc": 70,
    "id": "ml:MLB6243906660",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 41.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -540,7 +540,7 @@
    "nota": null,
    "desc": 70,
    "id": "ml:MLB8060715862",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -556,7 +556,7 @@
    "nota": 4.8,
    "desc": 70,
    "id": "ml:MLB7660325400",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -572,7 +572,7 @@
    "nota": null,
    "desc": 69,
    "id": "ml:MLB7894692408",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -588,7 +588,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB4397051199",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -604,7 +604,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6989123036",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -620,7 +620,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB7575354520",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 27.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -636,7 +636,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB6633853064",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -652,7 +652,7 @@
    "nota": 4.8,
    "desc": 69,
    "id": "ml:MLB5293430012",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -668,7 +668,7 @@
    "nota": null,
    "desc": 69,
    "id": "ml:MLB6556822610",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 27.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -684,7 +684,7 @@
    "nota": 4.7,
    "desc": 69,
    "id": "ml:MLB5695777691",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -700,7 +700,7 @@
    "nota": 4.9,
    "desc": 69,
    "id": "ml:MLB7443466120",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -716,7 +716,7 @@
    "nota": 4.7,
    "desc": 68,
    "id": "ml:MLB7825886696",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 10.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -732,7 +732,7 @@
    "nota": 4.8,
    "desc": 68,
    "id": "ml:MLB7531525930",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -748,7 +748,7 @@
    "nota": 4.8,
    "desc": 68,
    "id": "ml:MLB6767144454",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -764,7 +764,7 @@
    "nota": 4.7,
    "desc": 68,
    "id": "ml:MLB4106511370",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -780,7 +780,7 @@
    "nota": 4.9,
    "desc": 68,
    "id": "ml:MLB6726357704",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -796,7 +796,7 @@
    "nota": 4.7,
    "desc": 68,
    "id": "ml:MLB6561737748",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -812,7 +812,7 @@
    "nota": 4.5,
    "desc": 68,
    "id": "ml:MLB7092570648",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -828,7 +828,7 @@
    "nota": 4.6,
    "desc": 67,
    "id": "ml:MLB4080564733",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -844,7 +844,7 @@
    "nota": 4.5,
    "desc": 67,
    "id": "ml:MLB6244084644",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -860,7 +860,7 @@
    "nota": null,
    "desc": 67,
    "id": "ml:MLB7875652634",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 28.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -876,7 +876,7 @@
    "nota": null,
    "desc": 67,
    "id": "ml:MLB8017728038",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -892,7 +892,7 @@
    "nota": 4.6,
    "desc": 67,
    "id": "ml:MLB5229258109",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -908,7 +908,7 @@
    "nota": 4.5,
    "desc": 67,
    "id": "ml:MLB5999568272",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -924,7 +924,7 @@
    "nota": null,
    "desc": 67,
    "id": "ml:MLB7981169614",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -940,7 +940,7 @@
    "nota": 4.4,
    "desc": 67,
    "id": "ml:MLB8017584304",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -956,7 +956,7 @@
    "nota": 4.7,
    "desc": 67,
    "id": "ml:MLB7161904544",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -972,7 +972,7 @@
    "nota": 4.5,
    "desc": 67,
    "id": "ml:MLB6907610402",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -988,7 +988,7 @@
    "nota": 4.7,
    "desc": 67,
    "id": "ml:MLB5755060458",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1004,7 +1004,7 @@
    "nota": 5.0,
    "desc": 67,
    "id": "ml:MLB6758350000",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1020,7 +1020,7 @@
    "nota": 4.8,
    "desc": 67,
    "id": "ml:MLB4619150119",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1036,7 +1036,7 @@
    "nota": 4.5,
    "desc": 67,
    "id": "ml:MLB7698725778",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 10.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1052,7 +1052,7 @@
    "nota": null,
    "desc": 66,
    "id": "ml:MLB5555764803",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1068,8 +1068,24 @@
    "nota": 4.9,
    "desc": 66,
    "id": "ml:MLB4462175099",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Balde Retrátil 10L Flexível Dobrável Silicone Reforçado Multiuso Compacto Pronta Entrega Cinza e Branco Óh Céus A Aletrônix",
+   "loja": "Mercado Livre",
+   "cat": "Casa",
+   "costume": 89.98,
+   "hoje": 29.9,
+   "link": "https://meli.la/1vyFYtS",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_735847-MLA119888249183_102026-O.webp",
+   "nota": 4.9,
+   "desc": 66,
+   "id": "ml:MLB4278781645",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -1084,7 +1100,7 @@
    "nota": 4.7,
    "desc": 66,
    "id": "ml:MLB4466232950",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1100,7 +1116,7 @@
    "nota": 4.3,
    "desc": 66,
    "id": "ml:MLB8041309568",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1116,7 +1132,7 @@
    "nota": 4.8,
    "desc": 66,
    "id": "ml:MLB6291516772",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1132,7 +1148,7 @@
    "nota": 4.6,
    "desc": 66,
    "id": "ml:MLB2205807412",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1148,7 +1164,7 @@
    "nota": 4.8,
    "desc": 66,
    "id": "ml:MLB3396420525",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1164,7 +1180,7 @@
    "nota": 4.7,
    "desc": 66,
    "id": "ml:MLB4167349943",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1180,7 +1196,7 @@
    "nota": 4.6,
    "desc": 66,
    "id": "ml:MLB1870703755",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1196,7 +1212,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB3240424598",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1212,7 +1228,7 @@
    "nota": 4.9,
    "desc": 65,
    "id": "ml:MLB4671001440",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1228,7 +1244,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB5657509557",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1244,7 +1260,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB4265726849",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1260,7 +1276,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB6146332458",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1276,7 +1292,7 @@
    "nota": 5.0,
    "desc": 65,
    "id": "ml:MLB5482023459",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 62.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1292,7 +1308,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB4835953283",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1308,7 +1324,7 @@
    "nota": 4.9,
    "desc": 65,
    "id": "ml:MLB6538330654",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1324,7 +1340,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB7744400560",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1340,7 +1356,7 @@
    "nota": 4.6,
    "desc": 65,
    "id": "ml:MLB7573998204",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1356,7 +1372,7 @@
    "nota": 4.6,
    "desc": 65,
    "id": "ml:MLB7950207464",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1372,7 +1388,7 @@
    "nota": 4.4,
    "desc": 65,
    "id": "ml:MLB6218049600",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1388,7 +1404,7 @@
    "nota": null,
    "desc": 65,
    "id": "ml:MLB8076758230",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1404,7 +1420,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB7677883070",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1420,7 +1436,7 @@
    "nota": 4.9,
    "desc": 65,
    "id": "ml:MLB5557482067",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1436,7 +1452,7 @@
    "nota": 4.8,
    "desc": 65,
    "id": "ml:MLB7891706598",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1452,7 +1468,7 @@
    "nota": 4.4,
    "desc": 65,
    "id": "ml:MLB5584988705",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1468,7 +1484,7 @@
    "nota": 4.8,
    "desc": 64,
    "id": "ml:MLB6451356910",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 11.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1484,7 +1500,7 @@
    "nota": 4.8,
    "desc": 64,
    "id": "ml:MLB7973945396",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1500,7 +1516,7 @@
    "nota": null,
    "desc": 64,
    "id": "ml:MLB5011896793",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1516,7 +1532,7 @@
    "nota": 3.5,
    "desc": 64,
    "id": "ml:MLB5624329619",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1532,7 +1548,7 @@
    "nota": 4.7,
    "desc": 64,
    "id": "ml:MLB5172874573",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1548,7 +1564,7 @@
    "nota": 4.8,
    "desc": 64,
    "id": "ml:MLB4906838275",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1564,7 +1580,7 @@
    "nota": null,
    "desc": 64,
    "id": "ml:MLB5621247869",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1580,7 +1596,7 @@
    "nota": null,
    "desc": 64,
    "id": "ml:MLB5540815637",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1596,7 +1612,7 @@
    "nota": 4.8,
    "desc": 64,
    "id": "ml:MLB6292621152",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1612,7 +1628,7 @@
    "nota": 4.9,
    "desc": 64,
    "id": "ml:MLB3112281570",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1628,7 +1644,7 @@
    "nota": 4.6,
    "desc": 64,
    "id": "ml:MLB5060827449",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 11.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1644,7 +1660,7 @@
    "nota": 4.7,
    "desc": 64,
    "id": "ml:MLB4411393247",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1660,7 +1676,7 @@
    "nota": 4.9,
    "desc": 64,
    "id": "ml:MLB5239536559",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1676,7 +1692,7 @@
    "nota": 4.8,
    "desc": 64,
    "id": "ml:MLB7020062680",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1692,7 +1708,7 @@
    "nota": 4.7,
    "desc": 64,
    "id": "ml:MLB5189149107",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1708,7 +1724,7 @@
    "nota": 4.5,
    "desc": 64,
    "id": "ml:MLB6809782158",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1724,7 +1740,7 @@
    "nota": 4.9,
    "desc": 63,
    "id": "ml:MLB4563762573",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1740,7 +1756,7 @@
    "nota": 4.3,
    "desc": 63,
    "id": "ml:MLB6851525454",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1756,7 +1772,7 @@
    "nota": 4.7,
    "desc": 63,
    "id": "ml:MLB6661898742",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1772,7 +1788,7 @@
    "nota": 4.9,
    "desc": 63,
    "id": "ml:MLB3968077631",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1788,7 +1804,7 @@
    "nota": 4.8,
    "desc": 63,
    "id": "ml:MLB5253001037",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1804,7 +1820,7 @@
    "nota": 4.8,
    "desc": 63,
    "id": "ml:MLB8096650750",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1820,7 +1836,7 @@
    "nota": 4.7,
    "desc": 63,
    "id": "ml:MLB4356348505",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1836,7 +1852,7 @@
    "nota": null,
    "desc": 63,
    "id": "ml:MLB7329368882",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1852,7 +1868,7 @@
    "nota": null,
    "desc": 63,
    "id": "ml:MLB7904271512",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1868,7 +1884,7 @@
    "nota": 4.9,
    "desc": 63,
    "id": "ml:MLB7608845282",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1884,7 +1900,7 @@
    "nota": 4.7,
    "desc": 63,
    "id": "ml:MLB4701674825",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1900,7 +1916,7 @@
    "nota": 4.7,
    "desc": 63,
    "id": "ml:MLB7448428434",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1916,7 +1932,7 @@
    "nota": 4.8,
    "desc": 63,
    "id": "ml:MLB4558739374",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1932,7 +1948,7 @@
    "nota": null,
    "desc": 62,
    "id": "ml:MLB7290526700",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1948,7 +1964,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB6207540130",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1964,7 +1980,7 @@
    "nota": 4.7,
    "desc": 62,
    "id": "ml:MLB5893222314",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1980,7 +1996,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB5519716506",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -1996,7 +2012,7 @@
    "nota": 4.9,
    "desc": 62,
    "id": "ml:MLB6037749218",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2012,7 +2028,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB5339003478",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2028,7 +2044,7 @@
    "nota": 4.8,
    "desc": 62,
    "id": "ml:MLB5417971280",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2044,7 +2060,7 @@
    "nota": 4.8,
    "desc": 62,
    "id": "ml:MLB5567857902",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2060,7 +2076,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB4510110529",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2076,7 +2092,7 @@
    "nota": 4.8,
    "desc": 62,
    "id": "ml:MLB5414641440",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2092,7 +2108,7 @@
    "nota": 5.0,
    "desc": 62,
    "id": "ml:MLB4459072325",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2108,7 +2124,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB5606186853",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2124,7 +2140,7 @@
    "nota": 4.7,
    "desc": 62,
    "id": "ml:MLB4235549699",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2140,7 +2156,7 @@
    "nota": 4.8,
    "desc": 62,
    "id": "ml:MLB4171634813",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2156,7 +2172,7 @@
    "nota": 4.6,
    "desc": 62,
    "id": "ml:MLB4880973681",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2172,7 +2188,7 @@
    "nota": null,
    "desc": 62,
    "id": "ml:MLB6825748262",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2188,8 +2204,24 @@
    "nota": 4.7,
    "desc": 62,
    "id": "ml:MLB5175683841",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Buffet Aparador 4 Portas Retrô Mdf Off White/nature Moderno Off White",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 799.99,
+   "hoje": 299.99,
+   "link": "https://meli.la/2ZLrmNa",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_608054-MLA112739434365_062026-O.webp",
+   "nota": 4.1,
+   "desc": 62,
+   "id": "ml:MLB6904934184",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -2204,7 +2236,7 @@
    "nota": 4.7,
    "desc": 62,
    "id": "ml:MLB4773507503",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2220,7 +2252,7 @@
    "nota": 4.8,
    "desc": 61,
    "id": "ml:MLB6677066018",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2236,7 +2268,7 @@
    "nota": 4.9,
    "desc": 61,
    "id": "ml:MLB7390065174",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2252,7 +2284,7 @@
    "nota": 4.4,
    "desc": 61,
    "id": "ml:MLB6520152032",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2268,7 +2300,7 @@
    "nota": 4.9,
    "desc": 61,
    "id": "ml:MLB4587388455",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2284,7 +2316,7 @@
    "nota": 4.8,
    "desc": 61,
    "id": "ml:MLB4699041661",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2300,7 +2332,7 @@
    "nota": 4.6,
    "desc": 61,
    "id": "ml:MLB7990233950",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2316,7 +2348,7 @@
    "nota": 4.6,
    "desc": 61,
    "id": "ml:MLB4020565935",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2332,7 +2364,7 @@
    "nota": 4.8,
    "desc": 61,
    "id": "ml:MLB4188994271",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2348,7 +2380,7 @@
    "nota": 4.8,
    "desc": 61,
    "id": "ml:MLB7285292636",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2364,7 +2396,7 @@
    "nota": 4.8,
    "desc": 61,
    "id": "ml:MLB4976667107",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2380,7 +2412,7 @@
    "nota": 4.7,
    "desc": 61,
    "id": "ml:MLB4663230081",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2396,7 +2428,7 @@
    "nota": null,
    "desc": 61,
    "id": "ml:MLB5700781727",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2412,7 +2444,7 @@
    "nota": 5.0,
    "desc": 61,
    "id": "ml:MLB8094792598",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2428,7 +2460,7 @@
    "nota": 4.5,
    "desc": 61,
    "id": "ml:MLB7342675154",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2444,7 +2476,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB4269874504",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2460,7 +2492,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB4590568766",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2476,7 +2508,7 @@
    "nota": 4.9,
    "desc": 60,
    "id": "ml:MLB7746198942",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2492,7 +2524,7 @@
    "nota": 4.9,
    "desc": 60,
    "id": "ml:MLB5052087506",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2508,7 +2540,7 @@
    "nota": 4.6,
    "desc": 60,
    "id": "ml:MLB4265036235",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2524,7 +2556,7 @@
    "nota": 4.6,
    "desc": 60,
    "id": "ml:MLB4889169777",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2540,7 +2572,7 @@
    "nota": 4.2,
    "desc": 60,
    "id": "ml:MLB4719922981",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2556,7 +2588,7 @@
    "nota": 4.6,
    "desc": 60,
    "id": "ml:MLB3603142037",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2572,7 +2604,7 @@
    "nota": null,
    "desc": 60,
    "id": "ml:MLB8062972028",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2588,7 +2620,7 @@
    "nota": 4.9,
    "desc": 60,
    "id": "ml:MLB4936991367",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2604,7 +2636,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB7591837120",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2620,7 +2652,7 @@
    "nota": 4.5,
    "desc": 60,
    "id": "ml:MLB7620265142",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2636,7 +2668,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB4345792255",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2652,7 +2684,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB5204952938",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2668,7 +2700,7 @@
    "nota": 5.0,
    "desc": 60,
    "id": "ml:MLB4333293963",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2684,7 +2716,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB4400795452",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2700,7 +2732,7 @@
    "nota": 4.9,
    "desc": 60,
    "id": "ml:MLB6477437038",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2716,7 +2748,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB4341718055",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2732,7 +2764,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB6202621474",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2748,7 +2780,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB5452308658",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2764,7 +2796,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB6666495542",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2780,7 +2812,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB5815749182",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2796,7 +2828,7 @@
    "nota": 4.9,
    "desc": 60,
    "id": "ml:MLB5824499402",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 32.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2812,7 +2844,7 @@
    "nota": 4.7,
    "desc": 60,
    "id": "ml:MLB6557295292",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2828,7 +2860,7 @@
    "nota": 4.8,
    "desc": 60,
    "id": "ml:MLB5625076929",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2844,7 +2876,7 @@
    "nota": 4.6,
    "desc": 60,
    "id": "ml:MLB4462305415",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2860,7 +2892,7 @@
    "nota": 4.8,
    "desc": 59,
    "id": "ml:MLB4134966515",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2876,7 +2908,7 @@
    "nota": 4.3,
    "desc": 59,
    "id": "ml:MLB4027416937",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2892,7 +2924,7 @@
    "nota": 4.8,
    "desc": 59,
    "id": "ml:MLB6971599670",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2908,7 +2940,7 @@
    "nota": 4.6,
    "desc": 59,
    "id": "ml:MLB7811583420",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2924,7 +2956,7 @@
    "nota": 4.9,
    "desc": 59,
    "id": "ml:MLB4106421539",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2940,7 +2972,7 @@
    "nota": 4.4,
    "desc": 59,
    "id": "ml:MLB5732951685",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2956,7 +2988,7 @@
    "nota": 4.5,
    "desc": 59,
    "id": "ml:MLB5354479141",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2972,7 +3004,7 @@
    "nota": 4.9,
    "desc": 59,
    "id": "ml:MLB7906642076",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 66.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -2988,7 +3020,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB3839641697",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3004,7 +3036,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB742481671",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3020,7 +3052,7 @@
    "nota": 4.9,
    "desc": 58,
    "id": "ml:MLB5156982318",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3036,7 +3068,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB5739375676",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3052,7 +3084,7 @@
    "nota": null,
    "desc": 58,
    "id": "ml:MLB4453271781",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3068,7 +3100,7 @@
    "nota": 4.6,
    "desc": 58,
    "id": "ml:MLB5552655170",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3084,7 +3116,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB5172876623",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3100,7 +3132,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB4002993741",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3116,7 +3148,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB4530343781",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3132,7 +3164,7 @@
    "nota": 5.0,
    "desc": 58,
    "id": "ml:MLB4853661525",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3148,7 +3180,7 @@
    "nota": 4.9,
    "desc": 58,
    "id": "ml:MLB3783998109",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3164,7 +3196,7 @@
    "nota": 4.4,
    "desc": 58,
    "id": "ml:MLB6658215808",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3180,7 +3212,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB5873384486",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3196,7 +3228,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB8091752320",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3212,7 +3244,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB7613552544",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3228,7 +3260,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB4576853487",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3244,7 +3276,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB4688075949",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 15.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3260,7 +3292,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB4682938191",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3276,7 +3308,7 @@
    "nota": 4.7,
    "desc": 58,
    "id": "ml:MLB4166837235",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3292,7 +3324,7 @@
    "nota": 4.9,
    "desc": 58,
    "id": "ml:MLB4129599953",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3308,7 +3340,7 @@
    "nota": 4.9,
    "desc": 58,
    "id": "ml:MLB4285316043",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3324,7 +3356,7 @@
    "nota": 4.6,
    "desc": 58,
    "id": "ml:MLB4796400743",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3340,7 +3372,23 @@
    "nota": 4.6,
    "desc": 58,
    "id": "ml:MLB4654906105",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 16.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Roupão Microfibra Benévola Manga Longa Fleece Flanel Inverno",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 139.98,
+   "hoje": 58.79,
+   "link": "https://meli.la/2NnV2HD",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_726847-MLB109465620153_032026-O.webp",
+   "nota": 4.8,
+   "desc": 58,
+   "id": "ml:MLB4545578119",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3356,7 +3404,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB6818879600",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 10.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3372,7 +3420,7 @@
    "nota": null,
    "desc": 58,
    "id": "ml:MLB7603084144",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3388,7 +3436,7 @@
    "nota": 4.8,
    "desc": 58,
    "id": "ml:MLB4064818231",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3404,7 +3452,7 @@
    "nota": 4.6,
    "desc": 57,
    "id": "ml:MLB7938436408",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3420,7 +3468,7 @@
    "nota": 4.9,
    "desc": 57,
    "id": "ml:MLB4856991033",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3436,7 +3484,7 @@
    "nota": 4.9,
    "desc": 57,
    "id": "ml:MLB5328744463",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3452,8 +3500,24 @@
    "nota": 4.7,
    "desc": 57,
    "id": "ml:MLB4577723523",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Capa Protetora Colchão Box Casal Padrão Matelado Impermeável",
+   "loja": "Mercado Livre",
+   "cat": "Casa",
+   "costume": 78.9,
+   "hoje": 33.89,
+   "link": "https://meli.la/2dMwy45",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_639258-MLB82839590542_032025-O.webp",
+   "nota": 4.3,
+   "desc": 57,
+   "id": "ml:MLB4002919471",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -3468,8 +3532,40 @@
    "nota": 4.8,
    "desc": 57,
    "id": "ml:MLB1230533155",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Kit 2 Body Feminino Mula Manca Em Suplex Premium Um Ombro Só",
+   "loja": "Mercado Livre",
+   "cat": "Moda",
+   "costume": 99.98,
+   "hoje": 42.67,
+   "link": "https://meli.la/2BD6EL1",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_712608-MLB114244408047_072026-O.webp",
+   "nota": 4.6,
+   "desc": 57,
+   "id": "ml:MLB7038033360",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 16.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Kit 4 Camisas  Dry Fit Academia Esportiva Com Proteção Uv",
+   "loja": "Mercado Livre",
+   "cat": "Esporte",
+   "costume": 235.0,
+   "hoje": 99.99,
+   "link": "https://meli.la/2qsSSwT",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_971879-MLB87687576796_072025-O.webp",
+   "nota": 4.8,
+   "desc": 57,
+   "id": "ml:MLB2665876730",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -3484,7 +3580,7 @@
    "nota": null,
    "desc": 57,
    "id": "ml:MLB4634504445",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3500,7 +3596,7 @@
    "nota": 4.9,
    "desc": 57,
    "id": "ml:MLB5159213414",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3516,7 +3612,7 @@
    "nota": 4.5,
    "desc": 57,
    "id": "ml:MLB6709648436",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3532,7 +3628,7 @@
    "nota": 4.8,
    "desc": 57,
    "id": "ml:MLB6470001472",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3548,7 +3644,7 @@
    "nota": 4.8,
    "desc": 57,
    "id": "ml:MLB4148916485",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3564,7 +3660,7 @@
    "nota": 4.8,
    "desc": 57,
    "id": "ml:MLB5419709759",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3580,8 +3676,24 @@
    "nota": null,
    "desc": 57,
    "id": "ml:MLB5655239117",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Pista Estacionamento Infantil 5 Andares 45 Peças Modular Com 2 Carrinhos Hot Car Cones Semáforo Placas de Trânsito Grades 48cm Brinquedo Kizumba",
+   "loja": "Mercado Livre",
+   "cat": "Brinquedos",
+   "costume": 139.9,
+   "hoje": 59.9,
+   "link": "https://meli.la/2p6rrnu",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_788604-MLA116128411156_092026-O.webp",
+   "nota": 4.7,
+   "desc": 57,
+   "id": "ml:MLB7640773956",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -3596,8 +3708,24 @@
    "nota": 4.8,
    "desc": 57,
    "id": "ml:MLB5349377303",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Suporte Para Abdominal Com Ventosa Abdominais Fitness Uni",
+   "loja": "Mercado Livre",
+   "cat": "Esporte",
+   "costume": 90.0,
+   "hoje": 38.6,
+   "link": "https://meli.la/1CzwcEn",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_934973-MLB105274584207_012026-O.webp",
+   "nota": 4.7,
+   "desc": 57,
+   "id": "ml:MLB6183173704",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -3612,7 +3740,7 @@
    "nota": null,
    "desc": 56,
    "id": "ml:MLB5545974899",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3628,7 +3756,7 @@
    "nota": 4.5,
    "desc": 56,
    "id": "ml:MLB5836403400",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3644,7 +3772,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB4771398286",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3660,7 +3788,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB3787805565",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3676,7 +3804,7 @@
    "nota": 4.6,
    "desc": 56,
    "id": "ml:MLB5219805163",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3692,7 +3820,7 @@
    "nota": 4.7,
    "desc": 56,
    "id": "ml:MLB4649651219",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3708,7 +3836,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB5703948146",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3724,7 +3852,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB6815531894",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3740,7 +3868,7 @@
    "nota": 5.0,
    "desc": 56,
    "id": "ml:MLB7430191126",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3756,7 +3884,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB5815749220",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3772,7 +3900,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB5270437566",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3788,7 +3916,7 @@
    "nota": 4.4,
    "desc": 56,
    "id": "ml:MLB4234479869",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3804,7 +3932,7 @@
    "nota": 4.7,
    "desc": 56,
    "id": "ml:MLB6295525528",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3820,7 +3948,7 @@
    "nota": 4.6,
    "desc": 56,
    "id": "ml:MLB3168301568",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 30.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3836,7 +3964,7 @@
    "nota": 4.5,
    "desc": 56,
    "id": "ml:MLB6205629322",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3852,7 +3980,7 @@
    "nota": 5.0,
    "desc": 56,
    "id": "ml:MLB4720236897",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3868,7 +3996,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB7659213632",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3884,7 +4012,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB3472374273",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3900,7 +4028,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB7270499688",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3916,7 +4044,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB7283643216",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3932,7 +4060,7 @@
    "nota": 4.7,
    "desc": 56,
    "id": "ml:MLB7887976820",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3948,7 +4076,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB4280009343",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3964,7 +4092,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB3421874403",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3980,7 +4108,7 @@
    "nota": 4.6,
    "desc": 56,
    "id": "ml:MLB7385806970",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -3996,7 +4124,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB4219264763",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4012,7 +4140,7 @@
    "nota": null,
    "desc": 56,
    "id": "ml:MLB5647915905",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4028,7 +4156,7 @@
    "nota": 4.8,
    "desc": 56,
    "id": "ml:MLB6970984490",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4044,7 +4172,7 @@
    "nota": 4.6,
    "desc": 56,
    "id": "ml:MLB6803012846",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4060,7 +4188,7 @@
    "nota": 4.5,
    "desc": 56,
    "id": "ml:MLB6511955474",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4076,7 +4204,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB5595297887",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4092,7 +4220,7 @@
    "nota": 4.9,
    "desc": 56,
    "id": "ml:MLB4501321378",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4108,7 +4236,7 @@
    "nota": 4.5,
    "desc": 56,
    "id": "ml:MLB5184808828",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4124,7 +4252,7 @@
    "nota": 5.0,
    "desc": 55,
    "id": "ml:MLB4966374865",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4140,7 +4268,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB4786967488",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4156,7 +4284,7 @@
    "nota": 5.0,
    "desc": 55,
    "id": "ml:MLB5407104207",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4172,7 +4300,7 @@
    "nota": null,
    "desc": 55,
    "id": "ml:MLB7105507722",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4188,7 +4316,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB5521064114",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4204,7 +4332,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB5112717971",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4220,7 +4348,7 @@
    "nota": 4.8,
    "desc": 55,
    "id": "ml:MLB7711825282",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4236,7 +4364,7 @@
    "nota": 4.6,
    "desc": 55,
    "id": "ml:MLB5007920489",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4252,7 +4380,7 @@
    "nota": 4.6,
    "desc": 55,
    "id": "ml:MLB4692672085",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4268,7 +4396,7 @@
    "nota": 4.7,
    "desc": 55,
    "id": "ml:MLB7270323450",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4284,7 +4412,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB6582841906",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4300,7 +4428,7 @@
    "nota": null,
    "desc": 55,
    "id": "ml:MLB4782652201",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4316,7 +4444,7 @@
    "nota": 4.8,
    "desc": 55,
    "id": "ml:MLB4690740873",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4332,7 +4460,7 @@
    "nota": null,
    "desc": 55,
    "id": "ml:MLB7752690550",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4348,7 +4476,7 @@
    "nota": null,
    "desc": 55,
    "id": "ml:MLB5352899359",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4364,7 +4492,7 @@
    "nota": 4.1,
    "desc": 55,
    "id": "ml:MLB4521951915",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4380,7 +4508,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB2187071514",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4396,7 +4524,7 @@
    "nota": 4.5,
    "desc": 55,
    "id": "ml:MLB5086603735",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4412,7 +4540,7 @@
    "nota": 4.7,
    "desc": 55,
    "id": "ml:MLB6856489196",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4428,7 +4556,7 @@
    "nota": 4.5,
    "desc": 55,
    "id": "ml:MLB6708581592",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4444,7 +4572,7 @@
    "nota": 4.6,
    "desc": 55,
    "id": "ml:MLB2047098350",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4460,7 +4588,7 @@
    "nota": 4.9,
    "desc": 55,
    "id": "ml:MLB5307874438",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4476,7 +4604,7 @@
    "nota": 4.6,
    "desc": 55,
    "id": "ml:MLB6589282304",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4492,7 +4620,7 @@
    "nota": 4.3,
    "desc": 55,
    "id": "ml:MLB4039471005",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4508,7 +4636,7 @@
    "nota": 4.5,
    "desc": 55,
    "id": "ml:MLB6952075552",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4524,7 +4652,7 @@
    "nota": 4.6,
    "desc": 54,
    "id": "ml:MLB6151240428",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4540,7 +4668,7 @@
    "nota": 4.9,
    "desc": 54,
    "id": "ml:MLB4993127058",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4556,7 +4684,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB4654944077",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4572,7 +4700,7 @@
    "nota": 4.6,
    "desc": 54,
    "id": "ml:MLB5547085369",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4588,7 +4716,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB7585819890",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4604,7 +4732,7 @@
    "nota": null,
    "desc": 54,
    "id": "ml:MLB7926674938",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4620,7 +4748,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB4196504953",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4636,7 +4764,7 @@
    "nota": 4.7,
    "desc": 54,
    "id": "ml:MLB7029017214",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4652,7 +4780,7 @@
    "nota": 4.5,
    "desc": 54,
    "id": "ml:MLB5217244241",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4668,7 +4796,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB3718380393",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4684,7 +4812,7 @@
    "nota": 4.7,
    "desc": 54,
    "id": "ml:MLB6488092956",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4700,7 +4828,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB4161926115",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4716,7 +4844,7 @@
    "nota": 4.7,
    "desc": 54,
    "id": "ml:MLB7359941800",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4732,7 +4860,7 @@
    "nota": 4.6,
    "desc": 54,
    "id": "ml:MLB8023550762",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4748,7 +4876,7 @@
    "nota": 4.7,
    "desc": 54,
    "id": "ml:MLB6613056304",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4764,7 +4892,7 @@
    "nota": 4.9,
    "desc": 54,
    "id": "ml:MLB8040572268",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 25.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4780,7 +4908,7 @@
    "nota": 4.9,
    "desc": 54,
    "id": "ml:MLB6661913924",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4796,7 +4924,7 @@
    "nota": 5.0,
    "desc": 54,
    "id": "ml:MLB7901626390",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4812,7 +4940,7 @@
    "nota": 4.9,
    "desc": 54,
    "id": "ml:MLB4079266283",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4828,7 +4956,7 @@
    "nota": null,
    "desc": 54,
    "id": "ml:MLB8104972448",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4844,7 +4972,7 @@
    "nota": 4.2,
    "desc": 54,
    "id": "ml:MLB5723719857",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4860,7 +4988,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB5482036143",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4876,7 +5004,7 @@
    "nota": 4.8,
    "desc": 54,
    "id": "ml:MLB3777836112",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 30.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4892,7 +5020,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB8151554670",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4908,7 +5036,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB5745535145",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4924,7 +5052,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB4026985089",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4940,7 +5068,7 @@
    "nota": 4.4,
    "desc": 53,
    "id": "ml:MLB5312483197",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4956,7 +5084,7 @@
    "nota": null,
    "desc": 53,
    "id": "ml:MLB5468371923",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4972,7 +5100,7 @@
    "nota": 4.4,
    "desc": 53,
    "id": "ml:MLB6882456162",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 27.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -4988,7 +5116,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB4498521547",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5004,7 +5132,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB5210029249",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5020,7 +5148,7 @@
    "nota": 4.5,
    "desc": 53,
    "id": "ml:MLB6740606910",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5036,7 +5164,7 @@
    "nota": 4.9,
    "desc": 53,
    "id": "ml:MLB3822792153",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5052,7 +5180,7 @@
    "nota": 4.9,
    "desc": 53,
    "id": "ml:MLB6848546918",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5068,7 +5196,7 @@
    "nota": 4.5,
    "desc": 53,
    "id": "ml:MLB5535014238",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5084,7 +5212,7 @@
    "nota": null,
    "desc": 53,
    "id": "ml:MLB5501817479",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5100,7 +5228,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB5086419179",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5116,7 +5244,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB5046833069",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5132,7 +5260,7 @@
    "nota": 4.6,
    "desc": 53,
    "id": "ml:MLB4434842073",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5148,7 +5276,7 @@
    "nota": null,
    "desc": 53,
    "id": "ml:MLB8158257118",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5164,7 +5292,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB4295188001",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5180,7 +5308,7 @@
    "nota": 4.5,
    "desc": 53,
    "id": "ml:MLB6781599048",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5196,7 +5324,7 @@
    "nota": 5.0,
    "desc": 53,
    "id": "ml:MLB3603436163",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5212,7 +5340,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB7259473106",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5228,7 +5356,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB5579242087",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5244,7 +5372,7 @@
    "nota": 4.9,
    "desc": 53,
    "id": "ml:MLB7027564372",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 18.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5260,7 +5388,7 @@
    "nota": 4.6,
    "desc": 53,
    "id": "ml:MLB4728096094",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5276,7 +5404,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB6861485540",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5292,7 +5420,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB6988919564",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5308,7 +5436,7 @@
    "nota": 4.7,
    "desc": 53,
    "id": "ml:MLB6545877316",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5324,7 +5452,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB6292977808",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5340,7 +5468,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB6222303614",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 32.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5356,7 +5484,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB5331786600",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5372,7 +5500,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB5246511437",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5388,7 +5516,7 @@
    "nota": 4.8,
    "desc": 53,
    "id": "ml:MLB5537282416",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5404,7 +5532,7 @@
    "nota": 4.7,
    "desc": 52,
    "id": "ml:MLB5735818827",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5420,7 +5548,7 @@
    "nota": 4.7,
    "desc": 52,
    "id": "ml:MLB4293827017",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5436,7 +5564,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB5340966739",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5452,7 +5580,7 @@
    "nota": 4.5,
    "desc": 52,
    "id": "ml:MLB6629832656",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5468,7 +5596,7 @@
    "nota": 4.6,
    "desc": 52,
    "id": "ml:MLB6883773184",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5484,7 +5612,7 @@
    "nota": 4.5,
    "desc": 52,
    "id": "ml:MLB5570684565",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5500,7 +5628,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB5325875835",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5516,7 +5644,7 @@
    "nota": 4.3,
    "desc": 52,
    "id": "ml:MLB7440701066",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5532,7 +5660,7 @@
    "nota": 4.6,
    "desc": 52,
    "id": "ml:MLB7417109072",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5548,8 +5676,24 @@
    "nota": 4.5,
    "desc": 52,
    "id": "ml:MLB4682643671",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 11.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Veiculo De Resgate Ryder - Patrulha Canina",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 129.99,
+   "hoje": 61.84,
+   "link": "https://meli.la/2MCVwSB",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_795768-MLA121006843839_112026-O.webp",
+   "nota": 4.9,
+   "desc": 52,
+   "id": "ml:MLB7955131352",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -5564,7 +5708,7 @@
    "nota": 4.7,
    "desc": 52,
    "id": "ml:MLB4712124295",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5580,7 +5724,7 @@
    "nota": 4.9,
    "desc": 52,
    "id": "ml:MLB5138994919",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5596,7 +5740,7 @@
    "nota": 4.7,
    "desc": 52,
    "id": "ml:MLB7262865072",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5612,7 +5756,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB5452269690",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 36.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5628,7 +5772,7 @@
    "nota": 4.9,
    "desc": 52,
    "id": "ml:MLB5220883682",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5644,7 +5788,7 @@
    "nota": 4.5,
    "desc": 52,
    "id": "ml:MLB4710716929",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5660,7 +5804,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB4170031161",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5676,7 +5820,7 @@
    "nota": 4.6,
    "desc": 52,
    "id": "ml:MLB4656461981",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5692,7 +5836,7 @@
    "nota": 4.9,
    "desc": 52,
    "id": "ml:MLB7564853104",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5708,7 +5852,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB5653163288",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5724,7 +5868,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB6428423618",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5740,7 +5884,7 @@
    "nota": 4.9,
    "desc": 52,
    "id": "ml:MLB7182477888",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5756,7 +5900,7 @@
    "nota": 4.9,
    "desc": 52,
    "id": "ml:MLB4128894143",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5772,7 +5916,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB4160782147",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5788,7 +5932,7 @@
    "nota": 4.8,
    "desc": 52,
    "id": "ml:MLB3797364569",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5804,7 +5948,7 @@
    "nota": 4.7,
    "desc": 52,
    "id": "ml:MLB6678413556",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5820,7 +5964,7 @@
    "nota": 4.4,
    "desc": 51,
    "id": "ml:MLB5036716671",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5836,7 +5980,7 @@
    "nota": 4.9,
    "desc": 51,
    "id": "ml:MLB2794030545",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5852,7 +5996,7 @@
    "nota": 4.0,
    "desc": 51,
    "id": "ml:MLB6986093892",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5868,7 +6012,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB7285177840",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5884,7 +6028,7 @@
    "nota": 4.6,
    "desc": 51,
    "id": "ml:MLB8012747624",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5900,7 +6044,7 @@
    "nota": 4.8,
    "desc": 51,
    "id": "ml:MLB5419860655",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5916,7 +6060,7 @@
    "nota": 4.8,
    "desc": 51,
    "id": "ml:MLB4202051897",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5932,7 +6076,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB4163067051",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5948,7 +6092,7 @@
    "nota": 4.4,
    "desc": 51,
    "id": "ml:MLB8069728952",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 13.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5964,7 +6108,7 @@
    "nota": 4.4,
    "desc": 51,
    "id": "ml:MLB5200863646",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5980,7 +6124,7 @@
    "nota": 4.8,
    "desc": 51,
    "id": "ml:MLB3729954730",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -5996,7 +6140,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB7349063778",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6012,7 +6156,7 @@
    "nota": null,
    "desc": 51,
    "id": "ml:MLB4540265137",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6028,7 +6172,7 @@
    "nota": 4.9,
    "desc": 51,
    "id": "ml:MLB5785344278",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6044,7 +6188,7 @@
    "nota": 4.6,
    "desc": 51,
    "id": "ml:MLB6223195386",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6060,7 +6204,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB4327142797",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6076,7 +6220,7 @@
    "nota": 4.2,
    "desc": 51,
    "id": "ml:MLB7243249850",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6092,7 +6236,7 @@
    "nota": null,
    "desc": 51,
    "id": "ml:MLB7924945016",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6108,7 +6252,7 @@
    "nota": 5.0,
    "desc": 51,
    "id": "ml:MLB5330107611",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6124,7 +6268,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB4283812183",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6140,7 +6284,7 @@
    "nota": 4.7,
    "desc": 51,
    "id": "ml:MLB4598031281",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6156,7 +6300,7 @@
    "nota": 4.5,
    "desc": 51,
    "id": "ml:MLB4293407051",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6172,7 +6316,7 @@
    "nota": 4.9,
    "desc": 51,
    "id": "ml:MLB7007860672",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6188,7 +6332,7 @@
    "nota": 4.6,
    "desc": 51,
    "id": "ml:MLB4587513349",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6204,7 +6348,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6428740594",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6220,7 +6364,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB5096188477",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6236,7 +6380,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB7167741766",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 26.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6252,7 +6396,7 @@
    "nota": null,
    "desc": 50,
    "id": "ml:MLB5582796647",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6268,7 +6412,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB4402469717",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6284,7 +6428,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4440211057",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6300,7 +6444,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6192853024",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6316,7 +6460,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6994812964",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6332,7 +6476,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4594905455",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6348,8 +6492,24 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4236788095",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
+   "afiliado": true,
+   "desconto_conferido": false
+  },
+  {
+   "t": "Escova Secadora By Juliette ES-JU-01 3 em 1 1200W a 1300W Mondial Bivolt",
+   "loja": "Mercado Livre",
+   "cat": "Outros",
+   "costume": 299.9,
+   "hoje": 147.73,
+   "link": "https://meli.la/1QLAykp",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_688828-MLA99989849581_112025-O.webp",
+   "nota": 4.8,
+   "desc": 50,
+   "id": "ml:MLB4388809032",
+   "desde": "2026-12-22T19:51-03:00",
+   "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
   },
@@ -6364,7 +6524,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB4313704016",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6380,7 +6540,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB6668486744",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 24.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6396,7 +6556,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB7016106674",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6412,7 +6572,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4450229347",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6428,7 +6588,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB6948407286",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6444,7 +6604,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6236976374",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6460,7 +6620,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB5288471998",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6476,7 +6636,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6034876188",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6492,7 +6652,7 @@
    "nota": null,
    "desc": 50,
    "id": "ml:MLB8064347896",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6508,7 +6668,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB7590593936",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6524,7 +6684,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB5343667936",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 23.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6540,7 +6700,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB4872361149",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6556,7 +6716,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB6144987954",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6572,7 +6732,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB6771744506",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6588,7 +6748,7 @@
    "nota": null,
    "desc": 50,
    "id": "ml:MLB8121533254",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6604,7 +6764,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB6952394258",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6620,7 +6780,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB6670843040",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 22.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6636,7 +6796,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB7693423712",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 21.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6652,7 +6812,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB6673399698",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6668,7 +6828,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB3579358229",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6684,7 +6844,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4042101317",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6700,7 +6860,7 @@
    "nota": null,
    "desc": 50,
    "id": "ml:MLB7117098814",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6716,7 +6876,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB6943819698",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6732,7 +6892,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB4266838277",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6748,7 +6908,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB7017641274",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6764,7 +6924,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB3994258143",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6780,7 +6940,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB5715797940",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6796,7 +6956,7 @@
    "nota": null,
    "desc": 50,
    "id": "ml:MLB4198904205",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 17.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6812,7 +6972,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB5812567848",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6828,7 +6988,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB4169576421",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6844,7 +7004,7 @@
    "nota": 4.0,
    "desc": 50,
    "id": "ml:MLB4728056921",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 19.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6860,7 +7020,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB3308417120",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6876,7 +7036,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB6551686084",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6892,7 +7052,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB5610744792",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6908,7 +7068,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB5306912266",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 20.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6924,7 +7084,7 @@
    "nota": 4.9,
    "desc": 50,
    "id": "ml:MLB4189108867",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6940,7 +7100,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB4382481094",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 16.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6956,7 +7116,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB6936178480",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6972,7 +7132,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB7784031574",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -6988,7 +7148,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB5271197287",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -7004,7 +7164,7 @@
    "nota": 4.6,
    "desc": 50,
    "id": "ml:MLB5281867271",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -7020,7 +7180,7 @@
    "nota": 4.7,
    "desc": 50,
    "id": "ml:MLB2975032982",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 31.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -7036,7 +7196,7 @@
    "nota": 4.8,
    "desc": 50,
    "id": "ml:MLB7149404994",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
@@ -7052,7 +7212,7 @@
    "nota": 4.5,
    "desc": 50,
    "id": "ml:MLB6304177434",
-   "desde": "2026-12-22T19:41-03:00",
+   "desde": "2026-12-22T19:51-03:00",
    "comissao": 12.0,
    "afiliado": true,
    "desconto_conferido": false
