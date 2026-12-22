@@ -16,7 +16,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +26,7 @@ jobs:
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-        run: python robo/atualizar_ofertas.py
+        run: python -u robo/atualizar_ofertas.py
       - name: Gerar página de cada produto
         run: python robo/gerar_paginas.py
       - name: Conferir votos dos visitantes

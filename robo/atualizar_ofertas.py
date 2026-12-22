@@ -33,9 +33,9 @@ REGRAS = {
     "dias_minimos": 3,          # dias anteriores de histórico exigidos
     "nota_minima": 4.5,
     "vendas_minimas": 20,
-    "termos_por_rodada": 999,  # todos os termos a cada rodada (a API aceita 8000 consultas por hora)
+    "termos_por_rodada": 30,   # termos em rodízio: a API às vezes demora; todos passam em ~3 rodadas
     "desconto_loja_minimo": 50,  # vitrine da Shopee: desconto anunciado pela própria loja (selo "Desconto da loja")
-    "paginas_vitrine": 20,       # páginas de 50 produtos em cada lista da vitrine (sem termo de busca)
+    "paginas_vitrine": 10,       # páginas de 50 produtos em cada lista da vitrine (sem termo de busca)
     "max_ofertas": 60,
     "guardar_dias": 90,
 }
@@ -107,7 +107,7 @@ def chamar(app_id, segredo, query):
             "Content-Type": "application/json",
             "Authorization": f"SHA256 Credential={app_id}, Timestamp={ts}, Signature={assinatura}"})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 dados = json.loads(r.read().decode())
             if not dados.get("errors"):
                 return dados["data"]
@@ -269,7 +269,11 @@ def main():
         item["d"][hoje] = min(preco, item["d"].get(hoje, preco))
         lidos += 1
 
+    comeco = time.time()
     for termo in termos:
+        if time.time() - comeco > 9 * 60:
+            print(f"tempo da busca por termo esgotado; parou antes de '{termo}'", flush=True)
+            break
         try:
             nos = consultar(app_id, segredo, termo=termo)
         except Exception as e:
@@ -293,7 +297,7 @@ def main():
                 guardar(n, None)
             vitrine += len(nos)
             time.sleep(1.2)
-            if len(nos) < 50:
+            if len(nos) < 50 or time.time() - comeco > 16 * 60:
                 break
 
     # link de afiliado da página de ofertas relâmpago da Shopee (para o botão no topo da página)
