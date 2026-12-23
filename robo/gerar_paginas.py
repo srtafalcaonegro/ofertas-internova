@@ -108,6 +108,15 @@ def pagina(o, dias, atualizado):
     descricao = (f'{o["t"][:110]}: {brl(o["hoje"])} na {loja}, costuma custar {brl(o["costume"])}. '
                  'Veja o gráfico de preço dos últimos 30 dias no Radar Internova.')
     url = SITE + o["pg"]
+    # dados estruturados (schema.org): ajudam o Google e as IAs a entender que é um produto com preço
+    ld = {"@context": "https://schema.org", "@type": "Product", "name": o["t"][:150],
+          "description": descricao, "category": o.get("cat") or "",
+          "offers": {"@type": "Offer", "price": f'{float(o["hoje"]):.2f}', "priceCurrency": "BRL",
+                     "availability": "https://schema.org/InStock", "url": url,
+                     "seller": {"@type": "Organization", "name": loja}}}
+    if o.get("img"):
+        ld["image"] = o["img"]
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -130,6 +139,7 @@ def pagina(o, dias, atualizado):
 <link rel="stylesheet" href="../../oferta.css">
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{ld_json}</script>
 </head>
 <body>
 <header class="barra"><div class="box">
