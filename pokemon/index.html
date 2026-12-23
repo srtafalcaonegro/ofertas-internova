@@ -294,6 +294,12 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .pk-banner h1 span,.pk-banner p{text-wrap:balance}
 .pk-banner h1 i{font-style:normal;display:inline-block}
 @media(max-width:700px){.pk-painel{padding:16px 14px;border-radius:14px}.pk-banner .pk-loja{font-size:11px}}
+.pk-filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.pk-filtros button{font:600 14px inherit;font-family:inherit;cursor:pointer;border:1px solid var(--linha,#e3d6dc);background:#fff;color:var(--tx,#2a0f1c);border-radius:10px;padding:8px 14px;display:inline-flex;gap:6px;align-items:center}
+.pk-filtros button small{font-weight:500;opacity:.65}
+.pk-filtros button[aria-pressed="true"]{background:var(--vinho,#2a0f1c);border-color:var(--vinho,#2a0f1c);color:#fff}
+.pk-filtros button:focus-visible{outline:2px solid var(--nova,#ffb86b);outline-offset:2px}
+@media(max-width:700px){.pk-filtros{gap:6px}.pk-filtros button{font-size:13px;padding:7px 11px}}
 .pk-legenda{color:var(--tx2);font-size:15px;margin:8px 0 18px}
 </style>
 </head>
@@ -311,17 +317,13 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
     <h1>Achados Pokémon TCG <span><i>O radar captou preço bom?</i> <i>Veio pra cá!</i></span></h1>
     <p class="pk-loja">Loja Oficial Pokémon no Mercado Livre</p>
     <p>Produtos que o nosso robô encontrou no preço sugerido ou abaixo dele, na última leitura da loja. Preço e estoque mudam rápido: confira na loja antes de comprar.</p>
-    <ul class="selos">
-      <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vendido pela Loja Oficial Pokémon</li>
-      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg><b>🔥 Abaixo do sugerido</b> na última leitura</li>
-      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Lido várias vezes por dia</li>
-    </ul>
   </div></div>
 </section>
 
 <main class="box">
   <h2 class="sec">No preço sugerido ou abaixo</h2>
-  <p class="pk-legenda">Preço sugerido = valor divulgado pela Copag para a versão nacional. Pode mudar sem aviso.</p>
+  <p class="pk-legenda">Preço sugerido = valor divulgado pela Copag para a versão nacional. Pode mudar sem aviso. 🔥 = abaixo do sugerido na última leitura.</p>
+  <div class="pk-filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div>
   <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
   <p class="aviso">Os produtos são vendidos pela Loja Oficial Pokémon no Mercado Livre. Estoque acaba rápido: confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
@@ -350,10 +352,22 @@ function cartao(o){
   ${okUrl(o.link)?`<a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener"><span class="l">Ver no Mercado Livre</span><span class="c">Ver no ML</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:''}
   </div></article>`;
 }
-fetch('../dados/pokemon_loja.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-  const l=(d.ofertas||[]).slice().sort((a,b)=>(b.abaixo-a.abaixo)||(a.hoje/a.sugerido-b.hoje/b.sugerido));
+const GRUPOS=[['todos','Todos',o=>true],['abaixo','🔥 Abaixo do sugerido',o=>o.abaixo],['latas','Latas',o=>/lata/i.test(o.tipo)],['blisters','Blisters',o=>/blister/i.test(o.tipo)],['boxes','Boxes e coleções',o=>/box|etb|combo|cole|ditto|fich|p[oô]ster/i.test(o.tipo)],['baralhos','Baralhos',o=>/baralho|deck/i.test(o.tipo)]];
+let todos=[];
+function filtros(){
+  const b=GRUPOS.map(([k,n,f])=>[k,n,todos.filter(f).length]).filter(([k,,c])=>k==='todos'||c>0);
+  $('filtros').innerHTML=b.length>2?b.map(([k,n,c])=>`<button type="button" data-k="${k}" aria-pressed="false">${n} <small>${c}</small></button>`).join(''):'';
+  $('filtros').onclick=e=>{const t=e.target.closest('button');if(t)mostra(t.dataset.k);};
+}
+function mostra(k){
+  const f=(GRUPOS.find(g=>g[0]===k)||GRUPOS[0])[2], l=todos.filter(f);
+  document.querySelectorAll('#filtros button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
   $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada no preço sugerido agora. A gente confere de novo em breve.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'produto':'produtos'}`;
+}
+fetch('../dados/pokemon_loja.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const l=(d.ofertas||[]).slice().sort((a,b)=>(b.abaixo-a.abaixo)||(a.hoje/a.sugerido-b.hoje/b.sugerido));
+  todos=l; filtros(); mostra('todos');
   if(d.atualizado) $('atualizado').textContent='Última leitura '+new Date(d.atualizado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 }).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar agora. Tente de novo em instantes.</p>';});
 </script>
