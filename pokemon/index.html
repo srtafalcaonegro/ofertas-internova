@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pokémon TCG no preço oficial | Radar Internova</title>
+<title>Achados Pokémon TCG | Radar Internova</title>
 <meta name="description" content="Produtos Pokémon TCG da Loja Oficial Pokémon no Mercado Livre que estão no preço sugerido ou abaixo dele. Conferido várias vezes por dia.">
 <link rel="canonical" href="https://ofertas.internova.com.br/pokemon/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Radar Internova">
-<meta property="og:title" content="Pokémon TCG no preço oficial | Radar Internova">
+<meta property="og:title" content="Achados Pokémon TCG | Radar Internova">
 <meta property="og:description" content="Latas, blisters, combos e boxes da Loja Oficial Pokémon no preço sugerido ou abaixo.">
 <meta property="og:url" content="https://ofertas.internova.com.br/pokemon/">
 <meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
@@ -283,6 +283,13 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .of .desc.abaixo{background:linear-gradient(135deg,#ff5a3c,#ffb86b);color:#1a0811}
 .of.abaixo{border-color:rgba(255,120,80,.65);box-shadow:0 0 0 1px rgba(255,120,80,.35),0 14px 40px -18px rgba(255,120,80,.8)}
 .of .ult{display:inline-block;font:600 12px var(--mono);color:#ff8a5c;margin-left:8px}
+.pk-banner .box{display:flex;justify-content:center}
+.pk-painel{width:100%;max-width:880px;text-align:center;border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px 24px;background:rgba(255,255,255,.04)}
+.pk-banner h1{max-width:none;margin:0 0 10px}
+.pk-banner h1 span{display:block}
+.pk-banner p{margin:0 auto}
+.pk-banner .selos{justify-content:center}
+@media(max-width:700px){.pk-painel{padding:16px 14px;border-radius:14px}}
 .pk-legenda{color:var(--tx2);font-size:15px;margin:8px 0 18px}
 </style>
 </head>
@@ -296,20 +303,20 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 </header>
 
 <section class="banner pk-banner">
-  <div class="box">
-    <h1>Pokémon TCG no preço oficial. <span>Sem pagar a mais pra cambista.</span></h1>
-    <p>Produtos da Loja Oficial Pokémon no Mercado Livre que estão no preço sugerido ou abaixo dele. Quando um item volta ao estoque, ele aparece aqui.</p>
+  <div class="box"><div class="pk-painel">
+    <h1>Achados Pokémon TCG <span>da Loja Oficial no Mercado Livre</span></h1>
+    <p>Produtos que o nosso robô encontrou no preço sugerido ou abaixo dele, na última leitura da loja. Preço e estoque mudam rápido: confira na loja antes de comprar.</p>
     <ul class="selos">
       <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Vendido pela Loja Oficial Pokémon</li>
-      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg><b>🔥 Abaixo do oficial</b>: mais barato que o preço sugerido</li>
-      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Conferido várias vezes por dia</li>
+      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg><b>🔥 Abaixo do sugerido</b> na última leitura</li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Lido várias vezes por dia</li>
     </ul>
-  </div>
+  </div></div>
 </section>
 
 <main class="box">
-  <h2 class="sec">No preço oficial ou abaixo</h2>
-  <p class="pk-legenda">Preço oficial = preço sugerido da Copag para a versão nacional.</p>
+  <h2 class="sec">No preço sugerido ou abaixo</h2>
+  <p class="pk-legenda">Preço sugerido = valor divulgado pela Copag para a versão nacional. Pode mudar sem aviso.</p>
   <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
   <p class="aviso">Os produtos são vendidos pela Loja Oficial Pokémon no Mercado Livre. Estoque acaba rápido: confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
@@ -330,19 +337,19 @@ const okUrl=u=>/^https:\/\//.test(String(u||''));
 function cartao(o){
   const img=okUrl(o.img)?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.tipo)}</span>`;
   const eco=o.sugerido-o.hoje;
-  const selo=o.abaixo?`<span class="desc abaixo">🔥 -${brl(eco)}</span>`:`<span class="desc oficial">Oficial</span>`;
+  const selo=o.abaixo?`<span class="desc abaixo">🔥 -${brl(eco)}</span>`:`<span class="desc oficial">Sugerido</span>`;
   return `<article class="of${o.abaixo?' abaixo':''}"><div class="img">${img}</div>${selo}<div class="corpo">
   <div class="loja"><span>${esc(o.loja)}</span>${o.ultima?'<span class="ult">Última unidade!</span>':''}</div>
   <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
-  <div class="precos"><div class="por">${brl(o.hoje)}</div>${o.abaixo?`<div class="de">Preço oficial <s>${brl(o.sugerido)}</s></div><div class="eco">Economia de ${brl(eco)}</div>`:`<div class="de">No preço oficial (${brl(o.sugerido)})</div>`}</div>
+  <div class="precos"><div class="por">${brl(o.hoje)}</div>${o.abaixo?`<div class="de">Sugerido <s>${brl(o.sugerido)}</s></div><div class="eco">Economia de ${brl(eco)}</div>`:`<div class="de">No preço sugerido (${brl(o.sugerido)})</div>`}</div>
   ${okUrl(o.link)?`<a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener"><span class="l">Ver no Mercado Livre</span><span class="c">Ver no ML</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:''}
   </div></article>`;
 }
 fetch('../dados/pokemon_loja.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const l=(d.ofertas||[]).slice().sort((a,b)=>(b.abaixo-a.abaixo)||(a.hoje/a.sugerido-b.hoje/b.sugerido));
-  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada no preço oficial agora. A gente confere de novo em breve.</p>';
+  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada no preço sugerido agora. A gente confere de novo em breve.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'produto':'produtos'}`;
-  if(d.atualizado) $('atualizado').textContent='Atualizado '+new Date(d.atualizado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+  if(d.atualizado) $('atualizado').textContent='Última leitura '+new Date(d.atualizado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 }).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar agora. Tente de novo em instantes.</p>';});
 </script>
 </body>
