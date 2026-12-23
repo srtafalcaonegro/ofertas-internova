@@ -2,6 +2,8 @@
 
 Roda depois do robô (atualizar_ofertas.py). Lê ofertas.json e dados/historico.json, apaga a pasta
 oferta/ inteira e cria de novo só com as ofertas de agora. Também:
+- mantém por 30 dias a página das ofertas que acabaram, com sugestões parecidas (noindex);
+- gera páginas fixas de categoria em categoria/<slug>/ e o índice categoria/;
 - grava em ofertas.json o campo "pg" (endereço da página) para os cartões da página principal;
 - reescreve o sitemap.xml com a página principal e todas as páginas de produto.
 Sem chave nem segredo: tudo vem de arquivos do próprio repo.
@@ -18,6 +20,21 @@ RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://ofertas.internova.com.br/"
 PASTA = RAIZ / "oferta"
 DIAS = 30
+DIAS_ENCERRADA = 30  # quanto tempo a página de uma oferta que acabou fica no ar (com sugestões)
+CATS = [  # categorias com página fixa em /categoria/<slug>/ (não somem quando as ofertas mudam)
+    ("Beleza", "beleza", "Maquiagem, perfume, skincare e cuidados com o cabelo com desconto de verdade."),
+    ("Casa", "casa", "Organização, decoração, cama, mesa e banho com preço abaixo do normal."),
+    ("Cozinha", "cozinha", "Panelas, utensílios, eletroportáteis e acessórios de cozinha em oferta."),
+    ("Moda", "moda", "Roupas, calçados, bolsas e acessórios com desconto conferido."),
+    ("Esporte", "esporte", "Tênis, roupas de treino, suplementos e equipamentos de academia em promoção."),
+    ("Eletrônicos", "eletronicos", "Fones, caixas de som, relógios, carregadores e eletrônicos com desconto."),
+    ("Informática", "informatica", "Notebooks, periféricos, armazenamento e acessórios de informática em oferta."),
+    ("Brinquedos", "brinquedos", "Brinquedos, jogos e presentes para crianças com preço abaixo do normal."),
+    ("Bebê", "bebe", "Fraldas, carrinhos, mamadeiras e itens de bebê em promoção."),
+    ("Ferramentas", "ferramentas", "Ferramentas, furadeiras, kits e itens para reforma em oferta."),
+]
+SLUG = {c: s for c, s, _ in CATS}
+ESTADO = RAIZ / "dados" / "paginas.json"  # lembra as páginas de agora, para saber quais ofertas acabaram
 
 
 def esc(t):
@@ -82,7 +99,31 @@ def grafico(dias, costume, hoje_preco):
 </svg>'''
 
 
-def pagina(o, dias, atualizado):
+def pct_de(o):
+    return round((1 - o["hoje"] / o["costume"]) * 100)
+
+
+def mini(o, raiz):
+    """Cartão pequeno com link para a página da oferta (usado em categorias, sugestões e "mais ofertas")."""
+    img = (f'<img src="{esc(o["img"])}" alt="" loading="lazy" width="300" height="300">'
+           if o.get("img") else f'<span class="ph">{esc(o.get("cat"))}</span>')
+    return (f'<a class="mini" href="{raiz}{esc(o["pg"])}"><span class="mimg">{img}<span class="mdesc">-{pct_de(o)}%</span></span>'
+            f'<span class="mt">{esc(o["t"])}</span><span class="mp"><strong>{esc(brl(o["hoje"]))}</strong> '
+            f'<s>{esc(brl(o["costume"]))}</s></span><span class="ml">{esc(o.get("loja") or "")}</span></a>')
+
+
+def parecidas(o, todas, n):
+    mesma = [x for x in todas if x is not o and x.get("cat") == o.get("cat")]
+    outras = [x for x in todas if x is not o and x.get("cat") != o.get("cat")]
+    chave = lambda x: -pct_de(x)
+    return (sorted(mesma, key=chave) + sorted(outras, key=chave))[:n]
+
+
+def link_cat(cat, raiz):
+    return f'<a href="{raiz}categoria/{SLUG[cat]}/">{esc(cat)}</a>' if cat in SLUG else ""
+
+
+def pagina(o, dias, atualizado, todas=()):
     pct = round((1 - o["hoje"] / o["costume"]) * 100)
     eco = o["costume"] - o["hoje"]
     loja = o.get("loja") or "loja"
@@ -144,11 +185,11 @@ def pagina(o, dias, atualizado):
 <body>
 <header class="barra"><div class="box">
   <a class="marca" href="../../" aria-label="Radar Internova, todas as ofertas"><img src="../../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="../../">Todas as ofertas</a></nav>
+  <nav><a href="../../categoria/">Categorias</a> <a href="../../">Todas as ofertas</a></nav>
 </div></header>
 
 <main class="box">
-  <a class="voltar" href="../../">← Todas as ofertas</a>
+  <a class="voltar" href="../../">← Todas as ofertas</a>{(' <span class="trilha">· ' + link_cat(o.get("cat"), "../../") + '</span>') if o.get("cat") in SLUG else ""}
   <article class="produto">
     <div class="foto">{img}<span class="desc">-{pct}%</span></div>
     <div class="dados">
@@ -179,6 +220,8 @@ def pagina(o, dias, atualizado):
     <p class="nota-graf">{"O preço de costume é a mediana dos dias anteriores deste mesmo anúncio." if conferido else "Aqui o preço de costume é o informado pela loja (ainda não temos histórico suficiente). O gráfico mostra os preços que nós vimos."}</p>
   </section>
 
+  {mais_ofertas(o, todas)}
+
   <p class="aviso">Os produtos são vendidos pelas próprias lojas, e não pela Internova. Este link é de afiliado: se você comprar, podemos ganhar uma comissão, sem custo extra para você. O preço pode mudar a qualquer momento na loja.</p>
 </main>
 
@@ -207,6 +250,122 @@ def pagina(o, dias, atualizado):
 '''
 
 
+def mais_ofertas(o, todas):
+    lista = parecidas(o, list(todas), 4)
+    if not lista:
+        return ""
+    cat = o.get("cat")
+    tit = f"Mais ofertas de {esc(cat)}" if cat in SLUG else "Mais ofertas"
+    ver = (f'<a class="vertudo" href="../../categoria/{SLUG[cat]}/">Ver todas de {esc(cat)} →</a>'
+           if cat in SLUG else '<a class="vertudo" href="../../">Ver todas as ofertas →</a>')
+    return (f'<section class="mais" aria-labelledby="tMais"><h2 id="tMais">{tit}</h2>'
+            f'<div class="minis">{"".join(mini(x, "../../") for x in lista)}</div>{ver}</section>')
+
+
+def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
+    ld_tag = ""
+    if ld:
+        ld_tag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    rob = f'<meta name="robots" content="{robots}">' if robots else ""
+    return f'''<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titulo)}</title>
+<meta name="description" content="{esc(descricao)}">
+{rob}
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radar Internova">
+<meta property="og:title" content="{esc(titulo)}">
+<meta property="og:description" content="{esc(descricao)}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:image" content="{SITE}logo/og-radar.png">
+<meta name="theme-color" content="#2a0f1c">
+<link rel="icon" type="image/svg+xml" href="{raiz}logo/radar-icone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{raiz}oferta.css">
+<!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
+<script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{ld_tag}
+</head>
+<body>
+<header class="barra"><div class="box">
+  <a class="marca" href="{raiz}" aria-label="Radar Internova, todas as ofertas"><img src="{raiz}logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
+  <nav><a href="{raiz}categoria/">Categorias</a> <a href="{raiz}">Todas as ofertas</a></nav>
+</div></header>
+'''
+
+
+def rodape(raiz):
+    cats = " · ".join(link_cat(c, raiz) for c, _, _ in CATS)
+    return (f'<footer><div class="box"><span>© 2026 Internova IT Services</span><span class="fcats">{cats}</span>'
+            '<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>\n</body>\n</html>\n')
+
+
+AVISO = ('<p class="aviso">Os produtos são vendidos pelas próprias lojas, e não pela Internova. Os links são de afiliado: '
+         'se você comprar, podemos ganhar uma comissão, sem custo extra para você. O preço pode mudar a qualquer momento na loja.</p>')
+
+
+def pagina_categoria(cat, slug, texto, lista, atualizado):
+    url = f"{SITE}categoria/{slug}/"
+    n = len(lista)
+    titulo = f"Ofertas de {cat} com desconto de verdade | Radar Internova"
+    descricao = f"{texto} {n} ofertas de {cat.lower()} conferidas hoje na Shopee e no Mercado Livre." if n else texto
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Ofertas de {cat}", "url": url,
+          "mainEntity": {"@type": "ItemList", "numberOfItems": n,
+                         "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + o["pg"], "name": o["t"][:150]}
+                                             for i, o in enumerate(lista)]}}
+    corpo = ("".join(mini(o, "../../") for o in lista) if lista else
+             '<p class="vazio">Nenhuma oferta boa de verdade nesta categoria agora. Novas ofertas entram várias vezes por dia.</p>')
+    return (cabeca(titulo, descricao, url, "../../", ld=ld) +
+            f'''<main class="box">
+  <a class="voltar" href="../../">← Todas as ofertas</a> <span class="trilha">· <a href="../">Categorias</a></span>
+  <section class="cat-topo"><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume. Atualizado em {esc(atualizado)}.</p></section>
+  <div class="minis grande">{corpo}</div>
+  {AVISO}
+</main>
+''' + rodape("../../"))
+
+
+def pagina_categorias(contagem, atualizado):
+    url = f"{SITE}categoria/"
+    itens = "".join(f'<a class="catbox" href="{s}/"><strong>{esc(c)}</strong><span>{contagem.get(c, 0)} ofertas agora</span></a>'
+                    for c, s, _ in CATS)
+    return (cabeca("Categorias de ofertas | Radar Internova",
+                   "Ofertas de beleza, casa, cozinha, moda, esporte, eletrônicos e mais, conferidas todo dia pelo Radar Internova.",
+                   url, "../") +
+            f'''<main class="box">
+  <a class="voltar" href="../">← Todas as ofertas</a>
+  <section class="cat-topo"><h1>Categorias</h1><p>Escolha uma categoria. Atualizado em {esc(atualizado)}.</p></section>
+  <div class="catboxes">{itens}</div>
+</main>
+''' + rodape("../"))
+
+
+def pagina_encerrada(r, todas):
+    """Oferta que saiu do ar: a página continua (sem ir pro Google) e mostra ofertas parecidas de agora."""
+    url = SITE + r["pg"]
+    sug = parecidas(r, list(todas), 6)
+    img = (f'<img src="{esc(r["img"])}" alt="" width="160" height="160">' if r.get("img") else "")
+    ver = (f'<a class="btn" href="../../categoria/{SLUG[r["cat"]]}/">Ver ofertas de {esc(r["cat"])} de agora</a>'
+           if r.get("cat") in SLUG else '<a class="btn" href="../../">Ver as ofertas de agora</a>')
+    return (cabeca(f'Oferta encerrada: {r["t"][:70]} | Radar Internova',
+                   f'A oferta de {r["t"][:100]} acabou. Veja ofertas parecidas de agora no Radar Internova.',
+                   url, "../../", robots="noindex, follow") +
+            f'''<main class="box">
+  <a class="voltar" href="../../">← Todas as ofertas</a>
+  <section class="encerrada">{img}<div><h1>Essa oferta saiu do radar.</h1>
+  <p><strong>{esc(r["t"])}</strong> chegou a {esc(brl(r["hoje"]))} até {esc(dd_mm(r["saiu"]))}. O desconto acabou ou o preço voltou ao normal.</p>{ver}</div></section>
+  <section class="mais"><h2>Ofertas parecidas de agora</h2><div class="minis">{"".join(mini(x, "../../") for x in sug)}</div></section>
+  {AVISO}
+</main>
+''' + rodape("../../"))
+
+
 def main():
     dados = json.loads((RAIZ / "ofertas.json").read_text(encoding="utf-8"))
     hist = json.loads((RAIZ / "dados" / "historico.json").read_text(encoding="utf-8")).get("listings", {})
@@ -220,7 +379,7 @@ def main():
 
     if PASTA.exists():
         shutil.rmtree(PASTA)
-    usados, urls = set(), [SITE]
+    usados, urls, ativas = set(), [SITE], []
     for o in dados.get("ofertas", []):
         if not o.get("id") or not o.get("link"):
             continue
@@ -229,14 +388,48 @@ def main():
             nome += "-2"
         usados.add(nome)
         o["pg"] = f"oferta/{nome}/"
+        ativas.append(o)
+    for o in ativas:
         d = hist.get(o["id"], {}).get("d", {})
         dias = sorted((k, float(v)) for k, v in d.items() if k >= corte)
         if not dias or dias[-1][0] != hoje.isoformat():
             dias.append((hoje.isoformat(), float(o["hoje"])))
-        destino = PASTA / nome / "index.html"
+        destino = RAIZ / o["pg"] / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(pagina(o, dias, atualizado), encoding="utf-8")
+        destino.write_text(pagina(o, dias, atualizado, ativas), encoding="utf-8")
         urls.append(SITE + o["pg"])
+
+    # ofertas que acabaram: a página fica no ar por DIAS_ENCERRADA dias, com sugestões (fora do sitemap)
+    try:
+        estado = json.loads(ESTADO.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        estado = {}
+    agora = {o["pg"]: {k: o.get(k) for k in ("t", "cat", "img", "loja", "hoje", "costume", "pg")} for o in ativas}
+    encerradas = {pg: r for pg, r in estado.get("encerradas", {}).items()
+                  if pg not in agora and r.get("saiu", "") >= (hoje - timedelta(days=DIAS_ENCERRADA)).isoformat()}
+    for pg, r in estado.get("ativas", {}).items():
+        if pg not in agora and pg not in encerradas:
+            encerradas[pg] = dict(r, saiu=hoje.isoformat())
+    for pg, r in encerradas.items():
+        destino = RAIZ / pg / "index.html"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(pagina_encerrada(r, ativas), encoding="utf-8")
+    ESTADO.write_text(json.dumps({"ativas": agora, "encerradas": encerradas}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    # páginas fixas de categoria
+    pasta_cat = RAIZ / "categoria"
+    if pasta_cat.exists():
+        shutil.rmtree(pasta_cat)
+    contagem = {}
+    for cat, slug, texto in CATS:
+        lista = sorted((o for o in ativas if o.get("cat") == cat), key=lambda o: -pct_de(o))
+        contagem[cat] = len(lista)
+        destino = pasta_cat / slug / "index.html"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(pagina_categoria(cat, slug, texto, lista, atualizado), encoding="utf-8")
+        urls.append(f"{SITE}categoria/{slug}/")
+    (pasta_cat / "index.html").write_text(pagina_categorias(contagem, atualizado), encoding="utf-8")
+    urls.insert(1, f"{SITE}categoria/")
 
     (RAIZ / "ofertas.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
     dia = hoje.isoformat()
@@ -244,7 +437,7 @@ def main():
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       f"{linhas}\n</urlset>\n", encoding="utf-8")
-    print(f"{len(urls) - 1} páginas de produto geradas")
+    print(f"{len(ativas)} páginas de produto, {len(encerradas)} encerradas, {len(CATS)} categorias")
 
 
 if __name__ == "__main__":

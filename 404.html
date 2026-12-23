@@ -10,6 +10,19 @@
 <h1>Essa oferta saiu do radar.</h1>
 <p>O desconto acabou ou o preço voltou ao normal. Novas ofertas entram várias vezes por dia.</p>
 <a class="btn" href="/" style="max-width:320px;margin:18px auto 0">Ver as ofertas de agora</a>
-</section></main>
+</section>
+<section class="mais" id="sug" hidden><h2>Ofertas de agora</h2><div class="minis" id="minis"></div><a class="vertudo" href="/categoria/">Ver por categoria →</a></section>
+</main>
+<script>
+fetch('/ofertas.json').then(r=>r.json()).then(d=>{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+  const pct=o=>Math.round((1-o.hoje/o.costume)*100);
+  const l=(d.ofertas||[]).filter(o=>o.pg&&o.costume>o.hoje).sort((a,b)=>pct(b)-pct(a)).slice(0,6);
+  if(!l.length)return;
+  document.getElementById('minis').innerHTML=l.map(o=>`<a class="mini" href="/${esc(o.pg)}"><span class="mimg">${o.img&&/^https:/.test(o.img)?`<img src="${esc(o.img)}" alt="" loading="lazy">`:''}<span class="mdesc">-${pct(o)}%</span></span><span class="mt">${esc(o.t)}</span><span class="mp"><strong>${brl(o.hoje)}</strong> <s>${brl(o.costume)}</s></span><span class="ml">${esc(o.loja||'')}</span></a>`).join('');
+  document.getElementById('sug').hidden=false;
+}).catch(()=>{});
+</script>
 <footer><div class="box"><span>© 2026 Internova IT Services</span><span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>
 </body></html>
