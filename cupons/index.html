@@ -19,6 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../oferta.css">
 <style>
+.junto{white-space:nowrap}.cat-topo p{text-wrap:balance}
 .filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding:2px}
 .filtros button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
 .filtros button[aria-pressed=true]{background:var(--vinho);border-color:var(--vinho);color:#fff}
@@ -61,7 +62,7 @@
 
 <main class="box">
   <a class="voltar" href="../">← Todas as ofertas</a>
-  <section class="cat-topo tema"><div class="fotos" aria-hidden="true"><i style="background-image:url(https://images.unsplash.com/photo-1760565030346-4b947220fe3a?auto=format&amp;fit=crop&amp;w=1600&amp;q=70);background-position:center"></i></div><div class="pn"><h1>Cupons do Mercado Livre</h1><p>Escolha um cupom e veja os produtos que aceitam. Cada um tem compra mínima, desconto máximo e prazo.</p></div></section>
+  <section class="cat-topo tema"><div class="fotos" aria-hidden="true"><i style="background-image:url(https://images.unsplash.com/photo-1760565030346-4b947220fe3a?auto=format&amp;fit=crop&amp;w=1600&amp;q=70);background-position:center"></i></div><div class="pn"><h1>Cupons do <span class="junto">Mercado Livre</span></h1><p>Escolha um cupom e veja os produtos que aceitam. Cada um tem compra mínima, desconto máximo e prazo.</p></div></section>
   <div class="filtros" id="filtros" role="group" aria-label="Categorias de cupom"></div>
   <div class="info"><span id="contagem" role="status"></span><span id="atualizado"></span></div>
   <div class="cupons" id="cupons"></div>
