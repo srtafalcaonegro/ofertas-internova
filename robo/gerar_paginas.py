@@ -216,7 +216,7 @@ def pagina(o, dias, atualizado, todas=()):
 <body>
 <header class="barra"><div class="box">
   <a class="marca" href="../../" aria-label="Radar Internova, todas as ofertas"><img src="../../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="../../categoria/">Categorias</a> <a href="../../">Todas as ofertas</a></nav>
+  <nav><a href="../../cupons/">Cupons</a> <a href="../../categoria/">Categorias</a> <a href="../../">Todas as ofertas</a></nav>
 </div></header>
 
 <main class="box">
@@ -253,7 +253,7 @@ def pagina(o, dias, atualizado, todas=()):
 
   {mais_ofertas(o, todas)}
 
-  <p class="aviso">Os produtos são vendidos pelas próprias lojas, e não pela Internova. Este link é de afiliado: se você comprar, podemos ganhar uma comissão, sem custo extra para você. O preço pode mudar a qualquer momento na loja.</p>
+  <p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas próprias lojas, e não pela Internova. O preço pode mudar a qualquer momento na loja.</p>
 </main>
 
 <dialog id="recado" aria-labelledby="recTit">
@@ -326,7 +326,7 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 <body>
 <header class="barra"><div class="box">
   <a class="marca" href="{raiz}" aria-label="Radar Internova, todas as ofertas"><img src="{raiz}logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="{raiz}categoria/">Categorias</a> <a href="{raiz}">Todas as ofertas</a></nav>
+  <nav><a href="{raiz}cupons/">Cupons</a> <a href="{raiz}categoria/">Categorias</a> <a href="{raiz}">Todas as ofertas</a></nav>
 </div></header>
 '''
 
@@ -337,8 +337,8 @@ def rodape(raiz):
             '<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>\n</body>\n</html>\n')
 
 
-AVISO = ('<p class="aviso">Os produtos são vendidos pelas próprias lojas, e não pela Internova. Os links são de afiliado: '
-         'se você comprar, podemos ganhar uma comissão, sem custo extra para você. O preço pode mudar a qualquer momento na loja.</p>')
+AVISO = ('<p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas próprias lojas, '
+         'e não pela Internova. O preço pode mudar a qualquer momento na loja.</p>')
 
 
 def pagina_categoria(cat, slug, texto, lista, atualizado):
@@ -461,6 +461,7 @@ def main():
         urls.append(f"{SITE}categoria/{slug}/")
     (pasta_cat / "index.html").write_text(pagina_categorias(contagem, atualizado), encoding="utf-8")
     urls.insert(1, f"{SITE}categoria/")
+    urls[1:1] = [f"{SITE}{p}/" for p in ("cupons", "pokemon") if (RAIZ / p / "index.html").exists()]
 
     (RAIZ / "ofertas.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
     dia = hoje.isoformat()

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cupons do Mercado Livre | Radar Internova</title>
+<meta name="description" content="Cupons do Mercado Livre por categoria, com compra mínima, desconto máximo e validade de cada um. Veja os produtos que aceitam o cupom.">
+<link rel="canonical" href="https://ofertas.internova.com.br/cupons/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radar Internova">
+<meta property="og:title" content="Cupons do Mercado Livre | Radar Internova">
+<meta property="og:description" content="Compra mínima, desconto máximo e validade de cada cupom, com os produtos que aceitam.">
+<meta property="og:url" content="https://ofertas.internova.com.br/cupons/">
+<meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
+<meta name="theme-color" content="#2a0f1c">
+<link rel="icon" type="image/svg+xml" href="../logo/radar-icone.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../oferta.css">
+<style>
+.junto{white-space:nowrap}.cat-topo p{text-wrap:balance}
+.filtros{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding:2px}
+.filtros button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--vinho);border-color:var(--vinho);color:#fff}
+.filtros button span{opacity:.6;margin-left:4px}
+.filtros button:focus-visible,.cupom:focus-visible{outline:3px solid var(--pessego);outline-offset:2px}
+.info{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;margin:0 0 14px;font-size:14px;color:var(--tx3)}
+.info strong{color:var(--tx)}
+.cupons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px}
+.cupom{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);text-decoration:none;overflow:hidden;transition:box-shadow .15s,transform .15s}
+.cupom:hover{box-shadow:0 10px 28px -14px rgba(42,15,28,.35);transform:translateY(-2px)}
+.fotos3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));height:112px;padding:10px;gap:8px;background:#fff}
+.fotos3 img{width:100%;height:92px;object-fit:contain}
+.corte{border-top:2px dashed var(--borda);margin:0 14px}
+.cupom .corpo{display:flex;flex-direction:column;flex:1;padding:14px}
+.cupom .valor{font:800 27px/1.1 Manrope,sans-serif;letter-spacing:-.4px;color:var(--verde)}
+.cupom h2{font:700 16px/1.3 Manrope,sans-serif;margin:3px 0 10px;color:var(--tx)}
+.cupom dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 14px;font-size:14px}
+.cupom dt{color:var(--tx3)}
+.cupom dd{margin:0;text-align:right;font-weight:700;color:var(--tx2)}
+.cupom dd.fim{color:#b54708}
+.cupom .ver{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:auto;background:var(--vinho);color:#fff;font-weight:700;font-size:15px;border-radius:10px;min-height:44px}
+.cupom:hover .ver{background:#43182d}
+.cupom .ver svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
+.meia{background:var(--vinho);color:#fff;border-radius:var(--raio);padding:18px 20px;margin:0 0 18px}
+.meia h2{font:700 21px/1.25 'Space Grotesk',sans-serif;margin:0 0 6px;text-wrap:balance}
+.meia p{margin:0 0 8px}
+.meia ol{margin:0;padding-left:20px}
+.meia li{margin:3px 0}
+.meia a{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;background:var(--pessego);color:var(--vinho);font-weight:800;font-size:16px;text-decoration:none;border-radius:10px;min-height:48px;padding:0 22px}
+.meia a:hover{filter:brightness(1.06)}
+.meia a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.meia svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.4}
+@media(max-width:600px){.meia a{display:flex}}
+.usar{margin:30px 0 0}
+.usar h2{font:700 22px 'Space Grotesk',sans-serif;color:var(--vinho);margin:0 0 10px}
+.usar ol{margin:0;padding-left:22px;color:var(--tx2);max-width:720px}
+.usar li{margin:5px 0}
+.vazio{grid-column:1/-1;background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;text-align:center;margin:0}
+@media(max-width:600px){.fotos3{height:96px}.fotos3 img{height:76px}.cupons{gap:12px}}
+@media(prefers-reduced-motion:reduce){.cupom{transition:none}.cupom:hover{transform:none}}
+</style>
+<!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
+<script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="barra"><div class="box">
+  <a class="marca" href="../" aria-label="Radar Internova, todas as ofertas"><img src="../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
+  <nav aria-label="Seções"><a href="../categoria/">Categorias</a> <a href="../pokemon/">Pokémon</a> <a href="../">Todas as ofertas</a></nav>
+</div></header>
+
+<main class="box">
+  <a class="voltar" href="../">← Todas as ofertas</a>
+  <section class="cat-topo tema"><div class="fotos" aria-hidden="true"><i style="background-image:url(https://images.unsplash.com/photo-1760565030346-4b947220fe3a?auto=format&amp;fit=crop&amp;w=1600&amp;q=70);background-position:center"></i></div><div class="pn"><h1>Cupons do <span class="junto">Mercado Livre</span></h1><p>Escolha um cupom e veja os produtos que aceitam. Cada um tem compra mínima, desconto máximo e prazo.</p></div></section>
+  <section class="meia" id="meia" hidden></section>
+  <div class="filtros" id="filtros" role="group" aria-label="Categorias de cupom"></div>
+  <div class="info"><span id="contagem" role="status"></span><span id="atualizado"></span></div>
+  <div class="cupons" id="cupons"></div>
+  <section class="usar" aria-labelledby="tUsar">
+    <h2 id="tUsar">Como usar o cupom</h2>
+    <ol>
+      <li>Abra os produtos do cupom e entre na sua conta do Mercado Livre. Toque em "Mostrar mais" para ver a lista completa.</li>
+      <li>No anúncio, marque a opção "com Cupom", logo abaixo do preço.</li>
+      <li>Antes de pagar, confira se o desconto entrou no total.</li>
+    </ol>
+  </section>
+  <p class="aviso"><strong>#ad · Indicação Radar</strong>. Os cupons são do Mercado Livre e podem esgotar antes do prazo ou não aparecer para todas as contas.</p>
+</main>
+
+<footer><div class="box"><span>© 2026 Internova IT Services</span><span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
+const VELHO=30; // horas: leitura mais antiga que isso não aparece, para não mostrar cupom vencido
+let cupons=[],cat='Todos';
+const dia=d=>d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'});
+function prazo(c){
+  const f=dia(new Date(new Date(c.fim)-1000)),t=f===dia(new Date())?'Só até hoje':'Até '+f;
+  return c.esgotando?[t+', esgotando',true]:[t,t==='Só até hoje'];
+}
+const valor=c=>c.pct?c.pct+'% OFF':brl(c.reais)+' OFF';
+function cartao(c){
+  const [p,urgente]=prazo(c);
+  const imgs=(c.imgs||[]).filter(u=>/^https:\/\/http2\.mlstatic\.com\//.test(u)).slice(0,3).map(u=>`<img src="${esc(u)}" alt="" loading="lazy">`).join('');
+  return `<a class="cupom" href="${esc(c.link)}" target="_blank" rel="sponsored nofollow noopener" data-n="${esc(valor(c)+' '+c.nome)}">
+  ${imgs?`<span class="fotos3">${imgs}</span><span class="corte"></span>`:''}
+  <div class="corpo"><span class="valor">${esc(valor(c))}</span><h2>${esc(c.nome)}</h2>
+  <dl><dt>Compra mínima</dt><dd>${c.min?brl(c.min):'Não tem'}</dd>${c.pct&&c.max?`<dt>Desconto máximo</dt><dd>${brl(c.max)}</dd>`:''}<dt>Validade</dt><dd${urgente?' class="fim"':''}>${esc(p)}</dd></dl>
+  <span class="ver">Ver produtos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div></a>`;
+}
+function desenha(){
+  const l=cupons.filter(c=>cat==='Todos'||c.cat===cat);
+  $('cupons').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhum cupom por aqui agora. O radar procura de novo todo dia, depois da meia-noite.</p>';
+  $('contagem').innerHTML=l.length?`<strong>${l.length}</strong> ${l.length===1?'cupom':'cupons'}`:'';
+  document.querySelectorAll('#filtros button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
+}
+$('filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;desenha();}});
+$('cupons').addEventListener('click',e=>{const a=e.target.closest('a.cupom');if(a&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-cupom/'+a.dataset.n.slice(0,80),title:'Clique cupom: '+a.dataset.n.slice(0,80),event:true});});
+// Cupom da meia-noite: resgata no app até 23h59 e vale à 0h. O aviso some sozinho 10 minutos depois.
+function meiaNoite(m){
+  const zero=new Date(m.dia+'T00:00:00-03:00').getTime()+864e5,agora=Date.now(),el=$('meia');
+  if(!(agora>=zero-864e5&&agora<zero+6e5)){el.hidden=true;return;}
+  const menu=esc(m.menu||'Cupons');
+  const botao=/^https:\/\/meli\.la\/\w+$/.test(m.link||'')?`<a href="${esc(m.link)}" target="_blank" rel="sponsored nofollow noopener">Abrir o Mercado Livre<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:'';
+  el.innerHTML=agora<zero?`<h2><span class="junto">Cupom da meia-noite:</span> <span class="junto">${esc(m.valor?brl(m.valor)+' OFF':'resgate até 23h59')}</span></h2>
+  <p>Resgate hoje até 23h59 para usar a partir da 0h. Costuma acabar em cerca de 10 minutos.</p>
+  <ol><li>Pelo celular, abra o app do Mercado Livre e toque em "Mais", no rodapé.</li><li>Entre em "${menu}" e resgate o cupom.</li><li>Deixe o carrinho pronto e finalize à 0h. Confira o desconto antes de pagar.</li></ol>${botao}`
+  :`<h2>O cupom da <span class="junto">meia-noite</span> já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>${botao}`;
+  el.hidden=false;
+  setTimeout(()=>meiaNoite(m),(agora<zero?zero:zero+6e5)-agora+500);
+}
+$('meia').addEventListener('click',e=>{if(e.target.closest('a')&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-cupom/meia-noite',title:'Clique cupom: meia-noite',event:true});});
+fetch('../dados/cupom_meia_noite.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(m=>m&&m.dia&&meiaNoite(m)).catch(()=>{});
+fetch('../dados/cupons.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const horas=(Date.now()-new Date(d.atualizado))/36e5;
+  cupons=horas<=VELHO?(d.cupons||[]).filter(c=>new Date(c.fim)>Date.now()&&/^https:\/\/meli\.la\//.test(c.link)):[];
+  const n={};cupons.forEach(c=>n[c.cat]=(n[c.cat]||0)+1);
+  $('filtros').innerHTML=cupons.length?[['Todos',cupons.length],...Object.entries(n).sort((a,b)=>(a[0]==='Outros')-(b[0]==='Outros')||b[1]-a[1])].map(([c,q])=>`<button type="button" data-c="${esc(c)}">${esc(c)}<span>${q}</span></button>`).join(''):'';
+  if(cupons.length){const h=Math.max(0,Math.round(horas));$('atualizado').textContent='Lidos no Mercado Livre '+(h<1?'há menos de 1 hora':h===1?'há 1 hora':'há '+h+' horas');}
+  desenha();
+}).catch(desenha);
+}
+</script>
+</body>
+</html>
