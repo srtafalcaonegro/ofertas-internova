@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T11:23-03:00",
+ "atualizado": "2026-12-24T20:15-03:00",
  "exemplo": false,
  "relampago": null,
  "ofertas": [
@@ -54,7 +54,7 @@
    "cat": "Som e eletrônicos",
    "costume": 96.19,
    "hoje": 20.2,
-   "link": "https://s.shopee.com.br/7pvpY8hlPW",
+   "link": "https://s.shopee.com.br/5VXvxV7EWO",
    "img": "https://cf.shopee.com.br/file/br-11134207-820lj-mtf2mc13a60w1b",
    "nota": 4.8,
    "desc": 79,
@@ -379,6 +379,21 @@
    "pg": "oferta/scanner-automotivo-elm327-obd2-bluetooth-5-1-diagnostico-de-58219044690/"
   },
   {
+   "t": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W Super turbo para iPhone e Android",
+   "loja": "Shopee",
+   "cat": "Som e eletrônicos",
+   "costume": 199.52,
+   "hoje": 49.88,
+   "link": "https://s.shopee.com.br/7fcQXeq4a4",
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mibfjvd9vdoh35",
+   "nota": 4.9,
+   "desc": 75,
+   "id": "shopee:22893695592",
+   "desde": "2026-12-24T20:15-03:00",
+   "conferido": false,
+   "pg": "oferta/carregador-de-carro-retratil-com-luz-led-carregador-de-carro-22893695592/"
+  },
+  {
    "t": "Jogo Tapete de Borracha automotivo universal 3 pçs",
    "loja": "Shopee",
    "cat": "Acessórios",
@@ -519,7 +534,7 @@
    "cat": "Moto",
    "costume": 203.63,
    "hoje": 54.98,
-   "link": "https://s.shopee.com.br/8poMjxeDrr",
+   "link": "https://s.shopee.com.br/9fNUv7rla1",
    "img": "https://cf.shopee.com.br/file/br-11134207-820l6-mu263gqgonb56a",
    "nota": 5.0,
    "desc": 73,
@@ -834,7 +849,7 @@
    "cat": "Som e eletrônicos",
    "costume": 199.97,
    "hoje": 59.99,
-   "link": "https://s.shopee.com.br/7VIz9Wj25Q",
+   "link": "https://s.shopee.com.br/7pvqjmyLmo",
    "img": "https://cf.shopee.com.br/file/sg-11134201-7rdvv-lyr0fd9qmxae4c",
    "nota": 4.8,
    "desc": 70,
@@ -887,21 +902,6 @@
    "desde": "2026-12-24T11:23-03:00",
    "conferido": false,
    "pg": "oferta/bomba-de-ar-portatil-4-em-1-power-bank-8000mah-auxiliar-de-58265360606/"
-  },
-  {
-   "t": "(Spot Goods) OBD V2.1Super Mini ELM327 OBD2 Auto Scanner OBDII ELM 327 Tester Ferramenta De Diagnóstico Do Carro Para",
-   "loja": "Shopee",
-   "cat": "Manutenção e ferramentas",
-   "costume": 41.63,
-   "hoje": 12.49,
-   "link": "https://s.shopee.com.br/4B2XmZ1gap",
-   "img": "https://cf.shopee.com.br/file/3744a03641ecf823c930c6987b073d9b",
-   "nota": 4.7,
-   "desc": 70,
-   "id": "shopee:16573421038",
-   "desde": "2026-12-24T11:23-03:00",
-   "conferido": false,
-   "pg": "oferta/spot-goods-obd-v2-1super-mini-elm327-obd2-auto-scanner-obdii-16573421038/"
   }
  ]
 }
