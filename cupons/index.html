@@ -119,11 +119,11 @@ $('cupons').addEventListener('click',e=>{const a=e.target.closest('a.cupom');if(
 function meiaNoite(m){
   const zero=new Date(m.dia+'T00:00:00-03:00').getTime()+864e5,agora=Date.now(),el=$('meia');
   if(!(agora>=zero-864e5&&agora<zero+6e5)){el.hidden=true;return;}
-  const nome=m.valor?brl(m.valor)+' OFF':'Cupom',menu=esc(m.menu||'Cupons');
-  el.innerHTML=agora<zero?`<h2>Cupom da meia-noite: ${esc(nome==='Cupom'?'resgate até 23h59':nome)}</h2>
+  const menu=esc(m.menu||'Cupons');
+  el.innerHTML=agora<zero?`<h2><span class="junto">Cupom da meia-noite:</span> <span class="junto">${esc(m.valor?brl(m.valor)+' OFF':'resgate até 23h59')}</span></h2>
   <p>Resgate hoje até 23h59 para usar a partir da 0h. Costuma acabar em cerca de 10 minutos.</p>
   <ol><li>Abra o app do Mercado Livre e toque em "Mais", no rodapé.</li><li>Entre em "${menu}" e resgate o cupom.</li><li>Deixe o carrinho pronto e finalize à 0h. Confira o desconto antes de pagar.</li></ol>`
-  :`<h2>O cupom da meia-noite já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>`;
+  :`<h2>O cupom da <span class="junto">meia-noite</span> já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>`;
   el.hidden=false;
   setTimeout(()=>meiaNoite(m),(agora<zero?zero:zero+6e5)-agora+500);
 }
