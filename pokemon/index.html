@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achados Pokémon TCG | Radar Internova</title>
-<meta name="description" content="Produtos Pokémon TCG da Loja Oficial Pokémon no Mercado Livre que estão no preço sugerido ou abaixo dele. Conferido várias vezes por dia.">
+<meta name="description" content="Produtos Pokémon TCG que o nosso radar achou no preço sugerido ou abaixo dele, nas lojas que a gente acompanha.">
 <link rel="canonical" href="https://ofertas.internova.com.br/pokemon/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Radar Internova">
 <meta property="og:title" content="Achados Pokémon TCG | Radar Internova">
-<meta property="og:description" content="Latas, blisters, combos e boxes da Loja Oficial Pokémon no preço sugerido ou abaixo.">
+<meta property="og:description" content="Latas, blisters, combos e boxes Pokémon TCG no preço sugerido ou abaixo.">
 <meta property="og:url" content="https://ofertas.internova.com.br/pokemon/">
 <meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
 <meta name="theme-color" content="#2a0f1c">
@@ -325,7 +325,6 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <div class="pk-fotos" aria-hidden="true"><i class="" style="background-image:url(https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="" style="background-image:url(https://images.unsplash.com/photo-1647892591880-58c55fd726d8?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="" style="background-image:url(https://images.unsplash.com/photo-1666302936888-d41e661bc3dd?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="so-cel" style="background-image:url(https://images.unsplash.com/photo-1703023689160-ea94b0bc7dd3?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i></div>
   <div class="box"><div class="pk-painel">
     <h1>Achados Pokémon TCG <span><i>O radar captou preço bom?</i> <i>Veio pra cá!</i></span></h1>
-    <p class="pk-loja">Loja Oficial Pokémon no Mercado Livre</p>
     <p>Produtos que o nosso robô encontrou no preço sugerido ou abaixo dele, na última leitura da loja. Preço e estoque mudam rápido: confira na loja antes de comprar.</p>
   </div></div>
 </section>
@@ -336,7 +335,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <div class="pk-filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div>
   <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
-  <p class="aviso">Os produtos são vendidos pela Loja Oficial Pokémon no Mercado Livre. Estoque acaba rápido: confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
+  <p class="aviso">Cada card mostra a loja que vende o produto. Estoque acaba rápido: confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
 </main>
 
 <footer>
@@ -359,7 +358,7 @@ function cartao(o){
   <div class="loja"><span>${esc(o.loja)}</span>${o.ultima?'<span class="ult">Última unidade!</span>':''}</div>
   <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
   <div class="precos"><div class="por">${brl(o.hoje)}</div>${o.abaixo?`<div class="de">Sugerido <s>${brl(o.sugerido)}</s></div><div class="eco">Economia de ${brl(eco)}</div>`:`<div class="de">No preço sugerido (${brl(o.sugerido)})</div>`}</div>
-  ${okUrl(o.link)?`<a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener"><span class="l">Ver no Mercado Livre</span><span class="c">Ver no ML</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:''}
+  ${okUrl(o.link)?`<a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener"><span class="l">Ver oferta na loja</span><span class="c">Ver oferta</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:''}
   </div></article>`;
 }
 const GRUPOS=[['todos','Todos',o=>true],['abaixo','🔥 Abaixo do sugerido',o=>o.abaixo],['latas','Latas',o=>/lata/i.test(o.tipo)],['blisters','Blisters',o=>/blister/i.test(o.tipo)],['boxes','Boxes e coleções',o=>/box|etb|combo|cole|ditto|fich|p[oô]ster/i.test(o.tipo)],['baralhos','Baralhos',o=>/baralho|deck/i.test(o.tipo)]];
