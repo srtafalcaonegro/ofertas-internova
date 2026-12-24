@@ -1,7 +1,8 @@
 """Barra do topo do Radar: uma só, igual em todas as páginas.
 
 As páginas geradas (oferta/ e categoria/) recebem a barra em gerar_paginas.py. As páginas feitas à mão
-(PAGINAS) têm a barra entre <!-- topo --> e <!-- /topo -->. Para mudar o menu, mude aqui e rode:
+(PAGINAS) têm a barra entre <!-- topo --> e <!-- /topo --> e o Instagram do rodapé entre <!-- insta -->
+e <!-- /insta -->. Para mudar o menu ou o Instagram, mude aqui e rode:
     python robo/topo.py && python robo/gerar_paginas.py
 O visual fica em topo.css e o abrir/fechar em topo.js.
 """
@@ -27,6 +28,13 @@ MENU = [
     ("Pokémon", "/pokemon/", "photo-1613771404721-1f92d799e49f", "center"),
     ("Bebê", "/categoria/bebe/", "photo-1766918780914-e19d9de76d85", "center"),
 ]
+
+INSTA_USUARIO = "radardaruru"
+_INSTA_LINK = (f'<a class="insta" href="https://www.instagram.com/{INSTA_USUARIO}/" target="_blank" rel="me noopener" '
+               f'aria-label="Instagram da Ruru, @{INSTA_USUARIO} (abre em outra aba)">'
+               '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/>'
+               f'<circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg>@{INSTA_USUARIO}</a>')
+INSTA = f"<!-- insta --><span>{_INSTA_LINK}</span><!-- /insta -->"
 
 HEAD = '<link rel="stylesheet" href="/topo.css">\n<script src="/topo.js" defer></script>'
 
@@ -60,6 +68,7 @@ TOPO = f'''<!-- topo -->
     <ul class="tp-links"><li><a href="/">Início</a></li><li><a href="/cupons/">Cupons</a></li><li><a href="/#como">Como funciona</a></li></ul>
     <p class="tp-tit">Categorias</p>
     <ul class="tp-cats">{_itens()}<li class="tp-todas" style="--i:{len(MENU)}"><a href="/categoria/"><span>Ver todas <b aria-hidden="true">→</b></span></a></li></ul>
+    <p class="tp-insta">Siga a Ruru no Instagram {_INSTA_LINK}</p>
   </div></div></div>
 </header>
 <div class="tp-fundo" id="tpFundo"></div>
@@ -73,9 +82,12 @@ def main():
         novo, n = re.subn(r"<!-- topo -->.*?<!-- /topo -->", lambda _: TOPO, t, flags=re.S)
         if n != 1:
             raise SystemExit(f"{nome}: esperava 1 barra entre <!-- topo --> e <!-- /topo -->, achei {n}")
+        novo, n = re.subn(r"<!-- insta -->.*?<!-- /insta -->", lambda _: INSTA, novo, flags=re.S)
+        if n != 1:
+            raise SystemExit(f"{nome}: esperava 1 Instagram entre <!-- insta --> e <!-- /insta -->, achei {n}")
         if novo != t:
             arq.write_text(novo, encoding="utf-8")
-            print("barra atualizada:", nome)
+            print("barra e rodapé atualizados:", nome)
 
 
 if __name__ == "__main__":
