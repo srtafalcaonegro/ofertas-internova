@@ -18,18 +18,37 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../oferta.css">
+<link rel="stylesheet" href="/topo.css">
+<script src="/topo.js" defer></script>
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Calça Masculina Poliamida Esportiva Academia Tactel Treino", "description": "Calça Masculina Poliamida Esportiva Academia Tactel Treino: R$ 26,90 na Mercado Livre, costuma custar R$ 99,99. Veja o gráfico de preço dos últimos 30 dias no Radar Internova.", "category": "Esporte", "offers": {"@type": "Offer", "price": "26.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://ofertas.internova.com.br/oferta/calca-masculina-poliamida-esportiva-academia-tactel-treino-6244195102/", "seller": {"@type": "Organization", "name": "Mercado Livre"}}, "image": "https://http2.mlstatic.com/D_NQ_NP_979162-MLB107341133073_022026-O.webp"}</script>
 </head>
 <body>
-<header class="barra"><div class="box">
-  <a class="marca" href="../../" aria-label="Radar Internova, todas as ofertas"><img src="../../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="../../cupons/">Cupons</a> <a href="../../categoria/">Categorias</a> <a href="../../">Todas as ofertas</a></nav>
-</div></header>
+<!-- topo -->
+<header class="topo" id="topo">
+  <div class="tp-box">
+    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img src="/logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
+    <nav class="tp-nav" aria-label="Menu principal">
+      <a href="/">Início</a>
+      <button type="button" id="tpAbre" aria-expanded="false" aria-controls="tpPainel"><span class="tp-risco" aria-hidden="true"><i></i><i></i><i></i></span><span class="tp-g">Categorias</span><span class="tp-p">Menu</span><svg class="tp-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="/cupons/">Cupons</a>
+      <a href="/#como">Como funciona</a>
+    </nav>
+    <button type="button" class="tp-lupa" id="tpLupa" aria-expanded="false" aria-controls="tpBusca" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <form class="tp-busca" id="tpBusca" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" name="q" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></form>
+  </div>
+  <div class="tp-painel" id="tpPainel"><div class="tp-rola"><div class="tp-dentro">
+    <ul class="tp-links"><li><a href="/">Início</a></li><li><a href="/cupons/">Cupons</a></li><li><a href="/#como">Como funciona</a></li></ul>
+    <p class="tp-tit">Categorias</p>
+    <ul class="tp-cats"><li style="--i:0"><a href="/categoria/beleza/"><i style="--foto:url(https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center 60%"></i><span>Beleza</span></a></li><li style="--i:1"><a href="/categoria/casa/"><i style="--foto:url(https://images.unsplash.com/photo-1698933787134-af2d451985c7?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Casa</span></a></li><li style="--i:2"><a href="/categoria/cozinha/"><i style="--foto:url(https://images.unsplash.com/photo-1584990347163-2b86b71390d6?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Cozinha</span></a></li><li style="--i:3"><a href="/categoria/moda/"><i style="--foto:url(https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Moda</span></a></li><li style="--i:4"><a href="/categoria/esporte/"><i style="--foto:url(https://images.unsplash.com/photo-1591311630200-ffa9120a540f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Esporte</span></a></li><li style="--i:5"><a href="/categoria/eletronicos/"><i style="--foto:url(https://images.unsplash.com/photo-1559743340-53fc2a036984?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Eletrônicos</span></a></li><li style="--i:6"><a href="/categoria/informatica/"><i style="--foto:url(https://images.unsplash.com/photo-1542315192-1f61a1792f33?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Informática</span></a></li><li style="--i:7"><a href="/categoria/ferramentas/"><i style="--foto:url(https://images.unsplash.com/photo-1683115099413-5b7d85c2950c?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Ferramentas</span></a></li><li style="--i:8"><a href="/categoria/brinquedos/"><i style="--foto:url(https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Brinquedos</span></a></li><li style="--i:9"><a href="/pokemon/"><i style="--foto:url(https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Pokémon</span></a></li><li style="--i:10"><a href="/categoria/bebe/"><i style="--foto:url(https://images.unsplash.com/photo-1766918780914-e19d9de76d85?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Bebê</span></a></li><li class="tp-todas" style="--i:11"><a href="/categoria/"><span>Ver todas <b aria-hidden="true">→</b></span></a></li></ul>
+  </div></div></div>
+</header>
+<div class="tp-fundo" id="tpFundo"></div>
+<!-- /topo -->
 
 <main class="box">
-  <a class="voltar" href="../../">← Todas as ofertas</a> <span class="trilha">· <a href="../../categoria/esporte/">Esporte</a></span>
+  <nav class="caminho" aria-label="Você está em"><a href="/">Início</a><span aria-hidden="true">›</span><a href="/categoria/">Categorias</a><span aria-hidden="true">›</span><a href="/categoria/esporte/">Esporte</a></nav>
   <article class="produto">
     <div class="foto"><img src="https://http2.mlstatic.com/D_NQ_NP_979162-MLB107341133073_022026-O.webp" alt="Foto do produto: Calça Masculina Poliamida Esportiva Academia Tactel Treino" width="600" height="600"><span class="desc">-73%</span></div>
     <div class="dados">
@@ -42,7 +61,7 @@
         <div class="eco">Economia de R$ 73,09</div>
       </div>
       <a class="btn" href="https://meli.la/2ze2YMc" target="_blank" rel="sponsored nofollow noopener" data-goatcounter-click="clique-loja/Mercado Livre/Calça Masculina Poliamida Esportiva Academia Tactel Treino" data-goatcounter-title="Clique: Mercado Livre - Calça Masculina Poliamida Esportiva Academia Tactel Treino">Ver no Mercado Livre<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <p class="quando">Em oferta desde 24/12 · preços conferidos em 24/12 às 02h17</p>
+      <p class="quando">Em oferta desde 24/12</p>
       <span class="prova" hidden></span>
       <div class="voto" data-id="ml:MLB6244195102">
         <button type="button" class="sim" data-v="1" title="Desconto bom de verdade">No alvo!</button>
