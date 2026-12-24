@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T14:05-03:00",
+ "atualizado": "2026-12-24T15:36-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -12,21 +12,7 @@
    "img": "https://m.media-amazon.com/images/I/71wzCBhIYzL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-24T10:11:26",
-   "loja": "Amazon"
-  },
-  {
-   "id": "amazon:B0HMDJB39F",
-   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
-   "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 103.45,
-   "sugerido": 115.99,
-   "abaixo": true,
-   "link": "https://www.amazon.com.br/dp/B0HMDJB39F",
-   "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
-   "ultima": false,
-   "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-24T12:14:32",
+   "visto": "2026-12-24T15:16:05",
    "loja": "Amazon"
   },
   {
@@ -43,6 +29,20 @@
    "loja": "Loja Oficial Pokémon · Mercado Livre"
   },
   {
+   "id": "amazon:B0HMDJB39F",
+   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
+   "tipo": "Baralho Espeon/Umbreon",
+   "hoje": 108.9,
+   "sugerido": 115.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HMDJB39F",
+   "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-24T01:56:30",
+   "visto": "2026-12-24T15:16:05",
+   "loja": "Amazon"
+  },
+  {
    "id": "mlpoke:MLB79396270",
    "t": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Exeggutor",
    "tipo": "Blister triplo",
@@ -56,6 +56,20 @@
    "loja": "Loja Oficial Pokémon · Mercado Livre"
   },
   {
+   "id": "amazon:B0HDWX4J41",
+   "t": "Pokémon TCG: Deck Crafter’s Collection (2026)",
+   "tipo": "Baralho Espeon/Umbreon",
+   "hoje": 114.24,
+   "sugerido": 115.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HDWX4J41",
+   "img": "https://m.media-amazon.com/images/I/81vPiJ6dwhL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-24T15:16:05",
+   "visto": "2026-12-24T15:16:05",
+   "loja": "Amazon"
+  },
+  {
    "id": "amazon:B0HMDDZ7BN",
    "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon ex",
    "tipo": "Baralho Espeon/Umbreon",
@@ -66,7 +80,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-24T12:14:32",
+   "visto": "2026-12-24T15:16:05",
    "loja": "Amazon"
   },
   {
