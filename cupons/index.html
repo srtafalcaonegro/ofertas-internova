@@ -43,6 +43,11 @@
 .cupom .ver{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:auto;background:var(--vinho);color:#fff;font-weight:700;font-size:15px;border-radius:10px;min-height:44px}
 .cupom:hover .ver{background:#43182d}
 .cupom .ver svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
+.meia{background:var(--vinho);color:#fff;border-radius:var(--raio);padding:18px 20px;margin:0 0 18px}
+.meia h2{font:700 21px/1.25 'Space Grotesk',sans-serif;margin:0 0 6px;text-wrap:balance}
+.meia p{margin:0 0 8px}
+.meia ol{margin:0;padding-left:20px}
+.meia li{margin:3px 0}
 .usar{margin:30px 0 0}
 .usar h2{font:700 22px 'Space Grotesk',sans-serif;color:var(--vinho);margin:0 0 10px}
 .usar ol{margin:0;padding-left:22px;color:var(--tx2);max-width:720px}
@@ -63,6 +68,7 @@
 <main class="box">
   <a class="voltar" href="../">← Todas as ofertas</a>
   <section class="cat-topo tema"><div class="fotos" aria-hidden="true"><i style="background-image:url(https://images.unsplash.com/photo-1760565030346-4b947220fe3a?auto=format&amp;fit=crop&amp;w=1600&amp;q=70);background-position:center"></i></div><div class="pn"><h1>Cupons do <span class="junto">Mercado Livre</span></h1><p>Escolha um cupom e veja os produtos que aceitam. Cada um tem compra mínima, desconto máximo e prazo.</p></div></section>
+  <section class="meia" id="meia" hidden></section>
   <div class="filtros" id="filtros" role="group" aria-label="Categorias de cupom"></div>
   <div class="info"><span id="contagem" role="status"></span><span id="atualizado"></span></div>
   <div class="cupons" id="cupons"></div>
@@ -103,12 +109,25 @@ function cartao(c){
 }
 function desenha(){
   const l=cupons.filter(c=>cat==='Todos'||c.cat===cat);
-  $('cupons').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhum cupom por aqui agora. O radar procura de novo várias vezes por dia.</p>';
+  $('cupons').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhum cupom por aqui agora. O radar procura de novo todo dia, depois da meia-noite.</p>';
   $('contagem').innerHTML=l.length?`<strong>${l.length}</strong> ${l.length===1?'cupom':'cupons'}`:'';
   document.querySelectorAll('#filtros button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat));
 }
 $('filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;desenha();}});
 $('cupons').addEventListener('click',e=>{const a=e.target.closest('a.cupom');if(a&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-cupom/'+a.dataset.n.slice(0,80),title:'Clique cupom: '+a.dataset.n.slice(0,80),event:true});});
+// Cupom da meia-noite: resgata no app até 23h59 e vale à 0h. O aviso some sozinho 10 minutos depois.
+function meiaNoite(m){
+  const zero=new Date(m.dia+'T00:00:00-03:00').getTime()+864e5,agora=Date.now(),el=$('meia');
+  if(!(agora>=zero-864e5&&agora<zero+6e5)){el.hidden=true;return;}
+  const nome=m.valor?brl(m.valor)+' OFF':'Cupom',menu=esc(m.menu||'Cupons');
+  el.innerHTML=agora<zero?`<h2>Cupom da meia-noite: ${esc(nome==='Cupom'?'resgate até 23h59':nome)}</h2>
+  <p>Resgate hoje até 23h59 para usar a partir da 0h. Costuma acabar em cerca de 10 minutos.</p>
+  <ol><li>Abra o app do Mercado Livre e toque em "Mais", no rodapé.</li><li>Entre em "${menu}" e resgate o cupom.</li><li>Deixe o carrinho pronto e finalize à 0h. Confira o desconto antes de pagar.</li></ol>`
+  :`<h2>O cupom da meia-noite já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>`;
+  el.hidden=false;
+  setTimeout(()=>meiaNoite(m),(agora<zero?zero:zero+6e5)-agora+500);
+}
+fetch('../dados/cupom_meia_noite.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(m=>m&&m.dia&&meiaNoite(m)).catch(()=>{});
 fetch('../dados/cupons.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const horas=(Date.now()-new Date(d.atualizado))/36e5;
   cupons=horas<=VELHO?(d.cupons||[]).filter(c=>new Date(c.fim)>Date.now()&&/^https:\/\/meli\.la\//.test(c.link)):[];
