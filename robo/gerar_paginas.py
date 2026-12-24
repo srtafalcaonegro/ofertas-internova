@@ -34,6 +34,37 @@ CATS = [  # categorias com página fixa em /categoria/<slug>/ (não somem quando
     ("Ferramentas", "ferramentas", "Ferramentas, furadeiras, kits e itens para reforma em oferta."),
 ]
 SLUG = {c: s for c, s, _ in CATS}
+
+# Fundo do topo de cada categoria: fotos profissionais do Unsplash (licença grátis, uso comercial liberado).
+# (id da foto, enquadramento). Mais de uma foto = lado a lado; a marcada com "cel" só aparece no celular (grade 2x2).
+UNSPLASH = "https://images.unsplash.com/"
+TEMAS = {
+    "beleza": [("photo-1615634260167-c8cdede054de", "center 60%"), ("photo-1631730359585-38a4935cbec4", "center"),
+               ("photo-1617422275563-4cf1103e7d60", "center"), ("photo-1522337956741-4b9ce9700652", "left center", "cel")],
+    "casa": [("photo-1698933787134-af2d451985c7", "center")],
+    "cozinha": [("photo-1584990347163-2b86b71390d6", "center")],
+    "moda": [("photo-1490114538077-0a7f8cb49891", "center")],
+    "esporte": [("photo-1591311630200-ffa9120a540f", "center")],
+    "eletronicos": [("photo-1559743340-53fc2a036984", "center")],
+    "informatica": [("photo-1542315192-1f61a1792f33", "center")],
+    "brinquedos": [("photo-1596461404969-9ae70f2830c1", "center")],
+    "bebe": [("photo-1766918780914-e19d9de76d85", "center")],
+    "ferramentas": [("photo-1683115099413-5b7d85c2950c", "center")],
+    "automotivo": [("photo-1444947295498-07f60c19a4ff", "center 60%")],
+}
+
+
+def fotos_tema(slug):
+    fotos = TEMAS.get(slug)
+    if not fotos:
+        return ""
+    larg = 1600 if len(fotos) == 1 else 900
+    cel = any(len(f) > 2 for f in fotos)
+    itens = "".join(
+        f'<i class="{"so-cel" if len(f) > 2 else ""}" style="background-image:url({UNSPLASH}{f[0]}?auto=format&amp;fit=crop&amp;w={larg}&amp;q=70);background-position:{f[1]}"></i>'
+        for f in fotos)
+    return f'<div class="fotos{" quatro" if cel else ""}" aria-hidden="true">{itens}</div>'
+
 ESTADO = RAIZ / "dados" / "paginas.json"  # lembra as páginas de agora, para saber quais ofertas acabaram
 
 
@@ -324,7 +355,7 @@ def pagina_categoria(cat, slug, texto, lista, atualizado):
     return (cabeca(titulo, descricao, url, "../../", ld=ld) +
             f'''<main class="box">
   <a class="voltar" href="../../">← Todas as ofertas</a> <span class="trilha">· <a href="../">Categorias</a></span>
-  <section class="cat-topo"><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume. Atualizado em {esc(atualizado)}.</p></section>
+  <section class="cat-topo{' tema' if slug in TEMAS else ''}">{fotos_tema(slug)}<div class="pn"><span class="selo">{esc(cat)}</span><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume.</p><small>Atualizado em {esc(atualizado)}</small></div></section>
   <div class="minis grande">{corpo}</div>
   {AVISO}
 </main>
