@@ -32,6 +32,27 @@ a{color:inherit}
 .frase{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:34px;position:relative}
 .hero.sem>.box{grid-template-columns:1fr;justify-items:center;text-align:center}.hero.sem .achados{display:none}.hero.sem .frase{gap:20px;padding:0}
 .hero h1{font:700 68px/1.03 'Space Grotesk',sans-serif;letter-spacing:-.5px;margin:-8px 0 0 -3px}
+/* Ruru grande numa coluna só dela, entre a frase e o carrossel, com os pés na base do topo */
+.ruru-col{display:none}
+.ruru-cel{display:none}
+@media(min-width:961px){
+.hero:not(.sem)>.box{grid-template-columns:370px 150px minmax(0,1fr);gap:22px}
+.hero:not(.sem) h1{font-size:52px}
+.hero .txt p{margin-top:16px}
+.hero:not(.sem) .atalhos a{padding:0 16px}
+.hero:not(.sem) .atalhos .l{display:none}
+.ruru-col{display:block;position:relative;align-self:end;margin-bottom:-40px;padding-bottom:14px}
+.ruru-col img{display:block;width:100%;height:auto;position:relative;z-index:1;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.ruru-col::after{content:"";position:absolute;left:14%;right:14%;bottom:6px;height:22px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent)}
+.hero.sem .ruru-col{display:none}}
+@media(min-width:1200px){.hero:not(.sem)>.box{grid-template-columns:460px 240px minmax(0,1fr);gap:30px}.hero:not(.sem) h1{font-size:64px}.hero:not(.sem) .atalhos .l{display:inline}.hero:not(.sem) .atalhos a{padding:0 14px;font-size:14.5px}}
+@media(max-width:960px){
+.hero:not(.sem) .frase{display:grid;grid-template-columns:minmax(0,1fr) 106px;column-gap:10px;align-items:end;text-align:left}
+.hero:not(.sem) .frase .atalhos{grid-column:1/-1}
+.hero:not(.sem) .frase p{margin-left:0}
+.hero:not(.sem) h1{font-size:clamp(30px,8.4vw,44px)}
+.ruru-cel{display:block;width:106px;height:auto;grid-column:2;grid-row:1;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.hero.sem .ruru-cel{display:none}}
 .hero h1 i{font-style:normal;display:inline-block}.hero h1 span{display:block;color:var(--pessego)}
 .hero p{margin:0;font-size:17px;color:#ead6de;text-wrap:balance}
 .atalhos{display:flex;gap:10px}
@@ -204,11 +225,13 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 <section class="hero" id="hero">
   <div class="box">
     <div class="frase">
-      <h1><i>O radar captou</i> <i>preço bom?</i> <span>Veio pra cá!</span></h1>
-      <p>Ofertas da Shopee e do Mercado Livre reunidas num lugar só.</p>
+      <div class="txt"><h1><i>O radar captou</i> <i>preço bom?</i> <span>Veio pra cá!</span></h1>
+      <p>Ofertas da Shopee e do Mercado Livre reunidas num lugar só.</p></div>
+      <img class="ruru-cel" src="img/ruru/ruru-apontando.webp" alt="" width="591" height="640">
       <div class="atalhos"><a class="cheio" href="cupons/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span>Cupons<span class="l"> do Mercado Livre</span></span></a>
       <a id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Relâmpago da Shopee</a></div>
     </div>
+    <div class="ruru-col" aria-hidden="true"><img src="img/ruru/ruru-apontando.webp" alt="" width="591" height="640"></div>
     <section class="achados" id="achados" aria-roledescription="carrossel" aria-labelledby="tAch">
       <div class="ach-cab"><h2 id="tAch">Achados do dia</h2><div>
         <button type="button" id="achPausa" aria-label="Pausar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
