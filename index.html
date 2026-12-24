@@ -26,13 +26,16 @@ a{color:inherit}
 .box{max-width:1240px;margin:0 auto;padding:0 20px}
 /* topo da página: frase + carrossel dos achados do dia */
 .hero{background:radial-gradient(900px 500px at 80% 30%,#5b2440,transparent),linear-gradient(160deg,var(--vinho),var(--vinho2));color:#fff;padding:46px 0 40px}
-.hero>.box{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
-.hero.sem>.box{grid-template-columns:1fr;justify-items:center;text-align:center}.hero.sem .achados{display:none}
-.hero h1{font:700 clamp(30px,4vw,50px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-.5px;margin:0}
+/* frase, linha de apoio e botões têm a mesma largura (480px); o carrossel ocupa todo o resto.
+   O título começa na altura de "Achados do dia" e os botões terminam na base do cartão (34px = bolinhas). */
+.hero>.box{display:grid;grid-template-columns:480px minmax(0,1fr);gap:52px}
+.frase{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:34px}
+.hero.sem>.box{grid-template-columns:1fr;justify-items:center;text-align:center}.hero.sem .achados{display:none}.hero.sem .frase{gap:20px;padding:0}
+.hero h1{font:700 68px/1.03 'Space Grotesk',sans-serif;letter-spacing:-.5px;margin:-8px 0 0 -3px}
 .hero h1 i{font-style:normal;display:inline-block}.hero h1 span{display:block;color:var(--pessego)}
-.hero p{margin:16px 0 0;max-width:480px;font-size:18px;color:#ead6de;text-wrap:balance}
-.atalhos{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.atalhos a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;border:1.5px solid rgba(255,255,255,.5);border-radius:12px;font-weight:700;text-decoration:none;transition:background .2s}
+.hero p{margin:0;font-size:17px;color:#ead6de;text-wrap:balance}
+.atalhos{display:flex;gap:10px}
+.atalhos a{display:flex;align-items:center;justify-content:center;gap:8px;flex:1 1 auto;min-height:50px;padding:0 12px;white-space:nowrap;font-size:15px;border:1.5px solid rgba(255,255,255,.5);border-radius:12px;font-weight:700;text-decoration:none;transition:background .2s}
 .atalhos a[hidden]{display:none}.atalhos a:hover{background:rgba(255,255,255,.1)}
 .atalhos .cheio{background:var(--pessego);border-color:var(--pessego);color:var(--vinho)}.atalhos .cheio:hover{background:#ffc88d}
 .atalhos svg{width:19px;height:19px;fill:currentColor}
@@ -59,8 +62,8 @@ a{color:inherit}
 .pontos button{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .pontos button::before{content:"";width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.35);transition:width .3s,background .3s}
 .pontos [aria-current=true]::before{width:22px;background:var(--pessego)}
-@media(max-width:900px){.hero{padding:26px 0 18px}.hero>.box{grid-template-columns:minmax(0,1fr);gap:24px;text-align:center}.hero p{margin:10px auto 0;font-size:15px}.atalhos{justify-content:center;gap:9px;margin-top:18px}.ach{text-align:left}.ach-cab{text-align:left}}
-@media(max-width:700px){.atalhos a{flex:1 1 auto;white-space:nowrap;min-height:48px;padding:0 10px;font-size:14px;gap:7px}.atalhos .l{display:none}.trilho{min-height:236px}.ach{grid-template-columns:40% minmax(0,1fr)}.ach .im img{padding:10px}.ach .pc{top:10px;left:10px;font-size:14px}.ach .d{padding:14px 14px 14px 4px}.ach h3{font-size:14px;margin:4px 0}.ach .por{font-size:25px}.ach .de,.ach .eco{font-size:13px}.ach .btn{min-height:44px;font-size:14px;margin-top:9px}}
+@media(max-width:960px){.hero{padding:26px 0 18px}.hero>.box{grid-template-columns:minmax(0,1fr);gap:24px;text-align:center}.frase{display:block;padding:0}.hero h1{font-size:clamp(34px,6vw,50px);margin:0}.hero p{margin:10px auto 0;font-size:15px}.atalhos{justify-content:center;gap:9px;margin-top:18px}.atalhos a{flex:0 1 auto;padding:0 22px}.ach{text-align:left}.ach-cab{text-align:left}}
+@media(max-width:700px){.atalhos a{flex:1 1 auto;min-height:48px;padding:0 10px;font-size:14px;gap:7px}.atalhos .l{display:none}.trilho{min-height:236px}.ach{grid-template-columns:40% minmax(0,1fr)}.ach .im img{padding:10px}.ach .pc{top:10px;left:10px;font-size:14px}.ach .d{padding:14px 14px 14px 4px}.ach h3{font-size:14px;margin:4px 0}.ach .por{font-size:25px}.ach .de,.ach .eco{font-size:13px}.ach .btn{min-height:44px;font-size:14px;margin-top:9px}}
 /* controles */
 .controles{position:sticky;top:var(--topo-h);z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
 .controles .box{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
@@ -195,7 +198,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 
 <section class="hero" id="hero">
   <div class="box">
-    <div>
+    <div class="frase">
       <h1><i>O radar captou</i> <i>preço bom?</i> <span>Veio pra cá!</span></h1>
       <p>Ofertas da Shopee e do Mercado Livre reunidas num lugar só.</p>
       <div class="atalhos"><a class="cheio" href="cupons/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span>Cupons<span class="l"> do Mercado Livre</span></span></a>
