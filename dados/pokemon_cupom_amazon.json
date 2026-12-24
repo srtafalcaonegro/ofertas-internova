@@ -1,0 +1,18 @@
+{
+ "cupom": "COLLECT20",
+ "desconto": "20% OFF",
+ "loja": "Amazon",
+ "visto": "2026-12-24T16:24-03:00",
+ "ate": "2026-12-25T23:59-03:00",
+ "copag": "https://www.copagloja.com.br/pokemon/me06-reinado-delta",
+ "ofertas": [
+  {"t": "Blister Quádruplo (4-Pack) Pokémon Reinado Delta", "tipo": "Blister", "hoje": 37.90, "cupom": 30.32, "sugerido": 55.99, "testado": true,
+   "link": "https://www.amazon.com.br/dp/B0HK1J8ZGG", "img": "https://http2.mlstatic.com/D_Q_NP_2X_630270-MLA123429409141_122026-AB.webp"},
+  {"t": "Box Display Pokémon Reinado Delta (36 boosters)", "tipo": "Box", "hoje": 322.99, "cupom": 258.39, "sugerido": 449.99, "testado": true,
+   "link": "https://www.amazon.com.br/dp/B0HNM4K199", "img": "https://http2.mlstatic.com/D_Q_NP_2X_894830-MLB119186310618_112026-E.webp"},
+  {"t": "Combo de Boosters Pokémon Reinado Delta (18 pacotes)", "tipo": "Combo", "hoje": 189.99, "cupom": 151.99, "sugerido": 250.99, "testado": false,
+   "link": "https://www.amazon.com.br/dp/B0HK1H7C2F", "img": "https://http2.mlstatic.com/D_Q_NP_2X_964687-MLA123980939707_122026-AB.webp"},
+  {"t": "Booster Avulso Pokémon Reinado Delta", "tipo": "Booster", "hoje": 10.99, "cupom": 8.79, "sugerido": 13.99, "testado": false,
+   "link": "https://www.amazon.com.br/dp/B0HK1B2HMW", "img": "https://http2.mlstatic.com/D_Q_NP_2X_975783-MLB120091601544_112026-E.webp"}
+ ]
+}

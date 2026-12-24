@@ -280,6 +280,15 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .pk-banner .box{position:relative;z-index:1}
 .pk-banner .pk-painel{max-width:720px;background:rgba(20,8,14,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.28)}
 @media(max-width:700px){.pk-banner{padding:150px 0 14px}.pk-fotos{bottom:auto;height:210px;grid-auto-flow:row;grid-template-columns:1fr 1fr;grid-auto-columns:auto}.pk-fotos .so-cel{display:block}}
+.cp-sec{display:none;margin:6px 0 26px;padding:18px;border:2px dashed var(--vinho);border-radius:var(--raio);background:#fff8f3}
+.cp-sec.on{display:block}.cp-sec h2.sec{margin-top:0}
+.cp-sec .cp-como{font-size:14px;color:var(--tx2);margin:0 0 14px;line-height:1.5}
+.cp-cod{display:inline-block;font:800 15px 'Space Grotesk',monospace;letter-spacing:1px;background:var(--vinho);color:#fff;padding:2px 9px;border-radius:7px}
+.of .cp-hoje{font-size:14px;color:var(--tx2)}.of .cp-hoje s{color:var(--tx3)}
+.of .cp-com{font-size:12px;font-weight:700;color:var(--vinho);text-transform:uppercase;letter-spacing:.3px}
+.of .cp-ok{font-size:12px;color:var(--verde);font-weight:700}
+#cupomGrade .loja{flex-wrap:wrap;gap:2px 8px}
+@media(max-width:700px){.cp-sec{padding:12px}}
 </style>
 <link rel="stylesheet" href="/topo.css">
 <script src="/topo.js" defer></script>
@@ -317,6 +326,11 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 </section>
 
 <main class="box">
+  <section class="cp-sec" id="cupomSec" aria-labelledby="cupomTit">
+    <h2 class="sec" id="cupomTit">🎟️ Com o cupom <span class="cp-cod" id="cupomCod"></span> na <span id="cupomLoja"></span></h2>
+    <p class="cp-como" id="cupomComo"></p>
+    <div class="grade" id="cupomGrade"></div>
+  </section>
   <h2 class="sec">No preço sugerido ou abaixo</h2>
   <p class="pk-legenda">Preço sugerido = valor divulgado pela Copag para a versão nacional. Pode mudar sem aviso. 🔥 = abaixo do sugerido na última leitura.</p>
   <div class="pk-filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div>
@@ -361,6 +375,23 @@ function mostra(k){
   $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nada no preço sugerido agora. A gente confere de novo em breve.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'produto':'produtos'}`;
 }
+fetch('../dados/pokemon_cupom_amazon.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{
+  if(!c||!c.ofertas||!c.ofertas.length||Date.now()>new Date(c.ate).getTime())return;
+  const v=new Date(c.visto), dt=v.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'}), hr=v.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'});
+  const ate=new Date(c.ate).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'});
+  $('cupomCod').textContent=c.cupom; $('cupomLoja').textContent=c.loja;
+  $('cupomComo').innerHTML=`Digite <strong>${esc(c.cupom)}</strong> no fechamento da compra, no app da ${esc(c.loja)}, e confira se o desconto de ${esc(c.desconto)} entrou antes de pagar. Preços vistos em ${dt} às ${hr}; o cupom vale até ${ate}, enquanto durar. Comparação com o preço sugerido da <a href="${esc(c.copag)}" target="_blank" rel="noopener">loja da Copag</a>.`;
+  $('cupomGrade').innerHTML=c.ofertas.slice().sort((a,b)=>a.cupom/a.sugerido-b.cupom/b.sugerido).map(o=>{
+    const pct=Math.round((1-o.cupom/o.sugerido)*100);
+    const img=okUrl(o.img)?`<img src="${esc(o.img)}" alt="Foto do produto: ${esc(o.t)}" loading="lazy">`:`<span class="ph">${esc(o.tipo)}</span>`;
+    return `<article class="of abaixo"><div class="img">${img}</div><span class="desc abaixo">-${pct}% vs Copag</span><div class="corpo">
+    <div class="loja"><span>${esc(c.loja)}</span>${o.testado?'<span class="cp-ok">✓ Cupom testado pela gente</span>':''}</div>
+    <h3 title="${esc(o.t)}">${esc(o.t)}</h3>
+    <div class="precos"><div class="cp-hoje">Hoje ${brl(o.hoje)}</div><div class="cp-com">Com ${esc(c.cupom)}</div><div class="por">${brl(o.cupom)}</div><div class="de">Sugerido Copag <s>${brl(o.sugerido)}</s></div><div class="eco">Economia de ${brl(o.sugerido-o.cupom)}</div></div>
+    ${okUrl(o.link)?`<a class="btn" href="${esc(o.link)}" target="_blank" rel="nofollow noopener"><span class="l">Ver na ${esc(c.loja)}</span><span class="c">Ver oferta</span><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:''}
+    </div></article>`;}).join('');
+  $('cupomSec').classList.add('on');
+}).catch(()=>{});
 fetch('../dados/pokemon_loja.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const l=(d.ofertas||[]).slice().sort((a,b)=>(b.abaixo-a.abaixo)||(a.hoje/a.sugerido-b.hoje/b.sugerido));
   todos=l; filtros(); mostra('todos');
