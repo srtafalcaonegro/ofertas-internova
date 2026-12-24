@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Radar Auto e Moto">
+  <defs>
+    <linearGradient id="varre" x1="32" y1="32" x2="56" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc21a" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#ffc21a" stop-opacity=".75"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#15171b"/>
+  <g fill="none" stroke="#ffc21a" stroke-width="2">
+    <path d="M10.4 44 A24 24 0 1 1 53.6 44" stroke-opacity=".4"/>
+    <path d="M18.1 40 A16 16 0 1 1 45.9 40" stroke-opacity=".6"/>
+    <circle cx="32" cy="32" r="8" stroke-opacity=".8"/>
+  </g>
+  <g stroke="#ffc21a" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".9">
+    <path d="M8.5 32h4"/><path d="M51.5 32h4"/><path d="M32 8.5v4"/>
+  </g>
+  <path d="M32 32 L56 32 A24 24 0 0 0 49 15 Z" fill="url(#varre)"/>
+  <path d="M32 32 L45.5 18.5" stroke="#ffc21a" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3" fill="#ffc21a"/>
+  <path d="M49 6 L51.4 12.6 L58 15 L51.4 17.4 L49 24 L46.6 17.4 L40 15 L46.6 12.6 Z" fill="#fff"/>
+</svg>

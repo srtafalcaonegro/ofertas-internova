@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ofertas.internova.com.br/sitemap.xml
+Sitemap: https://ofertas.internova.com.br/autoemoto/sitemap.xml
