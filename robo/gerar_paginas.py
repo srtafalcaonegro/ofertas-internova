@@ -16,6 +16,8 @@ import unicodedata
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+from topo import HEAD, MENU, TOPO, foto
+
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://ofertas.internova.com.br/"
 PASTA = RAIZ / "oferta"
@@ -52,6 +54,18 @@ TEMAS = {
     "ferramentas": [("photo-1683115099413-5b7d85c2950c", "center")],
     "automotivo": [("photo-1444947295498-07f60c19a4ff", "center 60%")],
 }
+
+
+# Ruru, a mascote, em pé ao lado do painel do topo (recorte com fundo transparente em img/ruru/).
+RURU = {"beleza": "beleza", "casa": "casa", "moda": "moda", "esporte": "esporte", "eletronicos": "eletronicos",
+        "informatica": "eletronicos", "brinquedos": "games", "bebe": "bebe", "cozinha": "eletrodomesticos",
+        "automotivo": "auto"}
+
+
+def ruru_tema(slug, raiz):
+    n = RURU.get(slug)
+    return (f'<img class="ruru" src="{raiz}img/ruru/ruru-{n}.webp" alt="" width="480" height="640" decoding="async">'
+            if n else "")
 
 
 def fotos_tema(slug):
@@ -134,13 +148,16 @@ def pct_de(o):
     return round((1 - o["hoje"] / o["costume"]) * 100)
 
 
-def mini(o, raiz):
-    """Cartão pequeno com link para a página da oferta (usado em categorias, sugestões e "mais ofertas")."""
+def mini(o, raiz, grande=False):
+    """Cartão com link para a página da oferta (sugestões e "mais ofertas"; grande=True nas categorias)."""
     img = (f'<img src="{esc(o["img"])}" alt="" loading="lazy" width="300" height="300">'
            if o.get("img") else f'<span class="ph">{esc(o.get("cat"))}</span>')
+    fim = (f'<span class="me">Economia de {esc(brl(o["costume"] - o["hoje"]))}</span><span class="mv">Ver oferta</span>'
+           if grande else "")
+    loja = f'<span class="ml">{esc(o.get("loja") or "")}</span>'
     return (f'<a class="mini" href="{raiz}{esc(o["pg"])}"><span class="mimg">{img}<span class="mdesc">-{pct_de(o)}%</span></span>'
-            f'<span class="mt">{esc(o["t"])}</span><span class="mp"><strong>{esc(brl(o["hoje"]))}</strong> '
-            f'<s>{esc(brl(o["costume"]))}</s></span><span class="ml">{esc(o.get("loja") or "")}</span></a>')
+            f'{loja if grande else ""}<span class="mt">{esc(o["t"])}</span><span class="mp"><strong>{esc(brl(o["hoje"]))}</strong> '
+            f'<s>{esc(brl(o["costume"]))}</s></span>{fim or loja}</a>')
 
 
 def parecidas(o, todas, n):
@@ -150,11 +167,18 @@ def parecidas(o, todas, n):
     return (sorted(mesma, key=chave) + sorted(outras, key=chave))[:n]
 
 
+def caminho(*passos):
+    """Início › Categorias › Beleza (o último passo sem endereço é a página atual)."""
+    itens = "".join(f'<span aria-hidden="true">›</span>' + (f'<a href="{url}">{esc(n)}</a>' if url else f"<span>{esc(n)}</span>")
+                    for n, url in passos)
+    return f'<nav class="caminho" aria-label="Você está em"><a href="/">Início</a>{itens}</nav>'
+
+
 def link_cat(cat, raiz):
     return f'<a href="{raiz}categoria/{SLUG[cat]}/">{esc(cat)}</a>' if cat in SLUG else ""
 
 
-def pagina(o, dias, atualizado, todas=()):
+def pagina(o, dias, todas=()):
     pct = round((1 - o["hoje"] / o["costume"]) * 100)
     eco = o["costume"] - o["hoje"]
     loja = o.get("loja") or "loja"
@@ -204,23 +228,21 @@ def pagina(o, dias, atualizado, todas=()):
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{esc(o.get("img") or SITE + "logo/og-radar.png")}">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="../../logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="../../img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="../../img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../oferta.css">
+{HEAD}
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script type="application/ld+json">{ld_json}</script>
 </head>
 <body>
-<header class="barra"><div class="box">
-  <a class="marca" href="../../" aria-label="Radar Internova, todas as ofertas"><img src="../../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="../../cupons/">Cupons</a> <a href="../../categoria/">Categorias</a> <a href="../../">Todas as ofertas</a></nav>
-</div></header>
+{TOPO}
 
 <main class="box">
-  <a class="voltar" href="../../">← Todas as ofertas</a>{(' <span class="trilha">· ' + link_cat(o.get("cat"), "../../") + '</span>') if o.get("cat") in SLUG else ""}
+  {caminho(("Categorias", "/categoria/"), (o["cat"], f"/categoria/{SLUG[o['cat']]}/")) if o.get("cat") in SLUG else caminho(("Todas as ofertas", "/"))}
   <article class="produto">
     <div class="foto">{img}<span class="desc">-{pct}%</span></div>
     <div class="dados">
@@ -233,7 +255,7 @@ def pagina(o, dias, atualizado, todas=()):
         <div class="eco">Economia de {esc(brl(eco))}</div>
       </div>
       <a class="btn" href="{esc(o["link"])}" target="_blank" rel="sponsored nofollow noopener" data-goatcounter-click="{esc("clique-loja/" + loja + "/" + o["t"][:80])}" data-goatcounter-title="{esc("Clique: " + loja + " - " + o["t"][:80])}">Ver {prep} {esc(loja)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <p class="quando">{esc(desde)} · preços conferidos em {esc(atualizado)}</p>
+      {f'<p class="quando">{esc(desde)}</p>' if desde else ""}
       <span class="prova" hidden></span>
       <div class="voto" data-id="{esc(o["id"])}">
         <button type="button" class="sim" data-v="1" title="Desconto bom de verdade">No alvo!</button>
@@ -314,20 +336,18 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{SITE}logo/og-radar.png">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="{raiz}logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="{raiz}img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="{raiz}img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{raiz}oferta.css">
+{HEAD}
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {ld_tag}
 </head>
 <body>
-<header class="barra"><div class="box">
-  <a class="marca" href="{raiz}" aria-label="Radar Internova, todas as ofertas"><img src="{raiz}logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-  <nav><a href="{raiz}cupons/">Cupons</a> <a href="{raiz}categoria/">Categorias</a> <a href="{raiz}">Todas as ofertas</a></nav>
-</div></header>
+{TOPO}
 '''
 
 
@@ -341,7 +361,10 @@ AVISO = ('<p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produto
          'e não pela Internova. O preço pode mudar a qualquer momento na loja.</p>')
 
 
-def pagina_categoria(cat, slug, texto, lista, atualizado):
+AQUI = ' aria-current="page"'
+
+
+def pagina_categoria(cat, slug, texto, lista, todas):
     url = f"{SITE}categoria/{slug}/"
     n = len(lista)
     titulo = f"Ofertas de {cat} com desconto de verdade | Radar Internova"
@@ -350,29 +373,44 @@ def pagina_categoria(cat, slug, texto, lista, atualizado):
           "mainEntity": {"@type": "ItemList", "numberOfItems": n,
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + o["pg"], "name": o["t"][:150]}
                                              for i, o in enumerate(lista)]}}
-    corpo = ("".join(mini(o, "../../") for o in lista) if lista else
+    corpo = ("".join(mini(o, "../../", True) for o in lista) if lista else
              '<p class="vazio">Nenhuma oferta boa de verdade nesta categoria agora. Novas ofertas entram várias vezes por dia.</p>')
+    irmas = "".join(f'<a href="{u}"{AQUI if u == f"/categoria/{slug}/" else ""}><i style="background-image:url({foto(f, 160, 160)})"></i>{esc(c)}</a>'
+                    for c, u, f, _ in MENU)
+    # categoria com poucas ofertas não fica vazia: mostra as melhores das outras
+    outras = sorted((o for o in todas if o.get("cat") != cat), key=lambda o: -pct_de(o))[:8] if n < 5 else []
+    extra = (f'<section class="mais centro"><h2>Boas ofertas de outras categorias</h2><div class="minis grande">'
+             f'{"".join(mini(o, "../../", True) for o in outras)}</div></section>' if outras else "")
     return (cabeca(titulo, descricao, url, "../../", ld=ld) +
             f'''<main class="box">
-  <a class="voltar" href="../../">← Todas as ofertas</a> <span class="trilha">· <a href="../">Categorias</a></span>
-  <section class="cat-topo{' tema' if slug in TEMAS else ''}">{fotos_tema(slug)}<div class="pn"><span class="selo">{esc(cat)}</span><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume.</p><small>Atualizado em {esc(atualizado)}</small></div></section>
-  <div class="minis grande">{corpo}</div>
+  {caminho(("Categorias", "/categoria/"), (cat, ""))}
+  <section class="cat-topo{' tema' if slug in TEMAS else ''}{' com-ruru' if slug in RURU else ''}">{fotos_tema(slug)}{ruru_tema(slug, "../../")}<div class="pn"><span class="selo">{esc(cat)}</span><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume.</p></div></section>
+  <nav class="irmas" aria-label="Outras categorias">{irmas}</nav>
+  <div class="minis grande{' poucas' if n < 5 else ''}">{corpo}</div>
+  {extra}
   {AVISO}
 </main>
 ''' + rodape("../../"))
 
 
-def pagina_categorias(contagem, atualizado):
+def pagina_categorias(contagem):
     url = f"{SITE}categoria/"
-    itens = "".join(f'<a class="catbox" href="{s}/"><strong>{esc(c)}</strong><span>{contagem.get(c, 0)} ofertas agora</span></a>'
-                    for c, s, _ in CATS)
+    def legenda(nome):
+        if nome not in SLUG:  # página própria, fora das ofertas do robô
+            return "Cartas, latas e boxes"
+        n = contagem.get(nome, 0)
+        return f"{n} {'oferta' if n == 1 else 'ofertas'}" if n else "Sem ofertas agora"
+
+    # a categoria com mais ofertas abre o mosaico em tamanho dobrado
+    itens = "".join(f'<a href="{u}"><i style="background-image:url({foto(f, 900, 480)});background-position:{pos}"></i>'
+                    f"<strong>{esc(c)}</strong><span>{legenda(c)}</span></a>"
+                    for c, u, f, pos in sorted(MENU, key=lambda m: -contagem.get(m[0], 0)))
     return (cabeca("Categorias de ofertas | Radar Internova",
                    "Ofertas de beleza, casa, cozinha, moda, esporte, eletrônicos e mais, conferidas todo dia pelo Radar Internova.",
                    url, "../") +
             f'''<main class="box">
-  <a class="voltar" href="../">← Todas as ofertas</a>
-  <section class="cat-topo"><h1>Categorias</h1><p>Escolha uma categoria. Atualizado em {esc(atualizado)}.</p></section>
-  <div class="catboxes">{itens}</div>
+  <section class="cats-topo"><h1>O que você quer achar hoje?</h1><p>Escolha uma categoria e veja só o que está abaixo do preço de costume.</p></section>
+  <nav class="mosaico" aria-label="Categorias">{itens}</nav>
 </main>
 ''' + rodape("../"))
 
@@ -388,8 +426,8 @@ def pagina_encerrada(r, todas):
                    f'A oferta de {r["t"][:100]} acabou. Veja ofertas parecidas de agora no Radar Internova.',
                    url, "../../", robots="noindex, follow") +
             f'''<main class="box">
-  <a class="voltar" href="../../">← Todas as ofertas</a>
-  <section class="encerrada">{img}<div><h1>Essa oferta saiu do radar.</h1>
+  {caminho(("Todas as ofertas", "/"))}
+  <section class="encerrada">{img}<img class="ruru-enc" src="../../img/ruru/ruru-binoculo.webp" alt="" width="487" height="640"><div><h1>Essa oferta saiu do radar.</h1>
   <p><strong>{esc(r["t"])}</strong> chegou a {esc(brl(r["hoje"]))} até {esc(dd_mm(r["saiu"]))}. O desconto acabou ou o preço voltou ao normal.</p>{ver}</div></section>
   <section class="mais"><h2>Ofertas parecidas de agora</h2><div class="minis">{"".join(mini(x, "../../") for x in sug)}</div></section>
   {AVISO}
@@ -402,10 +440,9 @@ def main():
     hist = json.loads((RAIZ / "dados" / "historico.json").read_text(encoding="utf-8")).get("listings", {})
     try:
         atual = datetime.fromisoformat(dados.get("atualizado", ""))
-        atualizado = atual.strftime("%d/%m às %Hh%M")
         hoje = atual.date()
     except ValueError:
-        atualizado, hoje = "hoje", date.today()
+        hoje = date.today()
     corte = (hoje - timedelta(days=DIAS - 1)).isoformat()
 
     if PASTA.exists():
@@ -427,7 +464,7 @@ def main():
             dias.append((hoje.isoformat(), float(o["hoje"])))
         destino = RAIZ / o["pg"] / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(pagina(o, dias, atualizado, ativas), encoding="utf-8")
+        destino.write_text(pagina(o, dias, ativas), encoding="utf-8")
         urls.append(SITE + o["pg"])
 
     # ofertas que acabaram: a página fica no ar por DIAS_ENCERRADA dias, com sugestões (fora do sitemap)
@@ -457,9 +494,9 @@ def main():
         contagem[cat] = len(lista)
         destino = pasta_cat / slug / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(pagina_categoria(cat, slug, texto, lista, atualizado), encoding="utf-8")
+        destino.write_text(pagina_categoria(cat, slug, texto, lista, ativas), encoding="utf-8")
         urls.append(f"{SITE}categoria/{slug}/")
-    (pasta_cat / "index.html").write_text(pagina_categorias(contagem, atualizado), encoding="utf-8")
+    (pasta_cat / "index.html").write_text(pagina_categorias(contagem), encoding="utf-8")
     urls.insert(1, f"{SITE}categoria/")
     urls[1:1] = [f"{SITE}{p}/" for p in ("cupons", "pokemon") if (RAIZ / p / "index.html").exists()]
 

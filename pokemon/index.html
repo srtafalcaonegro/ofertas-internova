@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://ofertas.internova.com.br/pokemon/">
 <meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="../logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="../img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="../img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,16 +23,6 @@
 body{margin:0;background:var(--fundo);color:var(--tx);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .box{max-width:1240px;margin:0 auto;padding:0 20px}
-/* barra de cima */
-.barra{background:var(--vinho);color:#fff}
-.barra .box{display:flex;align-items:center;gap:18px;min-height:64px}
-.barra .logo img{height:30px;display:block}
-.barra .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}.barra .marca img{width:40px;height:40px;display:block;border-radius:9px;box-shadow:0 0 0 1px rgba(255,184,107,.35)}.barra .marca>span{display:flex;flex-direction:column}.barra .tag{font:500 11px 'JetBrains Mono',monospace;color:var(--pessego);margin-top:3px}
-.barra .sep{width:1px;height:26px;background:rgba(255,255,255,.25)}
-.barra .nome{font:700 17px 'Space Grotesk',sans-serif;letter-spacing:.2px}
-.barra nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
-.barra nav a{text-decoration:none;color:#f1dfe6}
-.barra nav a:hover{color:var(--pessego)}
 /* banner */
 .banner{background:linear-gradient(180deg,var(--vinho) 0,var(--vinho2) 100%);color:#fff;padding:22px 0 26px;border-top:1px solid rgba(255,255,255,.08)}
 .banner h1{font:700 clamp(26px,3.4vw,38px)/1.08 'Space Grotesk',sans-serif;margin:0 0 10px;max-width:760px}
@@ -43,7 +33,7 @@ a{color:inherit}
 .relampago{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:var(--pessego);color:var(--vinho);text-decoration:none;border-radius:12px;padding:10px 16px;font-size:15px}.relampago b{font-weight:800}.relampago svg{width:20px;height:20px;flex:none;fill:var(--vinho)}.relampago:hover{filter:brightness(1.05)}
 .selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 /* controles */
-.controles{position:sticky;top:0;z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
+.controles{position:sticky;top:var(--topo-h);z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
 .controles .box{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 400px}
 .chips button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
@@ -74,7 +64,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .of .btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px 14px;min-height:44px}
 .of .btn:hover{background:#43182d}
 .of .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
-.vazio{background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
+.vazio{grid-column:1/-1;background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
 .aviso{font-size:13px;color:var(--tx3);margin:18px 0 0}
 /* como funciona */
 .como{padding:48px 0 56px}
@@ -88,13 +78,8 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
 footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:#fff}
-@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
+@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.of{transition:none}.of:hover{transform:none}}
-
-.barra .busca{flex:1 1 320px;max-width:460px;margin-left:auto;position:relative}
-.barra .busca input{width:100%;font:500 16px Manrope,sans-serif;padding:10px 14px 10px 40px;border-radius:10px;border:0;background:#fff;color:var(--tx);min-height:42px}
-.barra .busca svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--tx3);fill:none;stroke-width:2.2}
-.barra nav{margin-left:0}
 .faixa{background:var(--vinho2);color:#ead6de;font-size:14px}
 .faixa .box{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:9px;padding-bottom:9px}
 .faixa b{color:#fff}
@@ -144,7 +129,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
 .voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
-@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
 </style>
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -154,16 +139,6 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 body{margin:0;background:var(--fundo);color:var(--tx);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .box{max-width:1240px;margin:0 auto;padding:0 20px}
-/* barra de cima */
-.barra{background:var(--vinho);color:#fff}
-.barra .box{display:flex;align-items:center;gap:18px;min-height:64px}
-.barra .logo img{height:30px;display:block}
-.barra .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}.barra .marca img{width:40px;height:40px;display:block;border-radius:9px;box-shadow:0 0 0 1px rgba(255,184,107,.35)}.barra .marca>span{display:flex;flex-direction:column}.barra .tag{font:500 11px 'JetBrains Mono',monospace;color:var(--pessego);margin-top:3px}
-.barra .sep{width:1px;height:26px;background:rgba(255,255,255,.25)}
-.barra .nome{font:700 17px 'Space Grotesk',sans-serif;letter-spacing:.2px}
-.barra nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
-.barra nav a{text-decoration:none;color:#f1dfe6}
-.barra nav a:hover{color:var(--pessego)}
 /* banner */
 .banner{background:linear-gradient(180deg,var(--vinho) 0,var(--vinho2) 100%);color:#fff;padding:22px 0 26px;border-top:1px solid rgba(255,255,255,.08)}
 .banner h1{font:700 clamp(26px,3.4vw,38px)/1.08 'Space Grotesk',sans-serif;margin:0 0 10px;max-width:760px}
@@ -174,7 +149,7 @@ a{color:inherit}
 .relampago{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:var(--pessego);color:var(--vinho);text-decoration:none;border-radius:12px;padding:10px 16px;font-size:15px}.relampago b{font-weight:800}.relampago svg{width:20px;height:20px;flex:none;fill:var(--vinho)}.relampago:hover{filter:brightness(1.05)}
 .selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 /* controles */
-.controles{position:sticky;top:0;z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
+.controles{position:sticky;top:var(--topo-h);z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
 .controles .box{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 400px}
 .chips button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
@@ -205,7 +180,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .of .btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px 14px;min-height:44px}
 .of .btn:hover{background:#43182d}
 .of .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
-.vazio{background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
+.vazio{grid-column:1/-1;background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
 .aviso{font-size:13px;color:var(--tx3);margin:18px 0 0}
 /* como funciona */
 .como{padding:48px 0 56px}
@@ -219,13 +194,8 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
 footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:#fff}
-@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
+@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.of{transition:none}.of:hover{transform:none}}
-
-.barra .busca{flex:1 1 320px;max-width:460px;margin-left:auto;position:relative}
-.barra .busca input{width:100%;font:500 16px Manrope,sans-serif;padding:10px 14px 10px 40px;border-radius:10px;border:0;background:#fff;color:var(--tx);min-height:42px}
-.barra .busca svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--tx3);fill:none;stroke-width:2.2}
-.barra nav{margin-left:0}
 .faixa{background:var(--vinho2);color:#ead6de;font-size:14px}
 .faixa .box{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:9px;padding-bottom:9px}
 .faixa b{color:#fff}
@@ -275,7 +245,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
 .voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
-@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
 </style>
 <style>
 .pk-banner .selos li b{color:var(--nova)}
@@ -311,15 +281,32 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .pk-banner .pk-painel{max-width:720px;background:rgba(20,8,14,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-color:rgba(255,255,255,.28)}
 @media(max-width:700px){.pk-banner{padding:150px 0 14px}.pk-fotos{bottom:auto;height:210px;grid-auto-flow:row;grid-template-columns:1fr 1fr;grid-auto-columns:auto}.pk-fotos .so-cel{display:block}}
 </style>
+<link rel="stylesheet" href="/topo.css">
+<script src="/topo.js" defer></script>
 </head>
 <body>
 
-<header class="barra">
-  <div class="box">
-    <a class="marca" href="../" aria-label="Radar Internova, início"><img src="../logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-    <nav aria-label="Seções"><a href="../">Todas as ofertas</a></nav>
+<!-- topo -->
+<header class="topo" id="topo">
+  <div class="tp-box">
+    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img class="ruru-rosto" src="/img/ruru/ruru-rosto.webp" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
+    <nav class="tp-nav" aria-label="Menu principal">
+      <a href="/">Início</a>
+      <button type="button" id="tpAbre" aria-expanded="false" aria-controls="tpPainel"><span class="tp-risco" aria-hidden="true"><i></i><i></i><i></i></span><span class="tp-g">Categorias</span><span class="tp-p">Menu</span><svg class="tp-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="/cupons/">Cupons</a>
+      <a href="/#como">Como funciona</a>
+    </nav>
+    <button type="button" class="tp-lupa" id="tpLupa" aria-expanded="false" aria-controls="tpBusca" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <form class="tp-busca" id="tpBusca" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" name="q" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></form>
   </div>
+  <div class="tp-painel" id="tpPainel"><div class="tp-rola"><div class="tp-dentro">
+    <ul class="tp-links"><li><a href="/">Início</a></li><li><a href="/cupons/">Cupons</a></li><li><a href="/#como">Como funciona</a></li></ul>
+    <p class="tp-tit">Categorias</p>
+    <ul class="tp-cats"><li style="--i:0"><a href="/categoria/beleza/"><i style="--foto:url(https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center 60%"></i><span>Beleza</span></a></li><li style="--i:1"><a href="/categoria/casa/"><i style="--foto:url(https://images.unsplash.com/photo-1698933787134-af2d451985c7?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Casa</span></a></li><li style="--i:2"><a href="/categoria/cozinha/"><i style="--foto:url(https://images.unsplash.com/photo-1584990347163-2b86b71390d6?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Cozinha</span></a></li><li style="--i:3"><a href="/categoria/moda/"><i style="--foto:url(https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Moda</span></a></li><li style="--i:4"><a href="/categoria/esporte/"><i style="--foto:url(https://images.unsplash.com/photo-1591311630200-ffa9120a540f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Esporte</span></a></li><li style="--i:5"><a href="/categoria/eletronicos/"><i style="--foto:url(https://images.unsplash.com/photo-1559743340-53fc2a036984?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Eletrônicos</span></a></li><li style="--i:6"><a href="/categoria/informatica/"><i style="--foto:url(https://images.unsplash.com/photo-1542315192-1f61a1792f33?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Informática</span></a></li><li style="--i:7"><a href="/categoria/ferramentas/"><i style="--foto:url(https://images.unsplash.com/photo-1683115099413-5b7d85c2950c?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Ferramentas</span></a></li><li style="--i:8"><a href="/categoria/brinquedos/"><i style="--foto:url(https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Brinquedos</span></a></li><li style="--i:9"><a href="/pokemon/"><i style="--foto:url(https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Pokémon</span></a></li><li style="--i:10"><a href="/categoria/bebe/"><i style="--foto:url(https://images.unsplash.com/photo-1766918780914-e19d9de76d85?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Bebê</span></a></li><li class="tp-todas" style="--i:11"><a href="/categoria/"><span>Ver todas <b aria-hidden="true">→</b></span></a></li></ul>
+  </div></div></div>
 </header>
+<div class="tp-fundo" id="tpFundo"></div>
+<!-- /topo -->
 
 <section class="banner pk-banner">
   <div class="pk-fotos" aria-hidden="true"><i class="" style="background-image:url(https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="" style="background-image:url(https://images.unsplash.com/photo-1647892591880-58c55fd726d8?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="" style="background-image:url(https://images.unsplash.com/photo-1666302936888-d41e661bc3dd?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i><i class="so-cel" style="background-image:url(https://images.unsplash.com/photo-1703023689160-ea94b0bc7dd3?auto=format&amp;fit=crop&amp;w=900&amp;q=70);background-position:center"></i></div>
@@ -333,7 +320,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <h2 class="sec">No preço sugerido ou abaixo</h2>
   <p class="pk-legenda">Preço sugerido = valor divulgado pela Copag para a versão nacional. Pode mudar sem aviso. 🔥 = abaixo do sugerido na última leitura.</p>
   <div class="pk-filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div>
-  <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
+  <div class="info"><span id="contagem"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
   <p class="aviso">Cada card mostra a loja que vende o produto. Estoque acaba rápido: confira preço e estoque na loja antes de comprar. <strong>#ad · Indicação Radar</strong></p>
 </main>
@@ -377,7 +364,6 @@ function mostra(k){
 fetch('../dados/pokemon_loja.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const l=(d.ofertas||[]).slice().sort((a,b)=>(b.abaixo-a.abaixo)||(a.hoje/a.sugerido-b.hoje/b.sugerido));
   todos=l; filtros(); mostra('todos');
-  if(d.atualizado) $('atualizado').textContent='Última leitura '+new Date(d.atualizado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 }).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar agora. Tente de novo em instantes.</p>';});
 </script>
 </body>

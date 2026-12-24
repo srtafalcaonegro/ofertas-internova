@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -24,28 +24,69 @@
 body{margin:0;background:var(--fundo);color:var(--tx);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .box{max-width:1240px;margin:0 auto;padding:0 20px}
-/* barra de cima */
-.barra{background:var(--vinho);color:#fff}
-.barra .box{display:flex;align-items:center;gap:18px;min-height:64px}
-.barra .logo img{height:30px;display:block}
-.barra .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;flex:none}.barra .marca img{width:40px;height:40px;display:block;border-radius:9px;box-shadow:0 0 0 1px rgba(255,184,107,.35)}.barra .marca>span{display:flex;flex-direction:column}.barra .tag{font:500 11px 'JetBrains Mono',monospace;color:var(--pessego);margin-top:3px}
-.barra .sep{width:1px;height:26px;background:rgba(255,255,255,.25)}
-.barra .nome{font:700 17px 'Space Grotesk',sans-serif;letter-spacing:.2px}
-.barra nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
-.barra nav a{text-decoration:none;color:#f1dfe6}
-.barra nav a:hover{color:var(--pessego)}
-/* banner */
-.banner{background:linear-gradient(180deg,var(--vinho) 0,var(--vinho2) 100%);color:#fff;padding:22px 0 26px;border-top:1px solid rgba(255,255,255,.08)}
-.banner h1{font:700 clamp(26px,3.4vw,38px)/1.08 'Space Grotesk',sans-serif;margin:0 0 10px;max-width:760px}
-.banner h1 span{color:var(--pessego)}
-.banner p{margin:0;color:#ead6de;max-width:640px;font-size:17px}
-.selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;padding:0;list-style:none}
-.selos li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
-.atalhos{display:flex;flex-wrap:wrap;gap:0 12px}.relampago[hidden]{display:none}
-.relampago{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:var(--pessego);color:var(--vinho);text-decoration:none;border-radius:12px;padding:10px 16px;font-size:15px}.relampago b{font-weight:800}.relampago svg{width:20px;height:20px;flex:none;fill:var(--vinho)}.relampago:hover{filter:brightness(1.05)}
-.selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* topo da página: frase + carrossel dos achados do dia */
+.hero{background:radial-gradient(900px 500px at 80% 30%,#5b2440,transparent),linear-gradient(160deg,var(--vinho),var(--vinho2));color:#fff;padding:46px 0 40px}
+/* frase, linha de apoio e botões têm a mesma largura (480px); o carrossel ocupa todo o resto.
+   O título começa na altura de "Achados do dia" e os botões terminam na base do cartão (34px = bolinhas). */
+.hero>.box{display:grid;grid-template-columns:480px minmax(0,1fr);gap:52px}
+.frase{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:34px;position:relative}
+.hero.sem>.box{grid-template-columns:1fr;justify-items:center;text-align:center}.hero.sem .achados{display:none}.hero.sem .frase{gap:20px;padding:0}
+.hero h1{font:700 68px/1.03 'Space Grotesk',sans-serif;letter-spacing:-.5px;margin:-8px 0 0 -3px}
+/* Ruru grande numa coluna só dela, entre a frase e o carrossel, com os pés na base do topo */
+.ruru-col{display:none}
+.ruru-cel{display:none}
+@media(min-width:961px){
+.hero:not(.sem)>.box{grid-template-columns:370px 150px minmax(0,1fr);gap:22px}
+.hero:not(.sem) h1{font-size:52px}
+.hero .txt p{margin-top:16px}
+.hero:not(.sem) .atalhos a{padding:0 16px}
+.hero:not(.sem) .atalhos .l{display:none}
+.ruru-col{display:block;position:relative;align-self:end;margin-bottom:-40px;padding-bottom:14px}
+.ruru-col img{display:block;width:100%;height:auto;position:relative;z-index:1;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.ruru-col::after{content:"";position:absolute;left:14%;right:14%;bottom:6px;height:22px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent)}
+.hero.sem .ruru-col{display:none}}
+@media(min-width:1200px){.hero:not(.sem)>.box{grid-template-columns:460px 240px minmax(0,1fr);gap:30px}.hero:not(.sem) h1{font-size:64px}.hero:not(.sem) .atalhos .l{display:inline}.hero:not(.sem) .atalhos a{padding:0 14px;font-size:14.5px}}
+@media(max-width:960px){
+.hero:not(.sem) .frase{display:grid;grid-template-columns:minmax(0,1fr) 106px;column-gap:10px;align-items:end;text-align:left}
+.hero:not(.sem) .frase .atalhos{grid-column:1/-1}
+.hero:not(.sem) .frase p{margin-left:0}
+.hero:not(.sem) h1{font-size:clamp(30px,8.4vw,44px)}
+.ruru-cel{display:block;width:106px;height:auto;grid-column:2;grid-row:1;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.hero.sem .ruru-cel{display:none}}
+.hero h1 i{font-style:normal;display:inline-block}.hero h1 span{display:block;color:var(--pessego)}
+.hero p{margin:0;font-size:17px;color:#ead6de;text-wrap:balance}
+.atalhos{display:flex;gap:10px}
+.atalhos a{display:flex;align-items:center;justify-content:center;gap:8px;flex:1 1 auto;min-height:50px;padding:0 12px;white-space:nowrap;font-size:15px;border:1.5px solid rgba(255,255,255,.5);border-radius:12px;font-weight:700;text-decoration:none;transition:background .2s}
+.atalhos a[hidden]{display:none}.atalhos a:hover{background:rgba(255,255,255,.1)}
+.atalhos .cheio{background:var(--pessego);border-color:var(--pessego);color:var(--vinho)}.atalhos .cheio:hover{background:#ffc88d}
+.atalhos svg{width:19px;height:19px;fill:currentColor}
+.ach-cab{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ach-cab h2{margin:0;font:700 20px 'Space Grotesk',sans-serif}
+.ach-cab div{display:flex;gap:8px}
+.ach-cab button{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid rgba(255,255,255,.35);border-radius:50%;background:none;color:#fff;cursor:pointer;transition:background .2s}
+.ach-cab button:hover{background:rgba(255,255,255,.14)}
+.ach-cab svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.trilho{display:flex;gap:16px;min-height:288px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;overscroll-behavior-x:contain}
+.trilho::-webkit-scrollbar{display:none}
+.ach{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:42% minmax(0,1fr);background:#fff;color:var(--tx);border-radius:20px;overflow:hidden}
+.ach .im{position:relative;display:block}.ach .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:16px}
+.ach .pc{position:absolute;z-index:1;top:14px;left:14px;background:var(--verde);color:#fff;font:800 17px Manrope,sans-serif;padding:5px 11px;border-radius:9px}
+.ach .d{display:flex;flex-direction:column;padding:20px 20px 20px 8px}
+.ach .loja{display:flex;justify-content:space-between;font-size:13px;font-weight:600;color:var(--tx3)}.ach .estrela{color:#b7791f}
+.ach h3{margin:6px 0 8px;font-size:17px;line-height:1.35;font-weight:600;min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ach h3 a{text-decoration:none}.ach h3 a:hover{text-decoration:underline}
+.ach .por{margin-top:auto;padding-top:8px;font:800 32px/1.2 Manrope,sans-serif;letter-spacing:-.5px}
+.ach .de{font-size:14px;color:var(--tx2)}.ach .eco{font-size:14px;font-weight:700;color:var(--verde)}
+.ach .btn{display:flex;align-items:center;justify-content:center;gap:7px;min-height:46px;margin-top:12px;border-radius:10px;background:var(--vinho);color:#fff;font-weight:700;text-decoration:none}
+.ach .btn:hover{background:#43182d}.ach .btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.4}
+.pontos{display:flex;justify-content:center;margin-top:8px}
+.pontos button{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.pontos button::before{content:"";width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.35);transition:width .3s,background .3s}
+.pontos [aria-current=true]::before{width:22px;background:var(--pessego)}
+@media(max-width:960px){.hero{padding:26px 0 18px}.hero>.box{grid-template-columns:minmax(0,1fr);gap:24px;text-align:center}.frase{display:block;padding:0}.hero h1{font-size:clamp(34px,6vw,50px);margin:0}.hero p{margin:10px auto 0;font-size:15px}.atalhos{justify-content:center;gap:9px;margin-top:18px}.atalhos a{flex:0 1 auto;padding:0 22px}.ach{text-align:left}.ach-cab{text-align:left}}
+@media(max-width:700px){.atalhos a{flex:1 1 auto;min-height:48px;padding:0 10px;font-size:14px;gap:7px}.atalhos .l{display:none}.trilho{min-height:236px}.ach{grid-template-columns:40% minmax(0,1fr)}.ach .im img{padding:10px}.ach .pc{top:10px;left:10px;font-size:14px}.ach .d{padding:14px 14px 14px 4px}.ach h3{font-size:14px;margin:4px 0}.ach .por{font-size:25px}.ach .de,.ach .eco{font-size:13px}.ach .btn{min-height:44px;font-size:14px;margin-top:9px}}
 /* controles */
-.controles{position:sticky;top:0;z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
+.controles{position:sticky;top:var(--topo-h);z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
 .controles .box{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:12px;padding-bottom:12px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 400px}
 .chips button{flex:none;font:600 14px Manrope,sans-serif;color:var(--tx2);background:#fff;border:1px solid var(--borda);border-radius:999px;padding:9px 15px;min-height:42px;cursor:pointer}
@@ -76,7 +117,8 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .of .btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px 14px;min-height:44px}
 .of .btn:hover{background:#43182d}
 .of .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
-.vazio{background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
+.ruru-vazio{display:block;width:110px;height:auto;margin:0 auto 10px}
+.vazio{grid-column:1/-1;background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
 .aviso{font-size:13px;color:var(--tx3);margin:18px 0 0}
 /* como funciona */
 .como{padding:48px 0 56px}
@@ -90,13 +132,8 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
 footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:#fff}.fcats a{text-decoration:none}.fcats a:hover{text-decoration:underline}
-@media(max-width:700px){.relampago{font-size:14px;padding:9px 13px}.relampago .l{display:none}.barra nav{display:none}.barra .box{gap:12px}.barra .logo img{height:24px}.barra .nome{font-size:16px}.barra .marca img{width:34px;height:34px}.banner{padding:20px 0 22px}.banner p{font-size:15px}.selos{gap:6px;margin-top:14px}.selos li{font-size:12px;padding:5px 10px}.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
+@media(max-width:700px){.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.of{transition:none}.of:hover{transform:none}}
-
-.barra .busca{flex:1 1 320px;max-width:460px;margin-left:auto;position:relative}
-.barra .busca input{width:100%;font:500 16px Manrope,sans-serif;padding:10px 14px 10px 40px;border-radius:10px;border:0;background:#fff;color:var(--tx);min-height:42px}
-.barra .busca svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:var(--tx3);fill:none;stroke-width:2.2}
-.barra nav{margin-left:0}
 .faixa{background:var(--vinho2);color:#ead6de;font-size:14px}
 .faixa .box{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:9px;padding-bottom:9px}
 .faixa b{color:#fff}
@@ -110,16 +147,16 @@ footer a{color:#fff}.fcats a{text-decoration:none}.fcats a:hover{text-decoration
 .filtros2 select.ativo{border-color:var(--vinho);box-shadow:0 0 0 1px var(--vinho)}
 .limpar{font:700 14px Manrope,sans-serif;color:var(--vinho);background:none;border:0;cursor:pointer;padding:8px;text-decoration:underline}
 h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
-.destaques{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
-.destaques .of{flex-direction:row}
-.destaques .of .img{width:42%;aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--borda)}
-.destaques .of .por{font-size:26px}
-.destaques .voto span{display:none}
+
+
+
+
+
 .intro{margin:26px 0 4px}.intro h1{font:700 clamp(26px,3.4vw,38px)/1.1 'Space Grotesk',sans-serif;margin:0 0 8px}.intro p{margin:0;color:var(--tx2);max-width:680px;font-size:17px}
 .of .quando{font-size:12px;color:var(--tx3)}
 .recado-link{background:none;border:0;padding:6px 0 0;margin:0;font:600 12px Manrope,sans-serif;color:var(--tx3);text-decoration:underline;text-underline-offset:2px;cursor:pointer;align-self:center}
 .recado-link:hover{color:var(--vinho)}.recado-link.inline{font-size:inherit;padding:0;color:inherit;font-weight:700}
-.destaques .recado-link{display:none}
+
 #recado{border:0;border-radius:16px;padding:0;max-width:440px;width:calc(100% - 32px);color:var(--tx);box-shadow:0 20px 60px rgba(42,15,28,.3)}
 #recado::backdrop{background:rgba(42,15,28,.45)}
 #recForm{padding:22px;display:flex;flex-direction:column;gap:12px;font:500 15px Manrope,sans-serif}
@@ -146,33 +183,59 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 .voto button[aria-pressed=true].sim{background:#e8f5ee;border-color:var(--verde);color:var(--verde)}
 .voto button[aria-pressed=true].fraco{background:#f3eef6;border-color:#6b3fa0;color:#6b3fa0}
 .voto button[aria-pressed=true].nao{background:#fff4e5;border-color:#b54708;color:#b54708}
-@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}.destaques{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}h2.sec{font-size:19px;margin:18px 0 10px}.barra .box{flex-wrap:wrap;padding-bottom:10px}.barra .busca{order:5;flex-basis:100%;max-width:none}.destaques .of{flex-direction:column}.destaques .of .img{width:auto;aspect-ratio:1;border-right:0;border-bottom:1px solid var(--borda)}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
+@media(max-width:700px){.faixa .box{font-size:12px;padding-top:6px;padding-bottom:6px}.faixa span:nth-child(2){display:none}.faixa span:first-child b~*{display:none}h2.sec{font-size:19px;margin:18px 0 10px}.voto span{display:none}.voto{gap:4px}.voto button{font-size:12px;white-space:nowrap;padding:6px 0!important;min-height:44px}.voto .l,.of .btn .l{display:none}.voto .c,.of .btn .c{display:inline}}
+@media(max-width:700px){.controles{position:static}}
+@media(min-width:701px){#tituloLista{scroll-margin-top:72px}}
+.fhora{flex-basis:100%;opacity:.75}
 </style>
 <!-- Contador de visitas GoatCounter: sem cookies e sem dados pessoais. Painel: https://radarinternova.goatcounter.com -->
 <script data-goatcounter="https://radarinternova.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Radar Internova","alternateName":"Radar Internova - buscador de ofertas","url":"https://ofertas.internova.com.br/","inLanguage":"pt-BR","description":"Buscador de ofertas da Shopee e do Mercado Livre. Compara o preço de hoje com o histórico de cada produto e mostra de onde vem cada desconto.","publisher":{"@type":"Organization","name":"Internova IT Services","url":"https://www.internova.com.br/","logo":"https://ofertas.internova.com.br/logo/og-radar.png"}}]}</script>
+<link rel="stylesheet" href="/topo.css">
+<script src="/topo.js" defer></script>
 </head>
 <body>
 
-<header class="barra">
-  <div class="box">
-    <a class="marca" href="./" aria-label="Radar Internova, início"><img src="logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
-    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></label>
-    <nav aria-label="Site da Internova"><a href="cupons/">Cupons</a><a href="pokemon/">Pokémon</a><a href="#como">Como funciona</a></nav>
+<!-- topo -->
+<header class="topo" id="topo">
+  <div class="tp-box">
+    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img class="ruru-rosto" src="/img/ruru/ruru-rosto.webp" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
+    <nav class="tp-nav" aria-label="Menu principal">
+      <a href="/">Início</a>
+      <button type="button" id="tpAbre" aria-expanded="false" aria-controls="tpPainel"><span class="tp-risco" aria-hidden="true"><i></i><i></i><i></i></span><span class="tp-g">Categorias</span><span class="tp-p">Menu</span><svg class="tp-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <a href="/cupons/">Cupons</a>
+      <a href="/#como">Como funciona</a>
+    </nav>
+    <button type="button" class="tp-lupa" id="tpLupa" aria-expanded="false" aria-controls="tpBusca" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <form class="tp-busca" id="tpBusca" action="/" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" name="q" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></form>
   </div>
+  <div class="tp-painel" id="tpPainel"><div class="tp-rola"><div class="tp-dentro">
+    <ul class="tp-links"><li><a href="/">Início</a></li><li><a href="/cupons/">Cupons</a></li><li><a href="/#como">Como funciona</a></li></ul>
+    <p class="tp-tit">Categorias</p>
+    <ul class="tp-cats"><li style="--i:0"><a href="/categoria/beleza/"><i style="--foto:url(https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center 60%"></i><span>Beleza</span></a></li><li style="--i:1"><a href="/categoria/casa/"><i style="--foto:url(https://images.unsplash.com/photo-1698933787134-af2d451985c7?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Casa</span></a></li><li style="--i:2"><a href="/categoria/cozinha/"><i style="--foto:url(https://images.unsplash.com/photo-1584990347163-2b86b71390d6?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Cozinha</span></a></li><li style="--i:3"><a href="/categoria/moda/"><i style="--foto:url(https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Moda</span></a></li><li style="--i:4"><a href="/categoria/esporte/"><i style="--foto:url(https://images.unsplash.com/photo-1591311630200-ffa9120a540f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Esporte</span></a></li><li style="--i:5"><a href="/categoria/eletronicos/"><i style="--foto:url(https://images.unsplash.com/photo-1559743340-53fc2a036984?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Eletrônicos</span></a></li><li style="--i:6"><a href="/categoria/informatica/"><i style="--foto:url(https://images.unsplash.com/photo-1542315192-1f61a1792f33?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Informática</span></a></li><li style="--i:7"><a href="/categoria/ferramentas/"><i style="--foto:url(https://images.unsplash.com/photo-1683115099413-5b7d85c2950c?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Ferramentas</span></a></li><li style="--i:8"><a href="/categoria/brinquedos/"><i style="--foto:url(https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Brinquedos</span></a></li><li style="--i:9"><a href="/pokemon/"><i style="--foto:url(https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Pokémon</span></a></li><li style="--i:10"><a href="/categoria/bebe/"><i style="--foto:url(https://images.unsplash.com/photo-1766918780914-e19d9de76d85?auto=format&amp;fit=crop&amp;w=420&amp;h=260&amp;q=70);background-position:center"></i><span>Bebê</span></a></li><li class="tp-todas" style="--i:11"><a href="/categoria/"><span>Ver todas <b aria-hidden="true">→</b></span></a></li></ul>
+  </div></div></div>
 </header>
+<div class="tp-fundo" id="tpFundo"></div>
+<!-- /topo -->
 
-<section class="banner">
+<section class="hero" id="hero">
   <div class="box">
-    <h1>Os melhores descontos. <span>Nós vasculhamos e encontramos pra você.</span></h1>
-    <p>Reunimos as melhores ofertas da Shopee e do Mercado Livre e mostramos de onde vem cada desconto.</p>
-    <ul class="selos">
-      <li><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>Preço conferido: comparado com o histórico do produto</li>
-      <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Desconto da loja: de 50% a 80% off</li>
-      <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Compra direto na loja</li>
-    </ul>
-    <div class="atalhos"><a class="relampago" href="cupons/"><svg viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span><b>Cupons do Mercado Livre</b> <span class="l">Por categoria, com prazo</span></span><span aria-hidden="true">→</span></a>
-    <a class="relampago" id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b>Ofertas relâmpago da Shopee</b> <span class="l">Mudam ao longo do dia. Veja as de agora</span></span><span aria-hidden="true">→</span></a></div>
+    <div class="frase">
+      <div class="txt"><h1><i>O radar captou</i> <i>preço bom?</i> <span>Veio pra cá!</span></h1>
+      <p>Ofertas da Shopee e do Mercado Livre reunidas num lugar só.</p></div>
+      <img class="ruru-cel" src="img/ruru/ruru-apontando.webp" alt="" width="591" height="640">
+      <div class="atalhos"><a class="cheio" href="cupons/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span>Cupons<span class="l"> do Mercado Livre</span></span></a>
+      <a id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Relâmpago da Shopee</a></div>
+    </div>
+    <div class="ruru-col" aria-hidden="true"><img src="img/ruru/ruru-apontando.webp" alt="" width="591" height="640"></div>
+    <section class="achados" id="achados" aria-roledescription="carrossel" aria-labelledby="tAch">
+      <div class="ach-cab"><h2 id="tAch">Achados do dia</h2><div>
+        <button type="button" id="achPausa" aria-label="Pausar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
+        <button type="button" id="achAntes" aria-label="Achado anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button type="button" id="achDepois" aria-label="Próximo achado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
+      <div class="trilho" id="trilho"></div>
+      <div class="pontos" id="pontos"></div>
+    </section>
   </div>
 </section>
 
@@ -200,12 +263,8 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 </div>
 
 <main class="box">
-  <section id="blocoDestaques">
-    <h2 class="sec">Destaques do dia</h2>
-    <div class="destaques" id="destaques"></div>
-  </section>
   <h2 class="sec" id="tituloLista">Todas as ofertas</h2>
-  <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
+  <div class="info"><span id="contagem"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
   <p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas lojas. Confira preço e estoque na loja antes de comprar.</p>
 </main>
@@ -247,6 +306,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
     <span>© 2026 Internova IT Services</span>
     <span class="fcats"><a href="categoria/">Categorias</a>: <a href="categoria/beleza/">Beleza</a> · <a href="categoria/casa/">Casa</a> · <a href="categoria/cozinha/">Cozinha</a> · <a href="categoria/moda/">Moda</a> · <a href="categoria/esporte/">Esporte</a> · <a href="categoria/eletronicos/">Eletrônicos</a> · <a href="categoria/informatica/">Informática</a> · <a href="categoria/brinquedos/">Brinquedos</a> · <a href="categoria/bebe/">Bebê</a> · <a href="categoria/ferramentas/">Ferramentas</a></span>
     <span><a href="https://www.internova.com.br/">www.internova.com.br</a></span>
+    <span class="fhora" id="atualizado"></span>
   </div>
 </footer>
 
@@ -256,7 +316,9 @@ const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const semAcento=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-const f={ordem:'melhores',cat:'Todas',loja:'',data:'',busca:''};
+// busca feita na barra de outra página chega como /?q=
+const f={ordem:'melhores',cat:'Todas',loja:'',data:'',busca:new URLSearchParams(location.search).get('q')||''};
+$('busca').value=f.busca;
 let ofertas=[];
 // Votos ficam no Supabase (projeto buscador-de-ofertas). A chave abaixo é a pública
 // (publishable): só deixa chamar votar() e contagens(); a tabela fica fechada.
@@ -311,11 +373,8 @@ function filtradas(){
 function desenha(){
   const filtrando=f.cat!=='Todas'||f.loja||f.data||f.busca.trim();
   const l=filtradas().sort((a,b)=>(emVerificacao(a)-emVerificacao(b))||ordens[f.ordem](a,b));
-  const top=filtrando?[]:ofertas.filter(o=>!emVerificacao(o)).sort(ordens.melhores).slice(0,3);
-  $('blocoDestaques').hidden=!top.length||ofertas.length<6;
-  $('destaques').innerHTML=top.map(cartao).join('');
   $('tituloLista').textContent=f.busca.trim()?`Resultados para "${f.busca.trim()}"`:filtrando?'Ofertas filtradas':'Todas as ofertas';
-  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhuma oferta com esses filtros agora. Novas ofertas a cada 6 horas.</p>';
+  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio"><img class="ruru-vazio" src="img/ruru/ruru-lupa.webp" alt="" width="516" height="640">A Ruru procurou e não achou nada com esses filtros agora. Novas ofertas a cada 6 horas.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'oferta':'ofertas'}`;
   document.querySelectorAll('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===f.cat));
   document.querySelectorAll('#abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.o===f.ordem));
@@ -331,13 +390,51 @@ function monta(d){
   if(d.relampago&&/^https:\/\/s\.shopee\.com\.br\//.test(d.relampago)){const a=$('relampago');a.href=d.relampago;a.hidden=false;}
   if(d.atualizado){const h=Math.max(0,Math.round((Date.now()-new Date(d.atualizado))/36e5));
     $('atualizado').textContent='Preços conferidos '+(h<1?'há menos de 1 hora':h===1?'há 1 hora':'há '+h+' horas');}
+  achados();
   desenha();
+}
+// Carrossel do topo: os 8 melhores descontos de agora (mesma nota da aba "Melhores"), no máximo 2 por categoria.
+function achados(){
+  const n={},l=ofertas.filter(o=>o.img&&!emVerificacao(o)).sort(ordens.melhores).filter(o=>(n[o.cat]=(n[o.cat]||0)+1)<=2).slice(0,8);
+  if(l.length<3){$('hero').classList.add('sem');return;}
+  const T=$('trilho'),total=l.length;
+  T.innerHTML=l.map((o,i)=>{const alvo=esc(o.pg||o.link),no=/^Mercado/.test(o.loja)?'no':'na';
+    return `<article class="ach" aria-roledescription="oferta" aria-label="${i+1} de ${total}"><a class="im" href="${alvo}" tabindex="-1" aria-hidden="true"><span class="pc">-${pct(o)}%</span><img src="${esc(o.img)}" alt=""${i?' loading="lazy"':''}></a><div class="d">
+    <div class="loja"><span>${esc(o.loja)}</span>${o.nota?`<span class="estrela">★ ${esc(String(o.nota).replace('.',','))}</span>`:''}</div>
+    <h3><a href="${alvo}">${esc(o.t)}</a></h3>
+    <div class="por">${brl(o.hoje)}</div><div class="de">${o.conferido===false?'Preço cheio na loja':'Costuma custar'} <s>${brl(o.costume)}</s></div><div class="eco">Economia de ${brl(eco(o))}</div>
+    <a class="btn" href="${esc(o.link)}" target="_blank" rel="sponsored nofollow noopener">Ver ${no} ${esc(o.loja)}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article>`;}).join('');
+  // cópia do primeiro no fim: a volta ao começo continua andando para o mesmo lado
+  const copia=T.firstElementChild.cloneNode(true);copia.inert=true;copia.setAttribute('aria-hidden','true');T.append(copia);
+  $('pontos').innerHTML=l.map((o,i)=>`<button type="button" data-i="${i}" aria-label="Achado ${i+1} de ${total}"></button>`).join('');
+  const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let i=0,parado=calmo,emCima=false,visivel=true,relogio;
+  const passo=()=>T.children[1].offsetLeft-T.children[0].offsetLeft;
+  const pula=k=>T.scrollTo({left:k*passo(),behavior:'instant'});
+  const marca=()=>document.querySelectorAll('#pontos button').forEach((b,k)=>b.setAttribute('aria-current',k===i%total));
+  function vai(k){
+    if(k<0){pula(total);k=total-1;}else if(k>total){pula(0);k=1;}
+    i=k;T.scrollTo({left:k*passo(),behavior:calmo?'instant':'smooth'});marca();conta();
+  }
+  function conta(){clearInterval(relogio);if(!parado)relogio=setInterval(()=>{if(!emCima&&visivel&&!document.hidden)vai(i+1);},4500);}
+  function pausa(sim){parado=sim;const b=$('achPausa');b.setAttribute('aria-label',sim?'Continuar passando':'Pausar');b.querySelector('path').setAttribute('d',sim?'M8 5.5v13l10-6.5z':'M9 6v12M15 6v12');conta();}
+  let fim;T.addEventListener('scroll',()=>{clearTimeout(fim);fim=setTimeout(()=>{i=Math.round(T.scrollLeft/passo());if(i>=total){i=0;pula(0);}marca();},140);},{passive:true});
+  const A=$('achados');
+  A.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')emCima=true;});A.addEventListener('pointerleave',()=>{emCima=false;});
+  A.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))emCima=true;});A.addEventListener('focusout',()=>{emCima=false;});
+  T.addEventListener('touchstart',()=>{emCima=true;},{passive:true});T.addEventListener('touchend',()=>{emCima=false;conta();},{passive:true});
+  new IntersectionObserver(e=>{visivel=e[0].isIntersecting;}).observe(T);
+  addEventListener('resize',()=>pula(i));
+  $('achDepois').onclick=()=>vai(i+1);$('achAntes').onclick=()=>vai(i-1);$('achPausa').onclick=()=>pausa(!parado);
+  $('pontos').onclick=e=>{const b=e.target.closest('button');if(b)vai(+b.dataset.i);};
+  pausa(parado);marca();
 }
 $('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f.cat=b.dataset.c;desenha();}});
 $('abas').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f.ordem=b.dataset.o;desenha();}});
 $('loja').addEventListener('change',e=>{f.loja=e.target.value;desenha();});
 $('data').addEventListener('change',e=>{f.data=e.target.value;desenha();});
 $('busca').addEventListener('input',e=>{f.busca=e.target.value;desenha();});
+$('tpBusca').addEventListener('submit',e=>{e.preventDefault();$('busca').blur();$('tituloLista').scrollIntoView();});
 $('limpar').addEventListener('click',()=>{Object.assign(f,{cat:'Todas',loja:'',data:'',busca:''});$('busca').value='';$('loja').value='';$('data').value='';desenha();});
 // Conta no GoatCounter cada clique em "Ver na loja" (só o produto e a loja, nada de quem clicou).
 document.addEventListener('click',e=>{if(e.target.closest('#relampago')&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-relampago',title:'Clique: ofertas relâmpago Shopee',event:true});});
@@ -355,7 +452,7 @@ $('recForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormDa
 Promise.all([fetch('ofertas.json',{cache:'no-store'}).then(r=>r.json()),rpc('contagens').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,c])=>{
   const m={};c.forEach(x=>m[x.oferta_id]=x);
   (d.ofertas||[]).forEach(o=>{const x=m[o.id];if(x){o.compras=x.compras;o.naovale=x.naovale;o.avisos=x.avisos;}});
-  monta(d);}).catch(()=>{$('grade').innerHTML='<p class="vazio">Não deu pra carregar as ofertas agora. Tente de novo em instantes.</p>';});
+  monta(d);if(f.busca.trim())$('tituloLista').scrollIntoView();}).catch(()=>{$('hero').classList.add('sem');$('grade').innerHTML='<p class="vazio">Não deu pra carregar as ofertas agora. Tente de novo em instantes.</p>';});
 }
 </script>
 </body>
