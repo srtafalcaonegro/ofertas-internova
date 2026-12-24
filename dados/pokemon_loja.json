@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T03:36-03:00",
+ "atualizado": "2026-12-24T05:25-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -70,19 +70,6 @@
    "loja": "Amazon"
   },
   {
-   "id": "mlpoke:MLBU5565855379",
-   "t": "Pokémon Baralho Batalha Espeon Ex 2026 1 Peça Português",
-   "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 115.99,
-   "sugerido": 115.99,
-   "abaixo": false,
-   "link": "https://meli.la/31Qihcq",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_969525-MLB116210706216_092026-AB-pokemon-baralho-batalha-espeon-ex-2026-1-peca-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:35",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
    "id": "mlpoke:MLB79394681",
    "t": "Pokémon Celebração de 30 anos – Blister Triplo com Adesivo Lucario",
    "tipo": "Blister triplo",
@@ -106,97 +93,6 @@
    "img": "https://http2.mlstatic.com/D_Q_NP_2X_775851-MLB117431231768_102026-AB-lata-pokemon-umbreon-2026-celebraco-de-30-anos-portugus.webp",
    "ultima": false,
    "desde": "2026-12-24T03:36:37",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5565853333",
-   "t": "Minilata Pokémon Lata Mewtwo 2026 Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/14yTVkR",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_924171-MLB119031693807_102026-AB-minilata-pokemon-lata-mewtwo-2026-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:37",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5565855045",
-   "t": "Lata Pokémon Moltres Celebração De 30 Anos Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/292Hi2M",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_707865-MLB119031752521_102026-AB-lata-pokemon-moltres-celebraco-de-30-anos-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:38",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5612542796",
-   "t": "Pokémon Celebração 30 Anos Minilata Espeon Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/1KQxv25",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_792479-MLB117431811666_102026-AB-pokemon-celebraco-30-anos-minilata-espeon-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:39",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5612533650",
-   "t": "Pokémon Celebração De 30 Anos Minilata Toxtricity Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/2SxWigi",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_884382-MLB119031664865_102026-AB-pokemon-celebraco-de-30-anos-minilata-toxtricity-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:39",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5565853669",
-   "t": "Minilata Pokémon Zapdos Celebração De 30 Anos 2026 Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/1mNefoJ",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_714937-MLB119030865559_102026-AB-minilata-pokemon-zapdos-celebraco-de-30-anos-2026-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:40",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5911160559",
-   "t": "Pokémon Lata Pikachu 30 Anos Celebração Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/1FWqRjs",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_644395-MLB121275774819_112026-AB-pokemon-lata-pikachu-30-anos-celebraco-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:40",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5565864237",
-   "t": "Pokémon Lata Mew 30 Anos Celebração 2026 Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/1k3kv5X",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_969101-MLB119030214627_102026-AB-pokemon-lata-mew-30-anos-celebraco-2026-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-24T03:36:41",
    "loja": "Loja Oficial Pokémon · Mercado Livre"
   }
  ]
