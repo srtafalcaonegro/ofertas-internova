@@ -48,6 +48,11 @@
 .meia p{margin:0 0 8px}
 .meia ol{margin:0;padding-left:20px}
 .meia li{margin:3px 0}
+.meia a{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;background:var(--pessego);color:var(--vinho);font-weight:800;font-size:16px;text-decoration:none;border-radius:10px;min-height:48px;padding:0 22px}
+.meia a:hover{filter:brightness(1.06)}
+.meia a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.meia svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.4}
+@media(max-width:600px){.meia a{display:flex}}
 .usar{margin:30px 0 0}
 .usar h2{font:700 22px 'Space Grotesk',sans-serif;color:var(--vinho);margin:0 0 10px}
 .usar ol{margin:0;padding-left:22px;color:var(--tx2);max-width:720px}
@@ -120,13 +125,15 @@ function meiaNoite(m){
   const zero=new Date(m.dia+'T00:00:00-03:00').getTime()+864e5,agora=Date.now(),el=$('meia');
   if(!(agora>=zero-864e5&&agora<zero+6e5)){el.hidden=true;return;}
   const menu=esc(m.menu||'Cupons');
+  const botao=/^https:\/\/meli\.la\/\w+$/.test(m.link||'')?`<a href="${esc(m.link)}" target="_blank" rel="sponsored nofollow noopener">Abrir o Mercado Livre<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:'';
   el.innerHTML=agora<zero?`<h2><span class="junto">Cupom da meia-noite:</span> <span class="junto">${esc(m.valor?brl(m.valor)+' OFF':'resgate até 23h59')}</span></h2>
   <p>Resgate hoje até 23h59 para usar a partir da 0h. Costuma acabar em cerca de 10 minutos.</p>
-  <ol><li>Abra o app do Mercado Livre e toque em "Mais", no rodapé.</li><li>Entre em "${menu}" e resgate o cupom.</li><li>Deixe o carrinho pronto e finalize à 0h. Confira o desconto antes de pagar.</li></ol>`
-  :`<h2>O cupom da <span class="junto">meia-noite</span> já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>`;
+  <ol><li>Pelo celular, abra o app do Mercado Livre e toque em "Mais", no rodapé.</li><li>Entre em "${menu}" e resgate o cupom.</li><li>Deixe o carrinho pronto e finalize à 0h. Confira o desconto antes de pagar.</li></ol>${botao}`
+  :`<h2>O cupom da <span class="junto">meia-noite</span> já está valendo</h2><p>Só funciona para quem resgatou até 23h59. Finalize a compra agora e confira o desconto antes de pagar.</p>${botao}`;
   el.hidden=false;
   setTimeout(()=>meiaNoite(m),(agora<zero?zero:zero+6e5)-agora+500);
 }
+$('meia').addEventListener('click',e=>{if(e.target.closest('a')&&window.goatcounter&&goatcounter.count)goatcounter.count({path:'clique-cupom/meia-noite',title:'Clique cupom: meia-noite',event:true});});
 fetch('../dados/cupom_meia_noite.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(m=>m&&m.dia&&meiaNoite(m)).catch(()=>{});
 fetch('../dados/cupons.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const horas=(Date.now()-new Date(d.atualizado))/36e5;
