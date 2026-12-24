@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "robo-ofertas"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A ofertas.json dados/historico.json oferta sitemap.xml
+          git add -A ofertas.json dados/historico.json dados/paginas.json oferta categoria sitemap.xml
           git diff --cached --quiet && exit 0
           git commit -m "Ofertas atualizadas"
           for i in 1 2 3; do
