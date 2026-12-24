@@ -84,3 +84,10 @@ html{scrollbar-gutter:stable;scroll-padding-top:calc(var(--topo-h) + 14px)}
 
 /* Ruru: rostinho no lugar do ícone do radar (prévia) */
 .tp-marca img.ruru-rosto{background:#3a1526;object-fit:cover}
+
+/* Instagram da Ruru: rodapé de todas as páginas e fim do menu (endereço em robo/topo.py) */
+.insta{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.insta svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tp-insta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:14px 0 0;color:#d9c3cc}
+.tp-insta .insta{min-height:44px;color:#ffb86b}
+.tp-insta .insta:hover{text-decoration:underline}

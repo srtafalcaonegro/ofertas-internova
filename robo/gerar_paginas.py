@@ -16,7 +16,7 @@ import unicodedata
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from topo import HEAD, MENU, TOPO, foto
+from topo import HEAD, INSTA, MENU, TOPO, foto
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://ofertas.internova.com.br/"
@@ -296,7 +296,7 @@ def pagina(o, dias, todas=()):
   </form>
 </dialog>
 
-<footer><div class="box"><span>© 2026 Internova IT Services</span><span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>
+<footer><div class="box"><span>© 2026 Internova IT Services</span>{INSTA}<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>
 <script src="../../radar.js" defer></script>
 </body>
 </html>
@@ -354,7 +354,7 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 def rodape(raiz):
     cats = " · ".join(link_cat(c, raiz) for c, _, _ in CATS)
     return (f'<footer><div class="box"><span>© 2026 Internova IT Services</span><span class="fcats">{cats}</span>'
-            '<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>\n</body>\n</html>\n')
+            f'{INSTA}<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>\n</body>\n</html>\n')
 
 
 AVISO = ('<p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas próprias lojas, '
