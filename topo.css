@@ -40,7 +40,7 @@ html{scrollbar-gutter:stable;scroll-padding-top:calc(var(--topo-h) + 14px)}
 .tp-cats a{position:relative;display:flex;align-items:flex-end;height:118px;border-radius:14px;overflow:hidden;background:#54233a;isolation:isolate}
 .tp-cats i{position:absolute;inset:0;z-index:-2;background-size:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .topo.fotos .tp-cats i{background-image:var(--foto)}
-.tp-cats a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(30,8,20,.05) 25%,rgba(30,8,20,.86))}
+.tp-cats a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(30,8,20,.05) 15%,rgba(30,8,20,.62) 62%,rgba(30,8,20,.9))}
 .tp-cats a::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:box-shadow .2s}
 .tp-cats a:hover i{transform:scale(1.08)}
 .tp-cats a:hover::after,.tp-cats a[aria-current]::after{box-shadow:inset 0 0 0 2px #ffb86b}

@@ -366,7 +366,7 @@ def pagina_categoria(cat, slug, texto, lista, todas):
     irmas = "".join(f'<a href="{u}"{AQUI if u == f"/categoria/{slug}/" else ""}><i style="background-image:url({foto(f, 160, 160)})"></i>{esc(c)}</a>'
                     for c, u, f, _ in MENU)
     # categoria com poucas ofertas não fica vazia: mostra as melhores das outras
-    outras = sorted((o for o in todas if o.get("cat") != cat), key=lambda o: -pct_de(o))[:10] if n < 5 else []
+    outras = sorted((o for o in todas if o.get("cat") != cat), key=lambda o: -pct_de(o))[:8] if n < 5 else []
     extra = (f'<section class="mais centro"><h2>Boas ofertas de outras categorias</h2><div class="minis grande">'
              f'{"".join(mini(o, "../../", True) for o in outras)}</div></section>' if outras else "")
     return (cabeca(titulo, descricao, url, "../../", ld=ld) +

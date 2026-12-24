@@ -131,7 +131,7 @@ footer a{color:#fff}
 .mosaico a{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;height:210px;padding:18px;border-radius:18px;color:#fff;text-decoration:none;background:var(--vinho2);box-shadow:0 14px 30px -20px rgba(42,15,28,.7)}
 .mosaico a:first-child{grid-column:span 2}
 .mosaico i{position:absolute;inset:0;z-index:-2;background-size:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.mosaico a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(30,8,20,0) 30%,rgba(30,8,20,.88))}
+.mosaico a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(30,8,20,0) 20%,rgba(30,8,20,.62) 68%,rgba(30,8,20,.9))}
 .mosaico a:hover i{transform:scale(1.07)}
 .mosaico strong{font:700 22px/1.2 'Space Grotesk',sans-serif}.mosaico a:first-child strong{font-size:28px}
 .mosaico span{margin-top:3px;font-size:14px;font-weight:600;color:#f6e3ea}
