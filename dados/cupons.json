@@ -1,0 +1,447 @@
+{
+ "atualizado": "2026-12-24T00:22-03:00",
+ "cupons": [
+  {
+   "id": "14305331",
+   "pct": 30,
+   "reais": null,
+   "nome": "Asmodee",
+   "cat": "Brinquedos e bebê",
+   "min": 49.9,
+   "max": 100,
+   "fim": "2026-12-26T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_822006-MLA112717961505_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_717475-MLB110645740782_052026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_796938-MLA107746852916_032026-V.webp"
+   ],
+   "link": "https://meli.la/2ksQLLx"
+  },
+  {
+   "id": "14548284",
+   "pct": 30,
+   "reais": null,
+   "nome": "Liquidação",
+   "cat": "Outros",
+   "min": null,
+   "max": 10000,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_749929-MLA92688562948_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_603805-MLA109504354296_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_977681-MLA95967851791_102025-V.webp"
+   ],
+   "link": "https://meli.la/1uym1So"
+  },
+  {
+   "id": "14275319",
+   "pct": 25,
+   "reais": null,
+   "nome": "Pampers",
+   "cat": "Brinquedos e bebê",
+   "min": 199,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_713679-MLA122505870522_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_748978-MLA99449654790_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_922177-MLA124125088261_122026-V.webp"
+   ],
+   "link": "https://meli.la/19mAzGX"
+  },
+  {
+   "id": "14959488",
+   "pct": 25,
+   "reais": null,
+   "nome": "Higiene",
+   "cat": "Beleza",
+   "min": 69.99,
+   "max": 50,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_868166-MLA90028576901_082025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_977288-MLA120808487735_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_807972-MLA99362419830_112025-V.webp"
+   ],
+   "link": "https://meli.la/24FGd6Y"
+  },
+  {
+   "id": "15107964",
+   "pct": 25,
+   "reais": null,
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 79,
+   "max": 30,
+   "fim": "2027-01-07T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_662496-MLA100046561525_122025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_795660-MLA113215871956_072026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_699275-MLB110843373785_042026-V.webp"
+   ],
+   "link": "https://meli.la/2y3C7TQ"
+  },
+  {
+   "id": "13265663",
+   "pct": 20,
+   "reais": null,
+   "nome": "Converse",
+   "cat": "Moda",
+   "min": 79,
+   "max": 150,
+   "fim": "2027-02-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_629375-MLB113711474297_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_710902-MLA92599074313_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_870291-MLB113457970556_072026-V.webp"
+   ],
+   "link": "https://meli.la/2ojSLk6"
+  },
+  {
+   "id": "13979851",
+   "pct": 20,
+   "reais": null,
+   "nome": "Casa",
+   "cat": "Casa",
+   "min": 69.9,
+   "max": 15,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_798191-MLA99474077760_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_764625-MLA112051292545_052026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_934789-MLA109240593302_042026-V.webp"
+   ],
+   "link": "https://meli.la/31K2qoV"
+  },
+  {
+   "id": "16003904",
+   "pct": 20,
+   "reais": null,
+   "nome": "Natura (loja oficial)",
+   "cat": "Beleza",
+   "min": 49,
+   "max": 70,
+   "fim": "2027-01-05T02:59:59Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_647189-MLU75941793903_042024-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_922958-MLA122300837565_112026-V.webp",
+    "https://http2.mlstatic.com/D_941452-MLB116750697254_092026-V.webp"
+   ],
+   "link": "https://meli.la/1vX8Bgx"
+  },
+  {
+   "id": "13900449",
+   "pct": 18,
+   "reais": null,
+   "nome": "Produtos selecionados",
+   "cat": "Outros",
+   "min": null,
+   "max": 500,
+   "fim": "2027-06-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_999423-MLB116618944515_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_686428-MLA111383803337_052026-V.webp",
+    "https://http2.mlstatic.com/D_773138-MLB122981722285_122026-V.webp"
+   ],
+   "link": "https://meli.la/1ck4vCH"
+  },
+  {
+   "id": "14304951",
+   "pct": 15,
+   "reais": null,
+   "nome": "Kits de perfume",
+   "cat": "Beleza",
+   "min": 10,
+   "max": 300,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_677383-MLB110464558497_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_942798-MLB119936584680_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_860171-MLB121463131731_112026-V.webp"
+   ],
+   "link": "https://meli.la/129fan8"
+  },
+  {
+   "id": "14990764",
+   "pct": 15,
+   "reais": null,
+   "nome": "Seleção de Brinquedos e bebê",
+   "cat": "Brinquedos e bebê",
+   "min": 79,
+   "max": 30,
+   "fim": "2027-01-01T03:00:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_642268-MLA122508998974_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_744705-MLB123459976547_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_930984-MLA115093589860_082026-V.webp"
+   ],
+   "link": "https://meli.la/2y3Xiy8"
+  },
+  {
+   "id": "15036220",
+   "pct": 15,
+   "reais": null,
+   "nome": "Yopro",
+   "cat": "Mercado",
+   "min": 100,
+   "max": 50,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_953528-MLA112540456984_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_869407-MLA93306563393_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_731813-MLA120801257413_112026-V.webp"
+   ],
+   "link": "https://meli.la/1exGD3g"
+  },
+  {
+   "id": "16024273",
+   "pct": 15,
+   "reais": null,
+   "nome": "NIVEA",
+   "cat": "Beleza",
+   "min": 9.9,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_974841-MLA121137466497_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_839368-MLA92714224663_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_829918-MLA106000833011_012026-V.webp"
+   ],
+   "link": "https://meli.la/29H57M5"
+  },
+  {
+   "id": "14221127",
+   "pct": null,
+   "reais": 400,
+   "nome": "Informática",
+   "cat": "Informática",
+   "min": 2999,
+   "max": 400,
+   "fim": "2027-01-01T02:00:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_987739-MLA119181907710_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_945754-MLA119184315516_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_626515-MLA120882678533_112026-V.webp"
+   ],
+   "link": "https://meli.la/16wv7bZ"
+  },
+  {
+   "id": "14284461",
+   "pct": 12,
+   "reais": null,
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 99,
+   "max": 30,
+   "fim": "2027-01-07T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_995804-MLB122488673528_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_994655-MLA99700955240_122025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_729030-MLB110741538165_042026-V.webp"
+   ],
+   "link": "https://meli.la/2A3b96S"
+  },
+  {
+   "id": "14106839",
+   "pct": null,
+   "reais": 80,
+   "nome": "Móveis para casa",
+   "cat": "Casa",
+   "min": 700,
+   "max": 80,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_633533-MLA93686435611_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_624408-MLA117078134665_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_656661-MLB108650593196_032026-V.webp"
+   ],
+   "link": "https://meli.la/1H2fgKT"
+  },
+  {
+   "id": "14106987",
+   "pct": null,
+   "reais": 120,
+   "nome": "Móveis para casa",
+   "cat": "Casa",
+   "min": 1100,
+   "max": 120,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_879532-MLA109393849242_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_997818-MLA113592352125_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_681031-MLA79512655243_092024-V.webp"
+   ],
+   "link": "https://meli.la/1g6DryN"
+  },
+  {
+   "id": "13305789",
+   "pct": 10,
+   "reais": null,
+   "nome": "Maquininhas",
+   "cat": "Eletrônicos",
+   "min": 85,
+   "max": 50,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_619638-MLA121087834354_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_853760-MLA121086284544_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_742403-MLB122884023669_122026-V.webp"
+   ],
+   "link": "https://meli.la/1sHpbmG"
+  },
+  {
+   "id": "14297543",
+   "pct": 10,
+   "reais": null,
+   "nome": "Presentes de Beleza",
+   "cat": "Beleza",
+   "min": 139,
+   "max": 25,
+   "fim": "2026-12-26T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_906105-MLA116946925787_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_874552-MLA112631499862_062026-V.webp"
+   ],
+   "link": "https://meli.la/1h6xu57"
+  },
+  {
+   "id": "14982334",
+   "pct": 10,
+   "reais": null,
+   "nome": "Lacta",
+   "cat": "Mercado",
+   "min": 99,
+   "max": 20,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_888437-MLB121728671454_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_662669-MLA116219042492_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_863870-MLB123556729317_122026-V.webp"
+   ],
+   "link": "https://meli.la/2GgkD5Z"
+  },
+  {
+   "id": "15018306",
+   "pct": 10,
+   "reais": null,
+   "nome": "Nutella",
+   "cat": "Mercado",
+   "min": 85,
+   "max": 10,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_963576-MLA121994477586_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_997412-MLA124308635989_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_722946-MLA115594204466_092026-V.webp"
+   ],
+   "link": "https://meli.la/2yk4L9t"
+  },
+  {
+   "id": "15027134",
+   "pct": 10,
+   "reais": null,
+   "nome": "Diageo",
+   "cat": "Mercado",
+   "min": 199.9,
+   "max": 20.99,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_785629-MLA114258070615_072026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_839427-MLA122304453111_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_783096-MLA99929512991_112025-V.webp"
+   ],
+   "link": "https://meli.la/2GoHGJ2"
+  },
+  {
+   "id": "16001675",
+   "pct": 10,
+   "reais": null,
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 149,
+   "max": 20,
+   "fim": "2027-01-07T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_654562-MLB110045725930_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_747680-MLB117660585440_102026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_901577-MLB116972259545_082026-V.webp"
+   ],
+   "link": "https://meli.la/1dZCqPj"
+  },
+  {
+   "id": "13682998",
+   "pct": null,
+   "reais": 25,
+   "nome": "Tênis",
+   "cat": "Moda",
+   "min": 259,
+   "max": 25,
+   "fim": "2027-02-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_654562-MLB110045725930_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_940305-MLB117878620173_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_906822-MLB117845831702_102026-V.webp"
+   ],
+   "link": "https://meli.la/1NotV6K"
+  },
+  {
+   "id": "14956440",
+   "pct": 5,
+   "reais": null,
+   "nome": "Perfumes",
+   "cat": "Beleza",
+   "min": 599,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_872205-MLA104792189403_012026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_745545-MLA115688593622_092026-V.webp"
+   ],
+   "link": "https://meli.la/1EyfvrE"
+  },
+  {
+   "id": "14983616",
+   "pct": null,
+   "reais": 100,
+   "nome": "Produtos selecionados",
+   "cat": "Outros",
+   "min": 2000,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_722710-MLA116718642433_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_629750-MLA115552128914_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_897637-MLA115308959370_082026-V.webp"
+   ],
+   "link": "https://meli.la/23uGC6P"
+  }
+ ]
+}

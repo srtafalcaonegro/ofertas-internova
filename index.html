@@ -41,6 +41,7 @@ a{color:inherit}
 .banner p{margin:0;color:#ead6de;max-width:640px;font-size:17px}
 .selos{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;padding:0;list-style:none}
 .selos li{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.atalhos{display:flex;flex-wrap:wrap;gap:0 12px}.relampago[hidden]{display:none}
 .relampago{display:inline-flex;align-items:center;gap:10px;margin-top:14px;background:var(--pessego);color:var(--vinho);text-decoration:none;border-radius:12px;padding:10px 16px;font-size:15px}.relampago b{font-weight:800}.relampago svg{width:20px;height:20px;flex:none;fill:var(--vinho)}.relampago:hover{filter:brightness(1.05)}
 .selos svg{width:16px;height:16px;flex:none;stroke:var(--pessego);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 /* controles */
@@ -157,7 +158,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <div class="box">
     <a class="marca" href="./" aria-label="Radar Internova, início"><img src="logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="nome">Radar Internova</span><span class="tag">// buscador de ofertas</span></span></a>
     <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="Buscar produto, ex.: air fryer" aria-label="Buscar ofertas" autocomplete="off"></label>
-    <nav aria-label="Site da Internova"><a href="pokemon/">Pokémon</a><a href="#como">Como funciona</a></nav>
+    <nav aria-label="Site da Internova"><a href="cupons/">Cupons</a><a href="pokemon/">Pokémon</a><a href="#como">Como funciona</a></nav>
   </div>
 </header>
 
@@ -170,7 +171,8 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
       <li><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"/></svg>Desconto da loja: de 50% a 80% off</li>
       <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Compra direto na loja</li>
     </ul>
-    <a class="relampago" id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b>Ofertas relâmpago da Shopee</b> <span class="l">Mudam ao longo do dia. Veja as de agora</span></span><span aria-hidden="true">→</span></a>
+    <div class="atalhos"><a class="relampago" href="cupons/"><svg viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span><b>Cupons do Mercado Livre</b> <span class="l">Por categoria, com prazo</span></span><span aria-hidden="true">→</span></a>
+    <a class="relampago" id="relampago" href="#" target="_blank" rel="sponsored noopener" hidden><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b>Ofertas relâmpago da Shopee</b> <span class="l">Mudam ao longo do dia. Veja as de agora</span></span><span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 
@@ -205,7 +207,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
   <h2 class="sec" id="tituloLista">Todas as ofertas</h2>
   <div class="info"><span id="contagem"></span><span id="atualizado"></span></div>
   <div class="grade" id="grade" aria-live="polite"></div>
-  <p class="aviso">Os produtos são vendidos pelas lojas parceiras. Confira preço e estoque na loja antes de comprar. Links de afiliado: podemos receber comissão, sem custo extra para você.</p>
+  <p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas lojas. Confira preço e estoque na loja antes de comprar.</p>
 </main>
 
 <section class="como" id="como">
