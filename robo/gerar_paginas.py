@@ -56,6 +56,18 @@ TEMAS = {
 }
 
 
+# Ruru, a mascote, em pé ao lado do painel do topo (recorte com fundo transparente em img/ruru/).
+RURU = {"beleza": "beleza", "casa": "casa", "moda": "moda", "esporte": "esporte", "eletronicos": "eletronicos",
+        "informatica": "eletronicos", "brinquedos": "games", "bebe": "bebe", "cozinha": "eletrodomesticos",
+        "automotivo": "auto"}
+
+
+def ruru_tema(slug, raiz):
+    n = RURU.get(slug)
+    return (f'<img class="ruru" src="{raiz}img/ruru/ruru-{n}.webp" alt="" width="480" height="640" decoding="async">'
+            if n else "")
+
+
 def fotos_tema(slug):
     fotos = TEMAS.get(slug)
     if not fotos:
@@ -372,7 +384,7 @@ def pagina_categoria(cat, slug, texto, lista, todas):
     return (cabeca(titulo, descricao, url, "../../", ld=ld) +
             f'''<main class="box">
   {caminho(("Categorias", "/categoria/"), (cat, ""))}
-  <section class="cat-topo{' tema' if slug in TEMAS else ''}">{fotos_tema(slug)}<div class="pn"><span class="selo">{esc(cat)}</span><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume.</p></div></section>
+  <section class="cat-topo{' tema' if slug in TEMAS else ''}{' com-ruru' if slug in RURU else ''}">{fotos_tema(slug)}{ruru_tema(slug, "../../")}<div class="pn"><span class="selo">{esc(cat)}</span><h1>Ofertas de {esc(cat)}</h1><p>{esc(texto)} Só entra aqui o que está abaixo do preço de costume.</p></div></section>
   <nav class="irmas" aria-label="Outras categorias">{irmas}</nav>
   <div class="minis grande{' poucas' if n < 5 else ''}">{corpo}</div>
   {extra}
