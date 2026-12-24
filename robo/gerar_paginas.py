@@ -228,7 +228,7 @@ def pagina(o, dias, todas=()):
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{esc(o.get("img") or SITE + "logo/og-radar.png")}">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="../../logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="../../img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="../../img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -336,7 +336,7 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{SITE}logo/og-radar.png">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="{raiz}logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="{raiz}img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="{raiz}img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -427,7 +427,7 @@ def pagina_encerrada(r, todas):
                    url, "../../", robots="noindex, follow") +
             f'''<main class="box">
   {caminho(("Todas as ofertas", "/"))}
-  <section class="encerrada">{img}<div><h1>Essa oferta saiu do radar.</h1>
+  <section class="encerrada">{img}<img class="ruru-enc" src="../../img/ruru/ruru-binoculo.webp" alt="" width="487" height="640"><div><h1>Essa oferta saiu do radar.</h1>
   <p><strong>{esc(r["t"])}</strong> chegou a {esc(brl(r["hoje"]))} até {esc(dd_mm(r["saiu"]))}. O desconto acabou ou o preço voltou ao normal.</p>{ver}</div></section>
   <section class="mais"><h2>Ofertas parecidas de agora</h2><div class="minis">{"".join(mini(x, "../../") for x in sug)}</div></section>
   {AVISO}

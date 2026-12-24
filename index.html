@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://ofertas.internova.com.br/logo/og-radar.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="theme-color" content="#2a0f1c">
-<link rel="icon" type="image/svg+xml" href="logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,7 +29,12 @@ a{color:inherit}
 /* frase, linha de apoio e botões têm a mesma largura (480px); o carrossel ocupa todo o resto.
    O título começa na altura de "Achados do dia" e os botões terminam na base do cartão (34px = bolinhas). */
 .hero>.box{display:grid;grid-template-columns:480px minmax(0,1fr);gap:52px}
-.frase{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:34px}
+.frase{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:34px;position:relative}
+/* Ruru apontando para o carrossel: absoluta, não mexe no enquadramento */
+.ruru-hero{position:absolute;right:-46px;top:84px;width:100px;pointer-events:none;z-index:2}
+.ruru-hero img{width:100%;height:auto;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.ruru-hero b{position:absolute;right:30px;top:112px;background:#fff;color:var(--vinho);font:700 14px "Space Grotesk",sans-serif;padding:6px 11px;border-radius:3px 14px 14px 14px;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.hero.sem .ruru-hero{display:none}
 .hero.sem>.box{grid-template-columns:1fr;justify-items:center;text-align:center}.hero.sem .achados{display:none}.hero.sem .frase{gap:20px;padding:0}
 .hero h1{font:700 68px/1.03 'Space Grotesk',sans-serif;letter-spacing:-.5px;margin:-8px 0 0 -3px}
 .hero h1 i{font-style:normal;display:inline-block}.hero h1 span{display:block;color:var(--pessego)}
@@ -62,7 +67,7 @@ a{color:inherit}
 .pontos button{width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
 .pontos button::before{content:"";width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.35);transition:width .3s,background .3s}
 .pontos [aria-current=true]::before{width:22px;background:var(--pessego)}
-@media(max-width:960px){.hero{padding:26px 0 18px}.hero>.box{grid-template-columns:minmax(0,1fr);gap:24px;text-align:center}.frase{display:block;padding:0}.hero h1{font-size:clamp(34px,6vw,50px);margin:0}.hero p{margin:10px auto 0;font-size:15px}.atalhos{justify-content:center;gap:9px;margin-top:18px}.atalhos a{flex:0 1 auto;padding:0 22px}.ach{text-align:left}.ach-cab{text-align:left}}
+@media(max-width:960px){.hero{padding:26px 0 18px}.hero>.box{grid-template-columns:minmax(0,1fr);gap:24px;text-align:center}.frase{display:block;padding:0}.hero h1{font-size:clamp(34px,6vw,50px);margin:0}.hero p{margin:10px auto 0;font-size:15px}.atalhos{justify-content:center;gap:9px;margin-top:18px}.atalhos a{flex:0 1 auto;padding:0 22px}.ach{text-align:left}.ach-cab{text-align:left}.frase{position:relative}.ruru-hero{right:-4px;top:58px;width:54px}.ruru-hero b{display:none}}
 @media(max-width:700px){.atalhos a{flex:1 1 auto;min-height:48px;padding:0 10px;font-size:14px;gap:7px}.atalhos .l{display:none}.trilho{min-height:236px}.ach{grid-template-columns:40% minmax(0,1fr)}.ach .im img{padding:10px}.ach .pc{top:10px;left:10px;font-size:14px}.ach .d{padding:14px 14px 14px 4px}.ach h3{font-size:14px;margin:4px 0}.ach .por{font-size:25px}.ach .de,.ach .eco{font-size:13px}.ach .btn{min-height:44px;font-size:14px;margin-top:9px}}
 /* controles */
 .controles{position:sticky;top:var(--topo-h);z-index:5;background:rgba(246,243,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--borda)}
@@ -96,6 +101,7 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .of .btn{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:8px;background:var(--vinho);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:11px 14px;min-height:44px}
 .of .btn:hover{background:#43182d}
 .of .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4}
+.ruru-vazio{display:block;width:110px;height:auto;margin:0 auto 10px}
 .vazio{grid-column:1/-1;background:#fff;border:1px dashed var(--borda);border-radius:var(--raio);padding:28px;color:var(--tx2);text-align:center}
 .aviso{font-size:13px;color:var(--tx3);margin:18px 0 0}
 /* como funciona */
@@ -108,6 +114,9 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .feito{margin-top:22px;color:var(--tx2)}
 .feito a{color:var(--vinho);font-weight:700}
 footer{background:var(--vinho);color:#d9c3cc;font-size:13px;padding:22px 0}
+.ruru-tg{align-items:center!important;justify-content:flex-start!important;gap:16px!important;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ruru-tg img{width:72px;height:auto;flex:none}.ruru-tg div{display:flex;flex-direction:column;gap:2px;flex:1 1 220px}.ruru-tg strong{color:#fff;font:700 17px "Space Grotesk",sans-serif}
+.tg-btn{background:var(--pessego);color:var(--vinho)!important;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px}
 footer .box{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:#fff}.fcats a{text-decoration:none}.fcats a:hover{text-decoration:underline}
 @media(max-width:700px){.ordem span{display:none}.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.of .corpo{padding:10px}.of .por{font-size:19px}.of h3{font-size:14px}.of .btn{font-size:14px;padding:9px 8px}.of .loja{font-size:12px}}
@@ -177,7 +186,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 <!-- topo -->
 <header class="topo" id="topo">
   <div class="tp-box">
-    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img src="/logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
+    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img class="ruru-rosto" src="/img/ruru/ruru-rosto.webp" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
     <nav class="tp-nav" aria-label="Menu principal">
       <a href="/">Início</a>
       <button type="button" id="tpAbre" aria-expanded="false" aria-controls="tpPainel"><span class="tp-risco" aria-hidden="true"><i></i><i></i><i></i></span><span class="tp-g">Categorias</span><span class="tp-p">Menu</span><svg class="tp-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
@@ -199,6 +208,7 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 <section class="hero" id="hero">
   <div class="box">
     <div class="frase">
+      <div class="ruru-hero" aria-hidden="true"><b>Uhu, achei!</b><img src="img/ruru/ruru-apontando.webp" alt="" width="591" height="640"></div>
       <h1><i>O radar captou</i> <i>preço bom?</i> <span>Veio pra cá!</span></h1>
       <p>Ofertas da Shopee e do Mercado Livre reunidas num lugar só.</p>
       <div class="atalhos"><a class="cheio" href="cupons/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4z"/></svg><span>Cupons<span class="l"> do Mercado Livre</span></span></a>
@@ -278,6 +288,11 @@ h2.sec{font:700 22px/1.2 'Space Grotesk',sans-serif;margin:26px 0 12px}
 </dialog>
 
 <footer>
+  <div class="box ruru-tg" data-previa="tirar antes de publicar">
+    <img src="img/ruru/ruru-alerta.webp" alt="" width="551" height="640">
+    <div><strong>Quer os achados da Ruru no celular?</strong><span>Entre no canal do Radar no Telegram. (Link entra quando o canal estiver criado.)</span></div>
+    <a class="tg-btn" href="#" aria-disabled="true">Entrar no canal</a>
+  </div>
   <div class="box">
     <span>© 2026 Internova IT Services</span>
     <span class="fcats"><a href="categoria/">Categorias</a>: <a href="categoria/beleza/">Beleza</a> · <a href="categoria/casa/">Casa</a> · <a href="categoria/cozinha/">Cozinha</a> · <a href="categoria/moda/">Moda</a> · <a href="categoria/esporte/">Esporte</a> · <a href="categoria/eletronicos/">Eletrônicos</a> · <a href="categoria/informatica/">Informática</a> · <a href="categoria/brinquedos/">Brinquedos</a> · <a href="categoria/bebe/">Bebê</a> · <a href="categoria/ferramentas/">Ferramentas</a></span>
@@ -350,7 +365,7 @@ function desenha(){
   const filtrando=f.cat!=='Todas'||f.loja||f.data||f.busca.trim();
   const l=filtradas().sort((a,b)=>(emVerificacao(a)-emVerificacao(b))||ordens[f.ordem](a,b));
   $('tituloLista').textContent=f.busca.trim()?`Resultados para "${f.busca.trim()}"`:filtrando?'Ofertas filtradas':'Todas as ofertas';
-  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio">Nenhuma oferta com esses filtros agora. Novas ofertas a cada 6 horas.</p>';
+  $('grade').innerHTML=l.length?l.map(cartao).join(''):'<p class="vazio"><img class="ruru-vazio" src="img/ruru/ruru-lupa.webp" alt="" width="516" height="640">A Ruru procurou e não achou nada com esses filtros agora. Novas ofertas a cada 6 horas.</p>';
   $('contagem').innerHTML=`<strong>${l.length}</strong> ${l.length===1?'oferta':'ofertas'}`;
   document.querySelectorAll('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===f.cat));
   document.querySelectorAll('#abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.o===f.ordem));

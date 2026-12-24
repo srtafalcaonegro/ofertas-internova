@@ -46,7 +46,7 @@ def _itens():
 TOPO = f'''<!-- topo -->
 <header class="topo" id="topo">
   <div class="tp-box">
-    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img src="/logo/radar-icone.svg" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
+    <a class="tp-marca" href="/" aria-label="Radar Internova, início"><img class="ruru-rosto" src="/img/ruru/ruru-rosto.webp" alt="" width="40" height="40"><span><span class="tp-nome">Radar Internova</span><span class="tp-tag">// buscador de ofertas</span></span></a>
     <nav class="tp-nav" aria-label="Menu principal">
       <a href="/">Início</a>
       <button type="button" id="tpAbre" aria-expanded="false" aria-controls="tpPainel"><span class="tp-risco" aria-hidden="true"><i></i><i></i><i></i></span><span class="tp-g">Categorias</span><span class="tp-p">Menu</span><svg class="tp-seta" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>

@@ -84,10 +84,11 @@ footer a{color:#fff}
 .vertudo{display:inline-block;margin-top:12px;font-weight:700;color:var(--vinho)}
 .vazio{color:var(--tx2)}
 .encerrada{display:flex;gap:22px;align-items:center;background:var(--card);border:1px solid var(--borda);border-radius:var(--raio);padding:22px;margin:6px 0 10px}
+.encerrada .ruru-enc{width:96px;height:auto;filter:none;opacity:1;object-fit:contain;margin-left:-40px;align-self:flex-end}
 .encerrada img{width:140px;height:140px;object-fit:contain;filter:grayscale(.6);opacity:.8;flex:none}
 .encerrada h1{font:700 26px 'Space Grotesk',sans-serif;color:var(--vinho);margin:0 0 6px}.encerrada .btn{max-width:340px;margin-top:12px}
 .fcats a{text-decoration:none}.fcats a:hover{text-decoration:underline}
-@media(max-width:760px){.encerrada{flex-direction:column;text-align:center}.produto{grid-template-columns:1fr;padding:14px;gap:16px}.por{font-size:30px}.historico{padding:16px}.grafico .rot{font-size:26px}.grafico .y{display:none}}
+@media(max-width:760px){.encerrada{flex-direction:column;text-align:center}.encerrada{position:relative}.encerrada .ruru-enc{position:absolute;top:70px;left:calc(50% + 34px);width:78px;margin:0}.produto{grid-template-columns:1fr;padding:14px;gap:16px}.por{font-size:30px}.historico{padding:16px}.grafico .rot{font-size:26px}.grafico .y{display:none}}
 /* Topo da categoria com foto de fundo (TEMAS em robo/gerar_paginas.py) */
 .cat-topo.tema{position:relative;overflow:hidden;border-radius:18px;min-height:300px;margin:4px 0 22px;padding:36px 20px;display:flex;align-items:center;justify-content:center;background:var(--vinho)}
 .tema .fotos{position:absolute;inset:0;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px}

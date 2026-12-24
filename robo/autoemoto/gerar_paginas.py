@@ -132,7 +132,7 @@ def pagina(o, dias, atualizado):
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{esc(o.get("img") or SITE + "logo/og-radar.png")}">
 <meta name="theme-color" content="#15171b">
-<link rel="icon" type="image/svg+xml" href="../../logo/radar-icone.svg">
+<link rel="icon" type="image/png" href="../../img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="../../img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">

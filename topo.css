@@ -81,3 +81,6 @@ html{scrollbar-gutter:stable;scroll-padding-top:calc(var(--topo-h) + 14px)}
 }
 @media(max-width:350px){.tp-tag,.tp-p{display:none}}
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.topo *,.topo.aberto *,.tp-fundo{transition-duration:.01ms!important;transition-delay:0s!important}}
+
+/* Ruru: rostinho no lugar do ícone do radar (prévia) */
+.tp-marca img.ruru-rosto{background:#3a1526;object-fit:cover}
