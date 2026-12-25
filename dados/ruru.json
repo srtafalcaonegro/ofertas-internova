@@ -1,0 +1,82 @@
+{
+ "entrega_id": "2026-12-25-16h",
+ "dia": "2026-12-25",
+ "horario": "16h",
+ "publicado_em": "2026-12-25T15:54:56-03:00",
+ "nao_postar_depois_de": "2026-12-25T18:00:00-03:00",
+ "tem_oferta": true,
+ "avisos": [
+  "Abrir o link e conferir preço e estoque antes de postar"
+ ],
+ "ofertas": [
+  {
+   "uso": "FEED",
+   "produto": "Kit Australian Gold FPS 50: protetor corporal 200 g + facial 50 g",
+   "loja": "Beleza na Web",
+   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/Z47315/996944ba-989f-4ee6-b1c3-353d8d1e8791-kit-australian-gold-alta-protecao-fps-50-corporal-200g-facial-50g.png",
+   "preco_normal": 80.95,
+   "origem_preco_normal": "loja parceira no site da Época, lido no dia",
+   "preco_hoje": 43.9,
+   "lido_em": "2026-12-25T15:53:00-03:00",
+   "queda_pct": 46,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://www.belezanaweb.com.br/produto/kit-australian-gold-alta-protecao-fps-50-corporal-200g-facial-50g/",
+   "link_de_afiliado": false,
+   "vale_ate": null,
+   "avisos_arte": [
+    "A caixa na foto tem um selo de 70% de desconto no facial, que é promoção antiga da embalagem: cobrir o selo ou deixar o nosso preço bem claro",
+    "Frete grátis só acima de R$ 199",
+    "Não escrever \"menor preço\"",
+    "Não usar os 60% que o site mostra"
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "STORY",
+   "produto": "Kit Eudora Siàge Hair-Plastia em miniatura: shampoo, condicionador e máscara, 50 ml cada",
+   "loja": "Beleza na Web, vendido pela Eudora",
+   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E86893/6e66c746-346f-4d6b-99df-54d120671b51-e86893-siage-kit-miniatura-hairplastia-1.jpg",
+   "preco_normal": 61.12,
+   "origem_preco_normal": "Época, no Pix, lido no dia (o anúncio não informa o tamanho)",
+   "preco_hoje": 39.9,
+   "lido_em": "2026-12-25T15:53:00-03:00",
+   "queda_pct": 35,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://www.belezanaweb.com.br/produto/kit-eudora-siage-mini-hair-plastia-3-produtos/",
+   "link_de_afiliado": false,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Não usar os 35% de queda nem o preço normal na arte: a Época não informa o tamanho do kit dela. Mostrar só o preço de hoje",
+    "Dizer que são miniaturas de 50 ml",
+    "A página não mostra frete grátis",
+    "Não escrever \"menor preço\"",
+    "Não usar os 45% que o site mostra"
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "RESERVA",
+   "produto": "Refil da máscara capilar Eudora Siàge Nutri Rosé, 250 g",
+   "loja": "Beleza na Web",
+   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E55675/6a517d85-91a6-41c5-b4a9-d38acf2b8724-b55675-refil-siage-mascara-capilar-nutri-rose-250g-frontal.jpg",
+   "preco_normal": 48.54,
+   "origem_preco_normal": "Época, no Pix, lido no dia",
+   "preco_hoje": 35.9,
+   "lido_em": "2026-12-25T15:53:00-03:00",
+   "queda_pct": 26,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://www.belezanaweb.com.br/produto/eudora-siage-nutri-rose-refil-mascara-capilar-250g/",
+   "link_de_afiliado": false,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Frete grátis só acima de R$ 199",
+    "Não escrever \"menor preço\"",
+    "Não usar os 40% que o site mostra"
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  }
+ ]
+}
