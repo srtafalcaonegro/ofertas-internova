@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-24T20:37-03:00",
+ "atualizado": "2026-12-24T22:08-03:00",
  "ofertas": [
+  {
+   "id": "amazon:B0HFNSM2T3",
+   "t": "Pokémon TCG, Celebração de 30 anos – Blister Duplo Pokémon com moeda",
+   "tipo": "Blister duplo",
+   "hoje": 57.26,
+   "sugerido": 69.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HFNSM2T3",
+   "img": "https://m.media-amazon.com/images/I/61z3WkmMcUL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-24T21:18:17",
+   "visto": "2026-12-24T21:18:17",
+   "loja": "Amazon"
+  },
   {
    "id": "amazon:B0H77W3H3C",
    "t": "Pokémon TCG: 30TH Celebration Mini Tin - Greninja (Night)",
@@ -32,14 +46,14 @@
    "id": "amazon:B0HMDJB39F",
    "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
    "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 104.49,
+   "hoje": 109.99,
    "sugerido": 115.99,
    "abaixo": true,
    "link": "https://www.amazon.com.br/dp/B0HMDJB39F",
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-24T18:16:49",
+   "visto": "2026-12-24T21:18:17",
    "loja": "Amazon"
   },
   {
@@ -80,7 +94,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-24T18:16:49",
+   "visto": "2026-12-24T21:18:17",
    "loja": "Amazon"
   },
   {
