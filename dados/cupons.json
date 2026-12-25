@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T08:00-03:00",
+ "atualizado": "2026-12-25T00:45-03:00",
  "cupons": [
   {
    "id": "14305331",
@@ -12,9 +12,9 @@
    "fim": "2026-12-26T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_699103-MLA98386240256_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_804293-MLA106776678530_022026-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_735879-MLB111598440023_052026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_822006-MLA112717961505_062026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_703719-MLA111547159359_052026-V.webp"
    ],
    "link": "https://meli.la/1Ky8vvy"
   },
@@ -29,28 +29,28 @@
    "fim": "2027-01-01T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_977681-MLA95967851791_102025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_851182-MLA86413410912_062025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_603805-MLA109504354296_042026-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_749929-MLA92688562948_092025-V.webp"
    ],
    "link": "https://meli.la/12BTGvp"
   },
   {
-   "id": "14275319",
+   "id": "15107964",
    "pct": 25,
    "reais": null,
-   "nome": "Pampers",
-   "cat": "Brinquedos e bebê",
-   "min": 199,
-   "max": 100,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 79,
+   "max": 30,
+   "fim": "2027-01-07T02:59:00Z",
+   "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_713679-MLA122505870522_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_748978-MLA99449654790_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_922177-MLA124125088261_122026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_962906-MLB98350013937_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_729030-MLB110741538165_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_600882-MLA91549686442_092025-V.webp"
    ],
-   "link": "https://meli.la/2g8mCpn"
+   "link": "https://meli.la/2JdP17j"
   },
   {
    "id": "13265663",
@@ -63,9 +63,9 @@
    "fim": "2027-02-01T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_984350-MLB121223857689_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_725336-MLA92599077697_092025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_765696-MLB113634516808_072026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_891224-MLB82597966042_032025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_718001-MLA92192796906_092025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_870291-MLB113457970556_072026-V.webp"
    ],
    "link": "https://meli.la/1fP8ktf"
   },
@@ -81,8 +81,8 @@
    "esgotando": false,
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_798191-MLA99474077760_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_934789-MLA109240593302_042026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_764625-MLA112051292545_052026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_764625-MLA112051292545_052026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_934789-MLA109240593302_042026-V.webp"
    ],
    "link": "https://meli.la/2C9BZJM"
   },
@@ -104,6 +104,23 @@
    "link": "https://meli.la/2QkUF3y"
   },
   {
+   "id": "16025114",
+   "pct": 20,
+   "reais": null,
+   "nome": "Eucerin",
+   "cat": "Beleza",
+   "min": 249.9,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_866730-MLA113669411575_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_807665-MLA118420713816_102026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_676000-MLA113665890219_062026-V.webp"
+   ],
+   "link": "https://meli.la/2FUbZfL"
+  },
+  {
    "id": "13900449",
    "pct": 18,
    "reais": null,
@@ -114,9 +131,9 @@
    "fim": "2027-06-01T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_999423-MLB116618944515_082026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_645947-MLB88739179054_082025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_686428-MLA111383803337_052026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_686428-MLA111383803337_052026-V.webp",
+    "https://http2.mlstatic.com/D_953858-MLB119729693557_102026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_999423-MLB116618944515_082026-V.webp"
    ],
    "link": "https://meli.la/2DBayKd"
   },
@@ -132,8 +149,8 @@
    "esgotando": false,
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_942798-MLB119936584680_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_860171-MLB121463131731_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_810255-MLA111637760423_052026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_677383-MLB110464558497_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_860171-MLB121463131731_112026-V.webp"
    ],
    "link": "https://meli.la/1FnEBtq"
   },
@@ -148,11 +165,62 @@
    "fim": "2027-01-01T03:00:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_844058-MLB122266242062_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_930984-MLA115093589860_082026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_744705-MLB123459976547_122026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_642268-MLA122508998974_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_613926-MLB122217786360_122026-V.webp"
    ],
    "link": "https://meli.la/2xkVoZL"
+  },
+  {
+   "id": "15036220",
+   "pct": 15,
+   "reais": null,
+   "nome": "Yopro",
+   "cat": "Mercado",
+   "min": 100,
+   "max": 50,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_953528-MLA112540456984_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_731813-MLA120801257413_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_869407-MLA93306563393_092025-V.webp"
+   ],
+   "link": "https://meli.la/1APVAwP"
+  },
+  {
+   "id": "15038522",
+   "pct": 15,
+   "reais": null,
+   "nome": "Mustela",
+   "cat": "Brinquedos e bebê",
+   "min": 99.9,
+   "max": 30,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_985616-MLA99826484365_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_774407-MLU78873311989_092024-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_601919-MLA99819051133_112025-V.webp"
+   ],
+   "link": "https://meli.la/2UBmGaz"
+  },
+  {
+   "id": "16024273",
+   "pct": 15,
+   "reais": null,
+   "nome": "NIVEA",
+   "cat": "Beleza",
+   "min": 9.9,
+   "max": 100,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_974841-MLA121137466497_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_829918-MLA106000833011_012026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_738561-MLA99929271525_112025-V.webp"
+   ],
+   "link": "https://meli.la/1qZswJQ"
   },
   {
    "id": "14221127",
@@ -166,8 +234,8 @@
    "esgotando": true,
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_945754-MLA119184315516_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_626515-MLA120882678533_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_987739-MLA119181907710_112026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_917273-MLA120941381107_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_771952-MLA120886255945_112026-V.webp"
    ],
    "link": "https://meli.la/1ZSbsk8"
   },
@@ -182,9 +250,9 @@
    "fim": "2027-01-07T02:59:00Z",
    "esgotando": false,
    "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_994655-MLA99700955240_122025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_661987-MLB117836118120_102026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_860370-MLB119277662077_102026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_984350-MLB121223857689_112026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_944062-MLB111543813153_052026-V.webp"
    ],
    "link": "https://meli.la/1P7qppY"
   },
@@ -199,9 +267,9 @@
    "fim": "2027-01-01T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_624408-MLA117078134665_092026-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_884375-MLA121752045001_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_683863-MLA100980985525_122025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_857949-MLA116553275397_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_624408-MLA117078134665_092026-V.webp"
    ],
    "link": "https://meli.la/1Vi6jDg"
   },
@@ -217,8 +285,8 @@
    "esgotando": true,
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_627643-MLA113066560050_072026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_937728-MLA106773886326_022026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_747581-MLA95629842862_102025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_961735-MLB113899851828_072026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_909328-MLA112387576635_052026-V.webp"
    ],
    "link": "https://meli.la/25TNTHa"
   },
@@ -235,7 +303,7 @@
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_619638-MLA121087834354_122026-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_742403-MLB122884023669_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_853760-MLA121086284544_122026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_612078-MLB118399069937_092026-V.webp"
    ],
    "link": "https://meli.la/22X14Z7"
   },
@@ -250,11 +318,79 @@
    "fim": "2026-12-26T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_913389-MLA84537447686_052025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_906105-MLA116946925787_082026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_664484-MLB118507839537_092026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_774774-MLA93502236706_102025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_874552-MLA112631499862_062026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_927431-MLA113993563098_072026-V.webp"
    ],
    "link": "https://meli.la/2dJagGG"
+  },
+  {
+   "id": "14982334",
+   "pct": 10,
+   "reais": null,
+   "nome": "Lacta",
+   "cat": "Mercado",
+   "min": 99,
+   "max": 20,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_888437-MLB121728671454_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_662669-MLA116219042492_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_619838-MLB121730865738_122026-V.webp"
+   ],
+   "link": "https://meli.la/1AeUZE3"
+  },
+  {
+   "id": "15018306",
+   "pct": 10,
+   "reais": null,
+   "nome": "Nutella",
+   "cat": "Mercado",
+   "min": 85,
+   "max": 10,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_963576-MLA121994477586_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_997412-MLA124308635989_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_722946-MLA115594204466_092026-V.webp"
+   ],
+   "link": "https://meli.la/2ATeo1u"
+  },
+  {
+   "id": "15027134",
+   "pct": 10,
+   "reais": null,
+   "nome": "Diageo",
+   "cat": "Mercado",
+   "min": 199.9,
+   "max": 20.99,
+   "fim": "2027-01-01T02:59:00Z",
+   "esgotando": true,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_787530-MLA99910277977_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_839427-MLA122304453111_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_783096-MLA99929512991_112025-V.webp"
+   ],
+   "link": "https://meli.la/2e4uQb1"
+  },
+  {
+   "id": "16001675",
+   "pct": 10,
+   "reais": null,
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 149,
+   "max": 20,
+   "fim": "2027-01-07T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_654562-MLB110045725930_042026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_747680-MLB117660585440_102026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_901577-MLB116972259545_082026-V.webp"
+   ],
+   "link": "https://meli.la/31XTThp"
   },
   {
    "id": "13682998",
@@ -268,8 +404,8 @@
    "esgotando": true,
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_654562-MLB110045725930_042026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_989422-MLB118568317929_102026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_608706-MLB117878381087_092026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_608706-MLB117878381087_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_759742-MLB106677130827_022026-V.webp"
    ],
    "link": "https://meli.la/1gT7gj1"
   },
@@ -284,7 +420,7 @@
    "fim": "2027-01-01T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_774774-MLA93502236706_102025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_872205-MLA104792189403_012026-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_998781-MLA87631326755_072025-V.webp"
    ],
