@@ -16,7 +16,7 @@ import unicodedata
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from topo import HEAD, INSTA, MENU, TOPO, foto
+from topo import HEAD, MENU, RODAPE, TOPO, foto
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = "https://ofertas.internova.com.br/"
@@ -174,10 +174,6 @@ def caminho(*passos):
     return f'<nav class="caminho" aria-label="Você está em"><a href="/">Início</a>{itens}</nav>'
 
 
-def link_cat(cat, raiz):
-    return f'<a href="{raiz}categoria/{SLUG[cat]}/">{esc(cat)}</a>' if cat in SLUG else ""
-
-
 def pagina(o, dias, todas=()):
     pct = round((1 - o["hoje"] / o["costume"]) * 100)
     eco = o["costume"] - o["hoje"]
@@ -226,7 +222,7 @@ def pagina(o, dias, todas=()):
 <meta property="og:title" content="{esc(titulo)}">
 <meta property="og:description" content="{esc(descricao)}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:image" content="{esc(o.get("img") or SITE + "logo/og-radar.png")}">
+<meta property="og:image" content="{esc(o.get("img") or SITE + "logo/og-ruru.jpg")}">
 <meta name="theme-color" content="#2a0f1c">
 <link rel="icon" type="image/png" href="../../img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="../../img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -296,7 +292,7 @@ def pagina(o, dias, todas=()):
   </form>
 </dialog>
 
-<footer><div class="box"><span>© 2026 Internova IT Services</span>{INSTA}<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>
+{RODAPE}
 <script src="../../radar.js" defer></script>
 </body>
 </html>
@@ -334,7 +330,7 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 <meta property="og:title" content="{esc(titulo)}">
 <meta property="og:description" content="{esc(descricao)}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:image" content="{SITE}logo/og-radar.png">
+<meta property="og:image" content="{SITE}logo/og-ruru.jpg">
 <meta name="theme-color" content="#2a0f1c">
 <link rel="icon" type="image/png" href="{raiz}img/ruru/favicon-ruru.png"><link rel="apple-touch-icon" href="{raiz}img/ruru/apple-touch-ruru.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -351,10 +347,7 @@ def cabeca(titulo, descricao, url, raiz, robots="", ld=None):
 '''
 
 
-def rodape(raiz):
-    cats = " · ".join(link_cat(c, raiz) for c, _, _ in CATS)
-    return (f'<footer><div class="box"><span>© 2026 Internova IT Services</span><span class="fcats">{cats}</span>'
-            f'{INSTA}<span><a href="https://www.internova.com.br/">www.internova.com.br</a></span></div></footer>\n</body>\n</html>\n')
+FIM = f"{RODAPE}\n</body>\n</html>\n"
 
 
 AVISO = ('<p class="aviso"><strong>#ad · Indicação Radar</strong>. Os produtos são vendidos pelas próprias lojas, '
@@ -390,7 +383,7 @@ def pagina_categoria(cat, slug, texto, lista, todas):
   {extra}
   {AVISO}
 </main>
-''' + rodape("../../"))
+''' + FIM)
 
 
 def pagina_categorias(contagem):
@@ -412,7 +405,7 @@ def pagina_categorias(contagem):
   <section class="cats-topo"><h1>O que você quer achar hoje?</h1><p>Escolha uma categoria e veja só o que está abaixo do preço de costume.</p></section>
   <nav class="mosaico" aria-label="Categorias">{itens}</nav>
 </main>
-''' + rodape("../"))
+''' + FIM)
 
 
 def pagina_encerrada(r, todas):
@@ -432,7 +425,7 @@ def pagina_encerrada(r, todas):
   <section class="mais"><h2>Ofertas parecidas de agora</h2><div class="minis">{"".join(mini(x, "../../") for x in sug)}</div></section>
   {AVISO}
 </main>
-''' + rodape("../../"))
+''' + FIM)
 
 
 def main():

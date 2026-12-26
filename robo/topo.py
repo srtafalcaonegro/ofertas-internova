@@ -1,8 +1,8 @@
 """Barra do topo do Radar: uma só, igual em todas as páginas.
 
 As páginas geradas (oferta/ e categoria/) recebem a barra em gerar_paginas.py. As páginas feitas à mão
-(PAGINAS) têm a barra entre <!-- topo --> e <!-- /topo --> e o Instagram do rodapé entre <!-- insta -->
-e <!-- /insta -->. Para mudar o menu ou o Instagram, mude aqui e rode:
+(PAGINAS) têm a barra entre <!-- topo --> e <!-- /topo --> e o rodapé entre <!-- rodape --> e
+<!-- /rodape -->. Para mudar o menu, o rodapé ou o Instagram, mude aqui e rode:
     python robo/topo.py && python robo/gerar_paginas.py
 O visual fica em topo.css e o abrir/fechar em topo.js.
 """
@@ -34,7 +34,17 @@ _INSTA_LINK = (f'<a class="insta" href="https://www.instagram.com/{INSTA_USUARIO
                f'aria-label="Instagram da Ruru, @{INSTA_USUARIO} (abre em outra aba)">'
                '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/>'
                f'<circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8h.01"/></svg>@{INSTA_USUARIO}</a>')
-INSTA = f"<!-- insta --><span>{_INSTA_LINK}</span><!-- /insta -->"
+_CATS = "".join(f'<li><a href="{url}">{html.escape(nome)}</a></li>' for nome, url, _, _ in MENU)
+# A hora da atualização (id="atualizado") só é preenchida na página inicial; nas outras o espaço some.
+RODAPE = f'''<!-- rodape -->
+<footer class="rodape"><div class="box">
+  <div class="rp-cima">
+    <ul class="rp-cats">{_CATS}</ul>
+    <p class="rp-insta"><span>Siga a Ruru</span>{_INSTA_LINK}</p>
+  </div>
+  <div class="rp-baixo"><span>© 2026 Internova IT Services</span><span id="atualizado"></span><a href="https://www.internova.com.br/">www.internova.com.br</a></div>
+</div></footer>
+<!-- /rodape -->'''
 
 HEAD = '<link rel="stylesheet" href="/topo.css">\n<script src="/topo.js" defer></script>'
 
@@ -82,9 +92,9 @@ def main():
         novo, n = re.subn(r"<!-- topo -->.*?<!-- /topo -->", lambda _: TOPO, t, flags=re.S)
         if n != 1:
             raise SystemExit(f"{nome}: esperava 1 barra entre <!-- topo --> e <!-- /topo -->, achei {n}")
-        novo, n = re.subn(r"<!-- insta -->.*?<!-- /insta -->", lambda _: INSTA, novo, flags=re.S)
+        novo, n = re.subn(r"<!-- rodape -->.*?<!-- /rodape -->", lambda _: RODAPE, novo, flags=re.S)
         if n != 1:
-            raise SystemExit(f"{nome}: esperava 1 Instagram entre <!-- insta --> e <!-- /insta -->, achei {n}")
+            raise SystemExit(f"{nome}: esperava 1 rodapé entre <!-- rodape --> e <!-- /rodape -->, achei {n}")
         if novo != t:
             arq.write_text(novo, encoding="utf-8")
             print("barra e rodapé atualizados:", nome)
