@@ -75,8 +75,20 @@
 
   <section class="historico" aria-labelledby="tGraf">
     <h2 id="tGraf">Preço nos últimos 30 dias</h2>
-    <p class="sem-grafico">Começamos a acompanhar este preço em 25/12. O gráfico aparece a partir do segundo dia.</p>
-    
+    <svg class="grafico" viewBox="0 0 760 250" role="img" aria-label="Preço nos últimos 30 dias: de R$ 49,99 em 25/12 a R$ 49,99 hoje; costuma custar R$ 199,99">
+  <line x1="88" y1="218" x2="746" y2="218" class="eixo"/>
+  <text x="80" y="52.2" class="rot y" text-anchor="end">R$ 199,99</text>
+  <text x="80" y="203.8" class="rot y" text-anchor="end">R$ 49,99</text>
+  <line x1="88" y1="48.2" x2="746" y2="48.2" class="costume"/>
+  <text x="746" y="40.2" class="rot costume-t" text-anchor="end">Costuma custar R$ 199,99</text>
+  <path d="M88.0,218 L88.0,199.8 L746.0,199.8 L746.0,218 Z" class="area"/>
+  <polyline points="88.0,199.8 746.0,199.8" class="linha"/>
+  <circle cx="746.0" cy="199.8" r="5.5" class="ponto"/>
+  <text x="742.0" y="187.8" class="rot hoje-t" text-anchor="end">Hoje R$ 49,99</text>
+  <text x="88" y="242" class="rot">25/12</text>
+  <text x="746" y="242" class="rot" text-anchor="end">hoje</text>
+</svg>
+    <p class="resumo">Menor preço que vimos em 2 dias: <strong>R$ 49,99</strong> (25/12). Maior: R$ 49,99.</p>
     <p class="nota-graf">Aqui o preço de costume é o informado pela loja (ainda não temos histórico suficiente). O gráfico mostra os preços que nós vimos.</p>
   </section>
 
