@@ -1,56 +1,33 @@
 {
- "entrega_id": "2026-12-26-22h",
- "dia": "2026-12-26",
- "horario": "22h",
- "publicado_em": "2026-12-26T21:53:59-03:00",
- "nao_postar_depois_de": "2026-12-27T00:00:00-03:00",
+ "entrega_id": "2026-12-27-16h",
+ "dia": "2026-12-27",
+ "horario": "16h",
+ "publicado_em": "2026-12-27T16:04:09-03:00",
+ "nao_postar_depois_de": "2026-12-27T18:00:00-03:00",
  "tem_oferta": true,
  "avisos": [
-  "Conferir se o vendedor é a loja oficial Beleza na Web, com selo, e se o preço ainda é o mesmo"
+  "Conferir se o vendedor é a loja oficial Eudora, com selo, e se o preço ainda é o mesmo"
  ],
  "ofertas": [
   {
-   "uso": "STORY",
-   "produto": "Base fortalecedora para unhas Granado Pink SOS 7 em 1, 10 ml",
-   "loja": "Mercado Livre, loja oficial Beleza na Web",
-   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/5/granado-pink-sos-7-em-1-base-fortalecedora-para-unhas-10ml-44762-4421567237799064894.png",
-   "preco_normal": 40.9,
-   "origem_preco_normal": "loja parceira no site da Época, lido no dia",
-   "preco_hoje": 31.9,
-   "lido_em": "2026-12-26T21:52:00-03:00",
-   "queda_pct": 22,
+   "uso": "FEED",
+   "produto": "Perfume Eudora Eau de Parfum, 75 ml",
+   "loja": "Mercado Livre, loja oficial Eudora",
+   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E87013/6500fcc1-6a38-4d48-94e1-de35c52254ce-e87013-eudora-eau-de-parfum-v5-75ml-1.jpg",
+   "preco_normal": 239.9,
+   "origem_preco_normal": "loja parceira no site da Época, lido no dia (frasco com desenho anterior)",
+   "preco_hoje": 154.89,
+   "lido_em": "2026-12-27T16:02:00-03:00",
+   "queda_pct": 35,
    "cupom": null,
    "preco_com_cupom": null,
-   "link": "https://meli.la/1w83Ln9",
+   "link": "https://meli.la/1oD2fwG",
    "link_de_afiliado": true,
    "vale_ate": null,
    "avisos_arte": [
-    "Frete à parte: conferir no CEP, porque pode pesar em um produto deste valor",
-    "Prazo longo: a entrega apareceu para 12 a 14 de janeiro, avisar e pedir para conferir no CEP",
-    "Não escrever \"menor preço\"",
-    "Não usar os 41% que o site mostra"
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "STORY",
-   "produto": "Shampoo de limpeza profunda Keune Perfect Clarity, 1 litro",
-   "loja": "Mercado Livre, loja oficial Beleza na Web",
-   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/20080052/cb90b26f-22eb-4570-9c7d-7af8009af9d7-keune-perfect-clarity-shampoo-1l.png",
-   "preco_normal": 189.91,
-   "origem_preco_normal": "site da Beleza na Web, no Pix, lido no dia",
-   "preco_hoje": 159.9,
-   "lido_em": "2026-12-26T21:52:00-03:00",
-   "queda_pct": 16,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/19fgf5b",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Prazo: a entrega apareceu para 6 a 8 de janeiro, avisar e pedir para conferir no CEP",
-    "Não escrever \"menor preço\"",
-    "Não usar os 23% que o site mostra"
+    "Prazo longo: a entrega grátis apareceu para 14 a 18 de janeiro, avisar e pedir para conferir no CEP",
+    "Não escrever \"menor preço\": o site da Beleza na Web tem o mesmo preço e outro vendedor do Mercado Livre anuncia por R$ 153,99",
+    "Não usar os 38% que o site mostra"
    ],
    "texto_final": "#ad · Indicação Radar"
   }
