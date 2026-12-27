@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:52-03:00",
+ "atualizado": "2026-12-27T17:51-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -30,20 +30,6 @@
    "loja": "Amazon"
   },
   {
-   "id": "amazon:B0HDWX4J41",
-   "t": "Pokémon TCG: Deck Crafter’s Collection (2026)",
-   "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 114.41,
-   "sugerido": 115.99,
-   "abaixo": true,
-   "link": "https://www.amazon.com.br/dp/B0HDWX4J41",
-   "img": "https://m.media-amazon.com/images/I/81vPiJ6dwhL._AC_UL320_.jpg",
-   "ultima": false,
-   "desde": "2026-12-24T15:16:05",
-   "visto": "2026-12-26T14:06:42",
-   "loja": "Amazon"
-  },
-  {
    "id": "amazon:B0HMDDZ7BN",
    "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon ex",
    "tipo": "Baralho Espeon/Umbreon",
@@ -56,19 +42,6 @@
    "desde": "2026-12-24T01:56:30",
    "visto": "2026-12-26T20:07:59",
    "loja": "Amazon"
-  },
-  {
-   "id": "mlpoke:MLB7651228396",
-   "t": "Pokémon Celebração De 30 Anos Blister Triplo Com Adesivo Exeggutor",
-   "tipo": "Blister triplo",
-   "hoje": 99.99,
-   "sugerido": 99.99,
-   "abaixo": false,
-   "link": "https://meli.la/2BLAjxf",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_744380-MLA116261011480_092026-AB-pokemon-celebraco-de-30-anos-blister-triplo-com-adesivo-exeggutor.webp",
-   "ultima": false,
-   "desde": "2026-12-27T15:52:56",
-   "loja": "Mercado Livre"
   },
   {
    "id": "mlpoke:MLB79394681",
