@@ -2,7 +2,7 @@
 
 Roda depois do robô (atualizar_ofertas.py). Lê ofertas.json e dados/historico.json, apaga a pasta
 oferta/ inteira e cria de novo só com as ofertas de agora. Também:
-- mantém por 30 dias a página das ofertas que acabaram, com sugestões parecidas (noindex);
+- mantém por 30 dias a página das ofertas que acabaram, com sugestões parecidas (noindex só depois de 3 dias, porque muita oferta volta);
 - gera páginas fixas de categoria em categoria/<slug>/ e o índice categoria/;
 - grava em ofertas.json o campo "pg" (endereço da página) para os cartões da página principal;
 - reescreve o sitemap.xml com a página principal e todas as páginas de produto.
@@ -23,6 +23,7 @@ SITE = "https://ofertas.internova.com.br/"
 PASTA = RAIZ / "oferta"
 DIAS = 30
 DIAS_ENCERRADA = 30  # quanto tempo a página de uma oferta que acabou fica no ar (com sugestões)
+DIAS_CARENCIA = 3  # a oferta que acabou só ganha noindex depois disso: a maioria volta em até 3 dias
 CATS = [  # categorias com página fixa em /categoria/<slug>/ (não somem quando as ofertas mudam)
     ("Beleza", "beleza", "Maquiagem, perfume, skincare e cuidados com o cabelo com desconto de verdade."),
     ("Casa", "casa", "Organização, decoração, cama, mesa e banho com preço abaixo do normal."),
@@ -408,8 +409,10 @@ def pagina_categorias(contagem):
 ''' + FIM)
 
 
-def pagina_encerrada(r, todas):
-    """Oferta que saiu do ar: a página continua (sem ir pro Google) e mostra ofertas parecidas de agora."""
+def pagina_encerrada(r, todas, hoje):
+    """Oferta que saiu do ar: a página continua (fora do sitemap) e mostra ofertas parecidas de agora."""
+    dias_fora = (hoje - date.fromisoformat(r["saiu"])).days
+    robots = "noindex, follow" if dias_fora > DIAS_CARENCIA else ""
     url = SITE + r["pg"]
     sug = parecidas(r, list(todas), 6)
     img = (f'<img src="{esc(r["img"])}" alt="" width="160" height="160">' if r.get("img") else "")
@@ -417,7 +420,7 @@ def pagina_encerrada(r, todas):
            if r.get("cat") in SLUG else '<a class="btn" href="../../">Ver as ofertas de agora</a>')
     return (cabeca(f'Oferta encerrada: {r["t"][:70]} | Radar Internova',
                    f'A oferta de {r["t"][:100]} acabou. Veja ofertas parecidas de agora no Radar Internova.',
-                   url, "../../", robots="noindex, follow") +
+                   url, "../../", robots=robots) +
             f'''<main class="box">
   {caminho(("Todas as ofertas", "/"))}
   <section class="encerrada">{img}<img class="ruru-enc" src="../../img/ruru/ruru-binoculo.webp" alt="" width="487" height="640"><div><h1>Essa oferta saiu do radar.</h1>
@@ -474,7 +477,7 @@ def main():
     for pg, r in encerradas.items():
         destino = RAIZ / pg / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(pagina_encerrada(r, ativas), encoding="utf-8")
+        destino.write_text(pagina_encerrada(r, ativas, hoje), encoding="utf-8")
     ESTADO.write_text(json.dumps({"ativas": agora, "encerradas": encerradas}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # páginas fixas de categoria
