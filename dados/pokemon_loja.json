@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:15-03:00",
+ "atualizado": "2026-12-28T11:05-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -12,7 +12,21 @@
    "img": "https://m.media-amazon.com/images/I/71wzCBhIYzL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-27T13:39:14",
+   "visto": "2026-12-28T09:35:18",
+   "loja": "Amazon"
+  },
+  {
+   "id": "amazon:B0HDWX4J41",
+   "t": "Pokémon TCG: Deck Crafter’s Collection (2026)",
+   "tipo": "Baralho Espeon/Umbreon",
+   "hoje": 114.47,
+   "sugerido": 115.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HDWX4J41",
+   "img": "https://m.media-amazon.com/images/I/81vPiJ6dwhL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-24T15:16:05",
+   "visto": "2026-12-28T09:35:18",
    "loja": "Amazon"
   },
   {
@@ -26,7 +40,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-28T07:02:46",
+   "visto": "2026-12-28T09:35:18",
    "loja": "Amazon"
   },
   {
@@ -66,7 +80,7 @@
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-28T07:02:46",
+   "visto": "2026-12-28T09:35:18",
    "loja": "Amazon"
   }
  ]
