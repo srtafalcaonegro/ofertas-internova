@@ -1,35 +1,12 @@
 {
- "entrega_id": "2026-12-27-16h",
+ "entrega_id": "2026-12-27-22h",
  "dia": "2026-12-27",
- "horario": "16h",
- "publicado_em": "2026-12-27T16:04:09-03:00",
- "nao_postar_depois_de": "2026-12-27T18:00:00-03:00",
- "tem_oferta": true,
+ "horario": "22h",
+ "publicado_em": "2026-12-27T22:00:01-03:00",
+ "nao_postar_depois_de": "2026-12-28T00:00:00-03:00",
+ "tem_oferta": false,
  "avisos": [
-  "Conferir se o vendedor é a loja oficial Eudora, com selo, e se o preço ainda é o mesmo"
+  "Sem oferta boa confirmada em loja oficial neste horário: não postar oferta"
  ],
- "ofertas": [
-  {
-   "uso": "FEED",
-   "produto": "Perfume Eudora Eau de Parfum, 75 ml",
-   "loja": "Mercado Livre, loja oficial Eudora",
-   "foto": "https://cdn.gbmedia.com.br/images/w_297,f_auto,fl_progressive,q_auto:eco,w_600/v1/imagens/product/E87013/6500fcc1-6a38-4d48-94e1-de35c52254ce-e87013-eudora-eau-de-parfum-v5-75ml-1.jpg",
-   "preco_normal": 239.9,
-   "origem_preco_normal": "loja parceira no site da Época, lido no dia (frasco com desenho anterior)",
-   "preco_hoje": 154.89,
-   "lido_em": "2026-12-27T16:02:00-03:00",
-   "queda_pct": 35,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/1oD2fwG",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Prazo longo: a entrega grátis apareceu para 14 a 18 de janeiro, avisar e pedir para conferir no CEP",
-    "Não escrever \"menor preço\": o site da Beleza na Web tem o mesmo preço e outro vendedor do Mercado Livre anuncia por R$ 153,99",
-    "Não usar os 38% que o site mostra"
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  }
- ]
+ "ofertas": []
 }
