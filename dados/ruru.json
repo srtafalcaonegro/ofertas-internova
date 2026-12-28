@@ -1,35 +1,57 @@
 {
- "entrega_id": "2026-12-28-01h",
+ "entrega_id": "2026-12-28-10h",
  "dia": "2026-12-28",
- "horario": "01h",
- "publicado_em": "2026-12-28T02:15:20-03:00",
- "nao_postar_depois_de": "2026-12-28T03:00:00-03:00",
+ "horario": "10h",
+ "publicado_em": "2026-12-28T10:01:35-03:00",
+ "nao_postar_depois_de": "2026-12-28T12:00:00-03:00",
  "tem_oferta": true,
  "avisos": [
-  "Tema da arte: Ruru acordada de madrugada (coruja)",
-  "Conferir se o preço ainda é o mesmo antes de postar"
+  "Conferir se o preço com cupom ainda aparece antes de postar"
  ],
  "ofertas": [
   {
    "uso": "STORY",
-   "produto": "Faqueiro Tramontina Búzios em aço inox com facas para churrasco, 60 peças",
-   "loja": "Tramontina, loja oficial da marca",
-   "foto": "https://assets.tramontina.com.br/upload/tramon/imagens/CUT/23798056PDM001G.jpg",
-   "preco_normal": 204.17,
-   "origem_preco_normal": "loja parceira no site da Fast Shop, no Pix, lido no dia",
-   "preco_hoje": 165.35,
-   "lido_em": "2026-12-28T02:14:00-03:00",
-   "queda_pct": 19,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://www.tramontina.com.br/faqueiro-tramontina-buzios-em-aco-inox-com-facas-para-churrasco-60-pecas/23798056.html",
-   "link_de_afiliado": false,
-   "vale_ate": null,
+   "produto": "Protetor solar corporal Natura Solar FPS 30, 200 ml",
+   "loja": "Loja oficial Natura no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_930746-MLA99820430595_112025-O.jpg",
+   "preco_normal": 135.9,
+   "origem_preco_normal": "site da própria Natura (natura.com.br), 1 unidade, lido no dia",
+   "preco_hoje": 108.72,
+   "lido_em": "2026-12-28T10:00:00-03:00",
+   "queda_pct": 20,
+   "cupom": "20% da loja oficial Natura, aplicado automaticamente no carrinho, sem código. Mínimo R$ 49, desconto máximo R$ 70, 1 uso por CPF, até 04/01/2027 (dia incluído) ou até acabarem os cupons",
+   "preco_com_cupom": 108.72,
+   "link": "https://meli.la/2KNVZ1m",
+   "link_de_afiliado": true,
+   "vale_ate": "2027-01-04, ou até acabarem os cupons",
    "avisos_arte": [
-    "Preço no Pix: escrever \"no Pix\" (no cartão, 3x de R$ 58,02)",
-    "Frete e prazo: conferir no CEP",
-    "Não escrever \"menor preço\"",
-    "Não usar os 41% que o site mostra"
+    "O preço de hoje já inclui o cupom: escrever \"com cupom\"",
+    "Cupom de 1 uso por CPF",
+    "Prazo de entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "RESERVA",
+   "produto": "Primer Blur Natura Una, 30 ml",
+   "loja": "Loja oficial Natura no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_880147-MLA81893599460_012025-O.jpg",
+   "preco_normal": 89.9,
+   "origem_preco_normal": "site da própria Natura (natura.com.br), 1 unidade, lido no dia",
+   "preco_hoje": 71.92,
+   "lido_em": "2026-12-28T10:00:00-03:00",
+   "queda_pct": 20,
+   "cupom": "20% da loja oficial Natura, aplicado automaticamente no carrinho, sem código. Mínimo R$ 49, desconto máximo R$ 70, 1 uso por CPF, até 04/01/2027 (dia incluído) ou até acabarem os cupons",
+   "preco_com_cupom": 71.92,
+   "link": "https://meli.la/1GARVGQ",
+   "link_de_afiliado": true,
+   "vale_ate": "2027-01-04, ou até acabarem os cupons",
+   "avisos_arte": [
+    "O preço de hoje já inclui o cupom: escrever \"com cupom\"",
+    "Cupom de 1 uso por CPF",
+    "Prazo de entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
    ],
    "texto_final": "#ad · Indicação Radar"
   }
