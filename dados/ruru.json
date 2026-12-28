@@ -1,12 +1,37 @@
 {
- "entrega_id": "2026-12-27-22h",
- "dia": "2026-12-27",
- "horario": "22h",
- "publicado_em": "2026-12-27T22:00:01-03:00",
- "nao_postar_depois_de": "2026-12-28T00:00:00-03:00",
- "tem_oferta": false,
+ "entrega_id": "2026-12-28-01h",
+ "dia": "2026-12-28",
+ "horario": "01h",
+ "publicado_em": "2026-12-28T02:15:20-03:00",
+ "nao_postar_depois_de": "2026-12-28T03:00:00-03:00",
+ "tem_oferta": true,
  "avisos": [
-  "Sem oferta boa confirmada em loja oficial neste horário: não postar oferta"
+  "Tema da arte: Ruru acordada de madrugada (coruja)",
+  "Conferir se o preço ainda é o mesmo antes de postar"
  ],
- "ofertas": []
+ "ofertas": [
+  {
+   "uso": "STORY",
+   "produto": "Faqueiro Tramontina Búzios em aço inox com facas para churrasco, 60 peças",
+   "loja": "Tramontina, loja oficial da marca",
+   "foto": "https://assets.tramontina.com.br/upload/tramon/imagens/CUT/23798056PDM001G.jpg",
+   "preco_normal": 204.17,
+   "origem_preco_normal": "loja parceira no site da Fast Shop, no Pix, lido no dia",
+   "preco_hoje": 165.35,
+   "lido_em": "2026-12-28T02:14:00-03:00",
+   "queda_pct": 19,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://www.tramontina.com.br/faqueiro-tramontina-buzios-em-aco-inox-com-facas-para-churrasco-60-pecas/23798056.html",
+   "link_de_afiliado": false,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Preço no Pix: escrever \"no Pix\" (no cartão, 3x de R$ 58,02)",
+    "Frete e prazo: conferir no CEP",
+    "Não escrever \"menor preço\"",
+    "Não usar os 41% que o site mostra"
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  }
+ ]
 }
