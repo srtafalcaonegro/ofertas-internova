@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-28T13:48-03:00",
+ "atualizado": "2026-12-28T22:49-03:00",
  "exemplo": false,
- "relampago": "https://s.shopee.com.br/8AYn5dO6m8",
+ "relampago": "https://s.shopee.com.br/1W1tkRfErP",
  "ofertas": [
   {
    "t": "Cartão Samsung microSD 256GB Express para Nintendo Switch 2",
    "loja": "Shopee",
    "cat": "Games",
-   "costume": 777.77,
+   "costume": 599.94,
    "hoje": 422.11,
    "link": "https://s.shopee.com.br/8AYlqeYHkK",
    "img": "https://cf.shopee.com.br/file/sg-11134201-825ba-mu98g4me5gci66",
    "nota": 5.0,
-   "desc": 46,
+   "desc": 30,
    "id": "shopee:58270353626",
    "desde": "2026-12-25T02:54-03:00",
    "conferido": true,
@@ -49,6 +49,36 @@
    "pg": "oferta/baba-eletronica-sem-fio-digital-com-visao-noturna-8228353101/"
   },
   {
+   "t": "Garrafa Térmica GLT Pressão 1L Preta Invicta",
+   "loja": "Shopee",
+   "cat": "Cozinha",
+   "costume": 59.9,
+   "hoje": 44.9,
+   "link": "https://s.shopee.com.br/8KsC35CtBS",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8258e-mwka1ah2fgnhc8",
+   "nota": 4.9,
+   "desc": 25,
+   "id": "shopee:11898909932",
+   "desde": "2026-12-28T22:49-03:00",
+   "conferido": true,
+   "pg": "oferta/garrafa-termica-glt-pressao-1l-preta-invicta-11898909932/"
+  },
+  {
+   "t": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler FANG APENAS 110V",
+   "loja": "Shopee",
+   "cat": "Beleza",
+   "costume": 52.99,
+   "hoje": 39.99,
+   "link": "https://s.shopee.com.br/7Kzdkk3Aiu",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo6363agfa195",
+   "nota": 4.7,
+   "desc": 25,
+   "id": "shopee:17793817412",
+   "desde": "2026-12-28T22:49-03:00",
+   "conferido": true,
+   "pg": "oferta/escova-secadora-alisador-eletrica-quente-cabelo-com-3-em1-17793817412/"
+  },
+  {
    "t": "Mamadeira de Silicone 150ml/240ml",
    "loja": "Shopee",
    "cat": "Bebê",
@@ -62,6 +92,21 @@
    "desde": "2026-12-28T13:48-03:00",
    "conferido": true,
    "pg": "oferta/mamadeira-de-silicone-150ml-240ml-58217827534/"
+  },
+  {
+   "t": "Escova Pet Secadora Elétrica para Secar e Remover Pelos de Gato e Cachorro Envio Rápido 110V",
+   "loja": "Shopee",
+   "cat": "Beleza",
+   "costume": 55.51,
+   "hoje": 43.99,
+   "link": "https://s.shopee.com.br/6fjwxW5i4q",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-824im-mfkaemy8ehhp10",
+   "nota": 4.9,
+   "desc": 21,
+   "id": "shopee:23198986851",
+   "desde": "2026-12-28T22:49-03:00",
+   "conferido": true,
+   "pg": "oferta/escova-pet-secadora-eletrica-para-secar-e-remover-pelos-de-23198986851/"
   },
   {
    "t": "Rastreador AirTag Smart Tag Localizador GPS para Mala-Automóveis-Pet-Criança Sem Limite de Distância",
@@ -154,19 +199,19 @@
    "pg": "oferta/sunga-lateral-adulto-masculino-selene-4291706801/"
   },
   {
-   "t": "Tênis Feminino Meia Calce Fácil Slip On Leve Flexível Confortável Caminhada Academia Casual",
+   "t": "Esteira Ergométrica Elétrica 2.0HP Silenciosa Dobrável 12km/h, Capacidade 120kg Uso Residencial",
    "loja": "Shopee",
-   "cat": "Moda",
-   "costume": 118.1,
-   "hoje": 24.8,
-   "link": "https://s.shopee.com.br/1gLHVNCDPB",
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyp5enbirpg574",
-   "nota": 4.6,
-   "desc": 79,
-   "id": "shopee:23897691943",
-   "desde": "2026-12-28T13:48-03:00",
+   "cat": "Esporte",
+   "costume": 2930.0,
+   "hoje": 586.0,
+   "link": "https://s.shopee.com.br/7VJ3x2KTLL",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820mf-mvocnw2vlqf774",
+   "nota": 4.9,
+   "desc": 80,
+   "id": "shopee:58201393980",
+   "desde": "2026-12-28T22:49-03:00",
    "conferido": false,
-   "pg": "oferta/tenis-feminino-meia-calce-facil-slip-on-leve-flexivel-23897691943/"
+   "pg": "oferta/esteira-ergometrica-eletrica-2-0hp-silenciosa-dobravel-12km-58201393980/"
   },
   {
    "t": "Baba Eletrônica Baby Monitor Vb603 Visão Noturna Dual Audio Cor Branco Estary Shop",
@@ -184,19 +229,19 @@
    "pg": "oferta/baba-eletronica-baby-monitor-vb603-visao-noturna-dual-audio-5351539370/"
   },
   {
-   "t": "Liquidificador Mondial Turbo 1200w 3L Inox L-1200 Preto 110V",
+   "t": "Tênis Feminino Meia Calce Fácil Slip On Leve Flexível Confortável Caminhada Academia Casual",
    "loja": "Shopee",
-   "cat": "Cozinha",
-   "costume": 792.81,
-   "hoje": 166.49,
-   "link": "https://s.shopee.com.br/8fV1LKCSnI",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825a9-meuhrokrwagy64",
-   "nota": 4.9,
+   "cat": "Moda",
+   "costume": 118.1,
+   "hoje": 24.8,
+   "link": "https://s.shopee.com.br/1gLHVNCDPB",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyp5enbirpg574",
+   "nota": 4.6,
    "desc": 79,
-   "id": "shopee:21498310169",
-   "desde": "2026-12-26T09:55-03:00",
+   "id": "shopee:23897691943",
+   "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/liquidificador-mondial-turbo-1200w-3l-inox-l-1200-preto-110v-21498310169/"
+   "pg": "oferta/tenis-feminino-meia-calce-facil-slip-on-leve-flexivel-23897691943/"
   },
   {
    "t": "50 Unidades Espelho De Bolsa Espelhinho Mão Tampa Protetora",
@@ -214,19 +259,19 @@
    "pg": "oferta/50-unidades-espelho-de-bolsa-espelhinho-mao-tampa-protetora-7130941074/"
   },
   {
-   "t": "Oxímetro de Dedo Digital Portátil | Medidor de Oxigênio SpO2 e Frequência Cardíaca com Tela LED Colorida",
+   "t": "Liquidificador Mondial Turbo 1200w 3L Inox L-1200 Preto 110V",
    "loja": "Shopee",
-   "cat": "Informática",
-   "costume": 99.95,
-   "hoje": 20.99,
-   "link": "https://s.shopee.com.br/4B2cU9gFeu",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rfhq-m94jsi5hwaol47",
-   "nota": 4.7,
+   "cat": "Cozinha",
+   "costume": 792.81,
+   "hoje": 166.49,
+   "link": "https://s.shopee.com.br/8fV1LKCSnI",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825a9-meuhrokrwagy64",
+   "nota": 4.9,
    "desc": 79,
-   "id": "shopee:23593603405",
-   "desde": "2026-12-23T19:52-03:00",
+   "id": "shopee:21498310169",
+   "desde": "2026-12-26T09:55-03:00",
    "conferido": false,
-   "pg": "oferta/oximetro-de-dedo-digital-portatil-medidor-de-oxigenio-spo2-e-23593603405/"
+   "pg": "oferta/liquidificador-mondial-turbo-1200w-3l-inox-l-1200-preto-110v-21498310169/"
   },
   {
    "t": "Lixeira inteligente, abertura automática por sensor, isolamento de odores, sem contato, design moderno",
@@ -244,19 +289,19 @@
    "pg": "oferta/lixeira-inteligente-abertura-automatica-por-sensor-6899672882/"
   },
   {
-   "t": "Termômetro De Testa Infravermelha Digital",
+   "t": "Oxímetro de Dedo Digital Portátil | Medidor de Oxigênio SpO2 e Frequência Cardíaca com Tela LED Colorida",
    "loja": "Shopee",
    "cat": "Informática",
-   "costume": 118.52,
-   "hoje": 24.89,
-   "link": "https://s.shopee.com.br/8poRXa8VH1",
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571",
-   "nota": 4.8,
+   "costume": 99.95,
+   "hoje": 20.99,
+   "link": "https://s.shopee.com.br/4B2cU9gFeu",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7rfhq-m94jsi5hwaol47",
+   "nota": 4.7,
    "desc": 79,
-   "id": "shopee:20599334746",
-   "desde": "2026-12-25T10:40-03:00",
+   "id": "shopee:23593603405",
+   "desde": "2026-12-23T19:52-03:00",
    "conferido": false,
-   "pg": "oferta/termometro-de-testa-infravermelha-digital-20599334746/"
+   "pg": "oferta/oximetro-de-dedo-digital-portatil-medidor-de-oxigenio-spo2-e-23593603405/"
   },
   {
    "t": "Espelho grande Orgânico com Moldura Lapidado 100x50 Caramelo",
@@ -274,19 +319,19 @@
    "pg": "oferta/espelho-grande-organico-com-moldura-lapidado-100x50-caramelo-8213577406/"
   },
   {
-   "t": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
+   "t": "Termômetro De Testa Infravermelha Digital",
    "loja": "Shopee",
-   "cat": "Cozinha",
-   "costume": 89.0,
-   "hoje": 18.69,
-   "link": "https://s.shopee.com.br/9fNZdlbM6Z",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rd48-lupf3z3a40mxf1",
+   "cat": "Informática",
+   "costume": 118.52,
+   "hoje": 24.89,
+   "link": "https://s.shopee.com.br/8poRXa8VH1",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lycomxmsjbc571",
    "nota": 4.8,
    "desc": 79,
-   "id": "shopee:22392992790",
-   "desde": "2026-12-22T19:40-03:00",
+   "id": "shopee:20599334746",
+   "desde": "2026-12-25T10:40-03:00",
    "conferido": false,
-   "pg": "oferta/batedor-misturador-mixer-eletrico-para-bebidas-leite-cafe-22392992790/"
+   "pg": "oferta/termometro-de-testa-infravermelha-digital-20599334746/"
   },
   {
    "t": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e Cozinha",
@@ -304,19 +349,19 @@
    "pg": "oferta/lixeira-quadrada-preta-16l-inteligente-automatica-com-sensor-4737632999/"
   },
   {
-   "t": "Suporte Articulado Aluminio Tablet iPad Celular 360 Giratorio Regulavel Altura Angulo Mesa Trabalho Estudo Desenho",
+   "t": "Batedor Misturador Mixer Elétrico para Bebidas Leite Café Clara de Ovo 2 em 1",
    "loja": "Shopee",
-   "cat": "Celulares",
-   "costume": 104.5,
-   "hoje": 22.99,
-   "link": "https://s.shopee.com.br/4fytVGvuIS",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8259i-mx16xf6eqx3t47",
+   "cat": "Cozinha",
+   "costume": 89.0,
+   "hoje": 18.69,
+   "link": "https://s.shopee.com.br/9fNZdlbM6Z",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7rd48-lupf3z3a40mxf1",
    "nota": 4.8,
-   "desc": 78,
-   "id": "shopee:58200846565",
-   "desde": "2026-12-25T10:40-03:00",
+   "desc": 79,
+   "id": "shopee:22392992790",
+   "desde": "2026-12-22T19:40-03:00",
    "conferido": false,
-   "pg": "oferta/suporte-articulado-aluminio-tablet-ipad-celular-360-58200846565/"
+   "pg": "oferta/batedor-misturador-mixer-eletrico-para-bebidas-leite-cafe-22392992790/"
   },
   {
    "t": "Necessaire De Viagem Starvibe Lilás American Tourister",
@@ -334,19 +379,19 @@
    "pg": "oferta/necessaire-de-viagem-starvibe-lilas-american-tourister-5266845282/"
   },
   {
-   "t": "Kit 6 Suporte  Cabo Clipe Universal O Invólucro Cord Organizador Para Cabos De Armazenamento",
+   "t": "Suporte Articulado Aluminio Tablet iPad Celular 360 Giratorio Regulavel Altura Angulo Mesa Trabalho Estudo Desenho",
    "loja": "Shopee",
-   "cat": "Cozinha",
-   "costume": 65.86,
-   "hoje": 14.49,
-   "link": "https://s.shopee.com.br/115aDEfeLa",
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzsz7wzfsv4e",
-   "nota": 4.7,
+   "cat": "Celulares",
+   "costume": 104.5,
+   "hoje": 22.99,
+   "link": "https://s.shopee.com.br/4fytVGvuIS",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8259i-mx16xf6eqx3t47",
+   "nota": 4.8,
    "desc": 78,
-   "id": "shopee:23797607273",
-   "desde": "2026-12-26T09:55-03:00",
+   "id": "shopee:58200846565",
+   "desde": "2026-12-25T10:40-03:00",
    "conferido": false,
-   "pg": "oferta/kit-6-suporte-cabo-clipe-universal-o-involucro-cord-23797607273/"
+   "pg": "oferta/suporte-articulado-aluminio-tablet-ipad-celular-360-58200846565/"
   },
   {
    "t": "Gloss Fran By Franciny Ehlke Lip Honey",
@@ -364,19 +409,19 @@
    "pg": "oferta/gloss-fran-by-franciny-ehlke-lip-honey-5242231824/"
   },
   {
-   "t": "Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt",
+   "t": "Kit 6 Suporte  Cabo Clipe Universal O Invólucro Cord Organizador Para Cabos De Armazenamento",
    "loja": "Shopee",
-   "cat": "Beleza",
-   "costume": 117.64,
-   "hoje": 25.88,
-   "link": "https://s.shopee.com.br/20y7tvcxbI",
-   "img": "https://cf.shopee.com.br/file/334c9a6d0320f20e974223a00f3717a1",
+   "cat": "Cozinha",
+   "costume": 65.86,
+   "hoje": 14.49,
+   "link": "https://s.shopee.com.br/115aDEfeLa",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzsz7wzfsv4e",
    "nota": 4.7,
    "desc": 78,
-   "id": "shopee:20946885118",
-   "desde": "2026-12-28T13:48-03:00",
+   "id": "shopee:23797607273",
+   "desde": "2026-12-26T09:55-03:00",
    "conferido": false,
-   "pg": "oferta/modelador-de-cachos-e-chapinha-2-em-1-mini-alisador-20946885118/"
+   "pg": "oferta/kit-6-suporte-cabo-clipe-universal-o-involucro-cord-23797607273/"
   },
   {
    "t": "Árvore De Natal 1,50m 300 Galhos Verde Base Metal Pinheiro Canadense Pacotinho Decor",
@@ -394,19 +439,19 @@
    "pg": "oferta/arvore-de-natal-1-50m-300-galhos-verde-base-metal-pinheiro-5216513913/"
   },
   {
-   "t": "810 PEÇAS LEGO NINJAGO NINJA TEMPLE SET BLOCOS DE CONSTRUÇÃO BRINQUEDOS EDUCATIVOS PRESENTES DE ANIVERSÁRIO DAS CRIANÇAS",
+   "t": "Modelador De Cachos E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt",
    "loja": "Shopee",
-   "cat": "Brinquedos",
-   "costume": 323.27,
-   "hoje": 71.12,
-   "link": "https://s.shopee.com.br/1D3WN8ULu",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-81zwo-mn6nogu95see7c",
-   "nota": 4.9,
+   "cat": "Beleza",
+   "costume": 117.64,
+   "hoje": 25.88,
+   "link": "https://s.shopee.com.br/20y7tvcxbI",
+   "img": "https://cf.shopee.com.br/file/334c9a6d0320f20e974223a00f3717a1",
+   "nota": 4.7,
    "desc": 78,
-   "id": "shopee:49959057410",
+   "id": "shopee:20946885118",
    "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/810-pecas-lego-ninjago-ninja-temple-set-blocos-de-construcao-49959057410/"
+   "pg": "oferta/modelador-de-cachos-e-chapinha-2-em-1-mini-alisador-20946885118/"
   },
   {
    "t": "Fone De Ouvido Para Capacete Moto Bluetooth Motoboy Headset Rgb Sem Fio Comunicador Woosh",
@@ -424,19 +469,19 @@
    "pg": "oferta/fone-de-ouvido-para-capacete-moto-bluetooth-motoboy-headset-5487858133/"
   },
   {
-   "t": "Projetor HY300 Mini Projetor Portátil LED WiFi Bluetooth Cinema em Casa Controle Remoto",
+   "t": "810 PEÇAS LEGO NINJAGO NINJA TEMPLE SET BLOCOS DE CONSTRUÇÃO BRINQUEDOS EDUCATIVOS PRESENTES DE ANIVERSÁRIO DAS CRIANÇAS",
    "loja": "Shopee",
-   "cat": "Celulares",
-   "costume": 808.65,
-   "hoje": 185.99,
-   "link": "https://s.shopee.com.br/70MnMBtt7b",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8262y-ml8364ncclj703",
-   "nota": 4.8,
-   "desc": 77,
-   "id": "shopee:21097623587",
-   "desde": "2026-12-25T10:40-03:00",
+   "cat": "Brinquedos",
+   "costume": 323.27,
+   "hoje": 71.12,
+   "link": "https://s.shopee.com.br/1D3WN8ULu",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-81zwo-mn6nogu95see7c",
+   "nota": 4.9,
+   "desc": 78,
+   "id": "shopee:49959057410",
+   "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/projetor-hy300-mini-projetor-portatil-led-wifi-bluetooth-21097623587/"
+   "pg": "oferta/810-pecas-lego-ninjago-ninja-temple-set-blocos-de-construcao-49959057410/"
   },
   {
    "t": "Abafador de Ruído Infantil Azul para Criança Autista Lehmox 32 dB",
@@ -454,19 +499,19 @@
    "pg": "oferta/abafador-de-ruido-infantil-azul-para-crianca-autista-lehmox-4857861253/"
   },
   {
-   "t": "Furadeira Elétrica Auto Reverso de Impacto Parafusadeira Drill 13MM 900w Super potente de Mão",
+   "t": "Projetor HY300 Mini Projetor Portátil LED WiFi Bluetooth Cinema em Casa Controle Remoto",
    "loja": "Shopee",
-   "cat": "Ferramentas",
-   "costume": 604.26,
-   "hoje": 138.98,
-   "link": "https://s.shopee.com.br/80FMGD9ynq",
-   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mjjpovk3k6bl23",
+   "cat": "Celulares",
+   "costume": 808.65,
+   "hoje": 185.99,
+   "link": "https://s.shopee.com.br/70MnMBtt7b",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8262y-ml8364ncclj703",
    "nota": 4.8,
    "desc": 77,
-   "id": "shopee:23293535434",
-   "desde": "2026-12-28T13:48-03:00",
+   "id": "shopee:21097623587",
+   "desde": "2026-12-25T10:40-03:00",
    "conferido": false,
-   "pg": "oferta/furadeira-eletrica-auto-reverso-de-impacto-parafusadeira-23293535434/"
+   "pg": "oferta/projetor-hy300-mini-projetor-portatil-led-wifi-bluetooth-21097623587/"
   },
   {
    "t": "Protetor auditivo Lehmox LEF-1220 Autista Tdah",
@@ -484,19 +529,19 @@
    "pg": "oferta/protetor-auditivo-lehmox-lef-1220-autista-tdah-7116002652/"
   },
   {
-   "t": "Creatina Max Titanium 300g Pura",
+   "t": "Furadeira Elétrica Auto Reverso de Impacto Parafusadeira Drill 13MM 900w Super potente de Mão",
    "loja": "Shopee",
-   "cat": "Esporte",
-   "costume": 178.26,
-   "hoje": 41.0,
-   "link": "https://s.shopee.com.br/2gDoxp5upo",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-22100-7b7tjvynfbivb7",
-   "nota": 4.9,
+   "cat": "Ferramentas",
+   "costume": 604.26,
+   "hoje": 138.98,
+   "link": "https://s.shopee.com.br/80FMGD9ynq",
+   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mjjpovk3k6bl23",
+   "nota": 4.8,
    "desc": 77,
-   "id": "shopee:9511754133",
+   "id": "shopee:23293535434",
    "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/creatina-max-titanium-300g-pura-9511754133/"
+   "pg": "oferta/furadeira-eletrica-auto-reverso-de-impacto-parafusadeira-23293535434/"
   },
   {
    "t": "Aparelho De Jantar 30 Peças - Copos 300ml, Pratos E Talheres",
@@ -514,19 +559,19 @@
    "pg": "oferta/aparelho-de-jantar-30-pecas-copos-300ml-pratos-e-talheres-4671541793/"
   },
   {
-   "t": "MAIMEITE Alisador De Cabelo Prancha Cabelo Profissional 210º  Chapinha Nano Titanium bivolt Liso/Cachos",
+   "t": "Creatina Max Titanium 300g Pura",
    "loja": "Shopee",
-   "cat": "Beleza",
-   "costume": 425.65,
-   "hoje": 97.9,
-   "link": "https://s.shopee.com.br/60UGfHNjUj",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820lu-muydj5bs7fup8b",
-   "nota": 4.8,
+   "cat": "Esporte",
+   "costume": 178.26,
+   "hoje": 41.0,
+   "link": "https://s.shopee.com.br/2gDoxp5upo",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-22100-7b7tjvynfbivb7",
+   "nota": 4.9,
    "desc": 77,
-   "id": "shopee:58204349628",
+   "id": "shopee:9511754133",
    "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/maimeite-alisador-de-cabelo-prancha-cabelo-profissional-210o-58204349628/"
+   "pg": "oferta/creatina-max-titanium-300g-pura-9511754133/"
   },
   {
    "t": "Kit 10 Luminaria Led Emergencia Barra 1w 6000k Branco Frio Br Cod:alut000803-10 Alut By Avant",
@@ -544,19 +589,19 @@
    "pg": "oferta/kit-10-luminaria-led-emergencia-barra-1w-6000k-branco-frio-5477212140/"
   },
   {
-   "t": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso Profissional",
+   "t": "2024 Novo T800 Ultra 2 Series 9 Resposta Ao Gesto Smart Watch Carregador Sem Fio À Prova D'água SmartWatch Esportivo",
    "loja": "Shopee",
-   "cat": "Outros",
-   "costume": 69.13,
-   "hoje": 15.9,
-   "link": "https://s.shopee.com.br/9V4Ag3bRIg",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-8259q-ms7wc69wowsn13",
-   "nota": 4.8,
+   "cat": "Eletrônicos",
+   "costume": 199.48,
+   "hoje": 45.88,
+   "link": "https://s.shopee.com.br/3g6NYum9px",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7reqh-m1xuimtg4wbicb",
+   "nota": 4.7,
    "desc": 77,
-   "id": "shopee:58216771345",
-   "desde": "2026-12-24T10:46-03:00",
+   "id": "shopee:22198011290",
+   "desde": "2026-12-28T22:49-03:00",
    "conferido": false,
-   "pg": "oferta/elastico-extensor-de-exercicios-pull-reducer-multi-funcao-58216771345/"
+   "pg": "oferta/2024-novo-t800-ultra-2-series-9-resposta-ao-gesto-smart-22198011290/"
   },
   {
    "t": "Kit 4 Cuecas Boxer Lupo Algodão Confortável Box Original",
@@ -574,19 +619,19 @@
    "pg": "oferta/kit-4-cuecas-boxer-lupo-algodao-confortavel-box-original-1871146249/"
   },
   {
-   "t": "Vitamina Feminina Energia e Disposição  - 60 Caps - Premium - Envio Imediato",
+   "t": "MAIMEITE Alisador De Cabelo Prancha Cabelo Profissional 210º  Chapinha Nano Titanium bivolt Liso/Cachos",
    "loja": "Shopee",
-   "cat": "Outros",
-   "costume": 90.87,
-   "hoje": 20.9,
-   "link": "https://s.shopee.com.br/20y9kHCn5A",
-   "img": "https://cf.shopee.com.br/file/br-11134211-820lj-moh9101psnphbd",
+   "cat": "Beleza",
+   "costume": 425.65,
+   "hoje": 97.9,
+   "link": "https://s.shopee.com.br/60UGfHNjUj",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lu-muydj5bs7fup8b",
    "nota": 4.8,
    "desc": 77,
-   "id": "shopee:23893585729",
-   "desde": "2026-12-25T10:40-03:00",
+   "id": "shopee:58204349628",
+   "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/vitamina-feminina-energia-e-disposicao-60-caps-premium-envio-23893585729/"
+   "pg": "oferta/maimeite-alisador-de-cabelo-prancha-cabelo-profissional-210o-58204349628/"
   },
   {
    "t": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
@@ -604,19 +649,19 @@
    "pg": "oferta/kit-hidrabene-k-glass-serum-completo-tratamento-facial-7913128550/"
   },
   {
-   "t": "ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml",
+   "t": "Smartwatch Original X9 Ultra Série 9 Bússola 49mm NFC GPS Esportivo Fitness Relógio Inteligente Para Android IOS",
    "loja": "Shopee",
-   "cat": "Beleza",
-   "costume": 49.92,
-   "hoje": 11.98,
-   "link": "https://s.shopee.com.br/70Mnr5TsRJ",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m8-mmvxxzgnnoqsff",
+   "cat": "Eletrônicos",
+   "costume": 303.35,
+   "hoje": 69.77,
+   "link": "https://s.shopee.com.br/30qglgohBt",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6m68a28wf2fc3",
    "nota": 4.8,
-   "desc": 76,
-   "id": "shopee:20398528613",
-   "desde": "2026-12-27T10:07-03:00",
+   "desc": 77,
+   "id": "shopee:22797600447",
+   "desde": "2026-12-28T22:49-03:00",
    "conferido": false,
-   "pg": "oferta/ana-1108-kit-3-pcs-porta-perfume-recarregavel-portatil-spray-20398528613/"
+   "pg": "oferta/smartwatch-original-x9-ultra-serie-9-bussola-49mm-nfc-gps-22797600447/"
   },
   {
    "t": "Massageador Pescoço Ombro Recarregável Maozinha Deep 3d",
@@ -634,19 +679,19 @@
    "pg": "oferta/massageador-pescoco-ombro-recarregavel-maozinha-deep-3d-4586939271/"
   },
   {
-   "t": "Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e Suporte p/ Roupas, Tênis e Closet Quarto",
+   "t": "Elástico Extensor de Exercícios Pull Reducer Multi Função Academia Em Casa Uso Profissional",
    "loja": "Shopee",
-   "cat": "Moda",
-   "costume": 174.96,
-   "hoje": 41.99,
-   "link": "https://s.shopee.com.br/4LM2gH23zR",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20",
+   "cat": "Outros",
+   "costume": 69.13,
+   "hoje": 15.9,
+   "link": "https://s.shopee.com.br/9V4Ag3bRIg",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-8259q-ms7wc69wowsn13",
    "nota": 4.8,
-   "desc": 76,
-   "id": "shopee:21797728567",
-   "desde": "2026-12-28T13:48-03:00",
+   "desc": 77,
+   "id": "shopee:58216771345",
+   "desde": "2026-12-24T10:46-03:00",
    "conferido": false,
-   "pg": "oferta/arara-4-5-andares-multiuso-c-sapateira-cabideiro-e-suporte-p-21797728567/"
+   "pg": "oferta/elastico-extensor-de-exercicios-pull-reducer-multi-funcao-58216771345/"
   },
   {
    "t": "Escorredor Suspenso Louça Pia 2 Níveis 75cm Aço Inox Preto SHANYIN",
@@ -664,19 +709,19 @@
    "pg": "oferta/escorredor-suspenso-louca-pia-2-niveis-75cm-aco-inox-preto-4217053789/"
   },
   {
-   "t": "ORIGINAL - Caixa de som com Bluetooth, Led modelo Alexa DE UM APARELHO SUPER BASS",
+   "t": "Vitamina Feminina Energia e Disposição  - 60 Caps - Premium - Envio Imediato",
    "loja": "Shopee",
-   "cat": "Eletrônicos",
-   "costume": 195.79,
-   "hoje": 46.99,
-   "link": "https://s.shopee.com.br/1W1qo4AtoO",
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mga94n5gip6s74",
-   "nota": 4.7,
-   "desc": 76,
-   "id": "shopee:22194652188",
+   "cat": "Outros",
+   "costume": 90.87,
+   "hoje": 20.9,
+   "link": "https://s.shopee.com.br/20y9kHCn5A",
+   "img": "https://cf.shopee.com.br/file/br-11134211-820lj-moh9101psnphbd",
+   "nota": 4.8,
+   "desc": 77,
+   "id": "shopee:23893585729",
    "desde": "2026-12-25T10:40-03:00",
    "conferido": false,
-   "pg": "oferta/original-caixa-de-som-com-bluetooth-led-modelo-alexa-de-um-22194652188/"
+   "pg": "oferta/vitamina-feminina-energia-e-disposicao-60-caps-premium-envio-23893585729/"
   },
   {
    "t": "Escorredor de Louça Expansível para 8 Pratos com Porta-Talheres e Bandeja para Pia em Aço Inox Preto",
@@ -694,19 +739,19 @@
    "pg": "oferta/escorredor-de-louca-expansivel-para-8-pratos-com-porta-7897336574/"
   },
   {
-   "t": "Fadvan W cílios 3D ventiladores de volume premade extensão de cílios fornece cílio naturais de vison",
+   "t": "ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml",
    "loja": "Shopee",
-   "cat": "Casa",
-   "costume": 74.96,
-   "hoje": 17.99,
-   "link": "https://s.shopee.com.br/9pgzEDXxw0",
-   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6mprp9rf10a",
+   "cat": "Beleza",
+   "costume": 49.92,
+   "hoje": 11.98,
+   "link": "https://s.shopee.com.br/70Mnr5TsRJ",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m8-mmvxxzgnnoqsff",
    "nota": 4.8,
    "desc": 76,
-   "id": "shopee:19113537114",
+   "id": "shopee:20398528613",
    "desde": "2026-12-27T10:07-03:00",
    "conferido": false,
-   "pg": "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/"
+   "pg": "oferta/ana-1108-kit-3-pcs-porta-perfume-recarregavel-portatil-spray-20398528613/"
   },
   {
    "t": "Tabua De Corte Para Cortar Dupla Face Aço Inox 304 Livre Bpa",
@@ -724,19 +769,19 @@
    "pg": "oferta/tabua-de-corte-para-cortar-dupla-face-aco-inox-304-livre-bpa-4246177665/"
   },
   {
-   "t": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
+   "t": "Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e Suporte p/ Roupas, Tênis e Closet Quarto",
    "loja": "Shopee",
-   "cat": "Beleza",
-   "costume": 120.79,
-   "hoje": 28.99,
-   "link": "https://s.shopee.com.br/2qXGjp5IOf",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820m4-mt40kup546py86",
+   "cat": "Moda",
+   "costume": 174.96,
+   "hoje": 41.99,
+   "link": "https://s.shopee.com.br/4LM2gH23zR",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20",
    "nota": 4.8,
    "desc": 76,
-   "id": "shopee:20846672583",
-   "desde": "2026-12-22T19:40-03:00",
+   "id": "shopee:21797728567",
+   "desde": "2026-12-28T13:48-03:00",
    "conferido": false,
-   "pg": "oferta/clareador-de-virilha-e-axila-creme-clareador-partes-intimas-20846672583/"
+   "pg": "oferta/arara-4-5-andares-multiuso-c-sapateira-cabideiro-e-suporte-p-21797728567/"
   },
   {
    "t": "Cesto para Roupas Bambu Dobrável com Tampa Bege 60L Texfine",
@@ -754,19 +799,19 @@
    "pg": "oferta/cesto-para-roupas-bambu-dobravel-com-tampa-bege-60l-texfine-5772496518/"
   },
   {
-   "t": "Painel Guarda Sol Proteção Solar Uv Para-brisa Carro",
+   "t": "ORIGINAL - Caixa de som com Bluetooth, Led modelo Alexa DE UM APARELHO SUPER BASS",
    "loja": "Shopee",
-   "cat": "Outros",
-   "costume": 99.96,
-   "hoje": 23.99,
-   "link": "https://s.shopee.com.br/907u58ZM5p",
-   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln1p17ganl50e7",
-   "nota": 4.8,
+   "cat": "Eletrônicos",
+   "costume": 195.79,
+   "hoje": 46.99,
+   "link": "https://s.shopee.com.br/1W1qo4AtoO",
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mga94n5gip6s74",
+   "nota": 4.7,
    "desc": 76,
-   "id": "shopee:22297079943",
-   "desde": "2026-12-26T09:55-03:00",
+   "id": "shopee:22194652188",
+   "desde": "2026-12-25T10:40-03:00",
    "conferido": false,
-   "pg": "oferta/painel-guarda-sol-protecao-solar-uv-para-brisa-carro-22297079943/"
+   "pg": "oferta/original-caixa-de-som-com-bluetooth-led-modelo-alexa-de-um-22194652188/"
   },
   {
    "t": "Mesa De Cabeceira Nicho De Mdp Mesinha Quarto Sala Decoração Brovália Marrom",
@@ -784,19 +829,19 @@
    "pg": "oferta/mesa-de-cabeceira-nicho-de-mdp-mesinha-quarto-sala-decoracao-4955223848/"
   },
   {
-   "t": "Alaxe5 Geração Alto Falante Original Envio Imediato Melhor Preço",
+   "t": "Fadvan W cílios 3D ventiladores de volume premade extensão de cílios fornece cílio naturais de vison",
    "loja": "Shopee",
-   "cat": "Outros",
-   "costume": 199.96,
-   "hoje": 47.99,
-   "link": "https://s.shopee.com.br/7VJ6IP583Y",
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg96j0hfs0ec19",
-   "nota": 4.6,
+   "cat": "Casa",
+   "costume": 74.96,
+   "hoje": 17.99,
+   "link": "https://s.shopee.com.br/9pgzEDXxw0",
+   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6mprp9rf10a",
+   "nota": 4.8,
    "desc": 76,
-   "id": "shopee:58250033091",
-   "desde": "2026-12-22T19:40-03:00",
+   "id": "shopee:19113537114",
+   "desde": "2026-12-27T10:07-03:00",
    "conferido": false,
-   "pg": "oferta/alaxe5-geracao-alto-falante-original-envio-imediato-melhor-58250033091/"
+   "pg": "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/"
   },
   {
    "t": "Chuveiro Ducha Flatt Quadrado Aquecedor Solar Gás",
@@ -814,19 +859,19 @@
    "pg": "oferta/chuveiro-ducha-flatt-quadrado-aquecedor-solar-gas-5514106952/"
   },
   {
-   "t": "Creatina Sabor 7Belo Max Titanium 300g Creatina 7 Belo",
+   "t": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
    "loja": "Shopee",
-   "cat": "Esporte",
-   "costume": 187.5,
-   "hoje": 45.0,
-   "link": "https://s.shopee.com.br/1BP1B4BctG",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820l5-mnn3go0t0e0x13",
-   "nota": 4.9,
+   "cat": "Beleza",
+   "costume": 120.79,
+   "hoje": 28.99,
+   "link": "https://s.shopee.com.br/2qXGjp5IOf",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820m4-mt40kup546py86",
+   "nota": 4.8,
    "desc": 76,
-   "id": "shopee:42130479011",
-   "desde": "2026-12-28T13:48-03:00",
+   "id": "shopee:20846672583",
+   "desde": "2026-12-22T19:40-03:00",
    "conferido": false,
-   "pg": "oferta/creatina-sabor-7belo-max-titanium-300g-creatina-7-belo-42130479011/"
+   "pg": "oferta/clareador-de-virilha-e-axila-creme-clareador-partes-intimas-20846672583/"
   },
   {
    "t": "Kit 12 Serra Copo Diamantada 6-35mm Broca Vidro Cerâmica",
@@ -844,64 +889,19 @@
    "pg": "oferta/kit-12-serra-copo-diamantada-6-35mm-broca-vidro-ceramica-6941724072/"
   },
   {
-   "t": "Filtro de Café Inox Reutilizável ☕ Coador de Café Pour Over Aço Inoxidável | Sem Papel",
+   "t": "Painel Guarda Sol Proteção Solar Uv Para-brisa Carro",
    "loja": "Shopee",
-   "cat": "Cozinha",
-   "costume": 79.96,
-   "hoje": 19.99,
-   "link": "https://s.shopee.com.br/2VuNzz9TKp",
-   "img": "https://cf.shopee.com.br/file/br-11134207-820l7-mlhvptmepczo38",
-   "nota": 4.7,
-   "desc": 75,
-   "id": "shopee:58204640867",
-   "desde": "2026-12-26T09:55-03:00",
-   "conferido": false,
-   "pg": "oferta/filtro-de-cafe-inox-reutilizavel-coador-de-cafe-pour-over-58204640867/"
-  },
-  {
-   "t": "Estrado de Cama Casal Hot Wheels Preto Romantic Crown com Armazenamento",
-   "loja": "Mercado Livre",
-   "cat": "Casa",
-   "costume": 999.99,
-   "hoje": 299.99,
-   "link": "https://meli.la/24gU2kF",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_679587-MLA106326781862_022026-O.webp",
-   "nota": 4.9,
-   "desc": 70,
-   "id": "ml:MLB5519257301",
-   "desde": "2026-12-28T13:01-03:00",
-   "conferido": false,
-   "pg": "oferta/estrado-de-cama-casal-hot-wheels-preto-romantic-crown-com-5519257301/"
-  },
-  {
-   "t": "Mini Liquidificador Portátil Shake 6 Laminas + Cabo USB",
-   "loja": "Shopee",
-   "cat": "Cozinha",
-   "costume": 101.96,
-   "hoje": 25.49,
-   "link": "https://s.shopee.com.br/2gDoCIZIxg",
-   "img": "https://cf.shopee.com.br/file/br-11134207-7qukw-lihnnsnqd8dscc",
-   "nota": 4.6,
-   "desc": 75,
-   "id": "shopee:23218022612",
-   "desde": "2026-12-26T09:55-03:00",
-   "conferido": false,
-   "pg": "oferta/mini-liquidificador-portatil-shake-6-laminas-cabo-usb-23218022612/"
-  },
-  {
-   "t": "Cesto De Roupa Kontuz cesto para roupas brinquedos banheiro lavanderia quarto Cor Cinza",
-   "loja": "Mercado Livre",
-   "cat": "Brinquedos",
-   "costume": 119.9,
-   "hoje": 34.9,
-   "link": "https://meli.la/1gre9Dr",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_891915-MLA95697252472_102025-O.webp",
+   "cat": "Outros",
+   "costume": 99.96,
+   "hoje": 23.99,
+   "link": "https://s.shopee.com.br/907u58ZM5p",
+   "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln1p17ganl50e7",
    "nota": 4.8,
-   "desc": 70,
-   "id": "ml:MLB3924911726",
-   "desde": "2026-12-28T13:01-03:00",
+   "desc": 76,
+   "id": "shopee:22297079943",
+   "desde": "2026-12-26T09:55-03:00",
    "conferido": false,
-   "pg": "oferta/cesto-de-roupa-kontuz-cesto-para-roupas-brinquedos-banheiro-3924911726/"
+   "pg": "oferta/painel-guarda-sol-protecao-solar-uv-para-brisa-carro-22297079943/"
   }
  ]
 }
