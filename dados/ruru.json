@@ -2,12 +2,12 @@
  "entrega_id": "2026-12-28-22h",
  "dia": "2026-12-28",
  "horario": "22h",
- "publicado_em": "2026-12-28T21:57:18-03:00",
- "nao_postar_depois_de": "2026-12-29T00:00:00-03:00",
+ "publicado_em": "2026-12-29T00:16:04-03:00",
+ "nao_postar_depois_de": "2026-12-29T01:00:00-03:00",
  "tem_oferta": true,
  "avisos": [
-  "Conferir se o preço ainda é o mesmo antes de postar",
-  "Os três produtos chegam por volta de 4 de janeiro, depois do Ano-Novo: avisar na arte"
+  "Entrega das 22h renovada: postar só se estes stories ainda não foram postados",
+  "Preços relidos às 00h16 de 29/12; conferir se continuam iguais antes de postar"
  ],
  "ofertas": [
   {
@@ -16,9 +16,9 @@
    "loja": "Loja oficial Época Cosméticos no Mercado Livre",
    "foto": "https://http2.mlstatic.com/D_NQ_NP_837910-MLA114036163084_072026-O.jpg",
    "preco_normal": 199.99,
-   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo perfume de 200 ml, lido no dia; no site da Época custa R$ 240,50",
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo perfume de 200 ml, lido em 28/12; no site da Época custa R$ 240,50, relido em 29/12",
    "preco_hoje": 104.5,
-   "lido_em": "2026-12-28T21:54:00-03:00",
+   "lido_em": "2026-12-29T00:16:00-03:00",
    "queda_pct": 48,
    "cupom": null,
    "preco_com_cupom": null,
@@ -27,8 +27,8 @@
    "vale_ate": null,
    "avisos_arte": [
     "Preço no Pix (R$ 110,00 no cartão, em 4x sem juros)",
-    "Entrega por volta de 4 de janeiro: conferir no CEP",
-    "Não escrever \"menor preço\""
+    "Não escrever \"menor preço\"",
+    "Prazo e valor da entrega: conferir no CEP"
    ],
    "texto_final": "#ad · Indicação Radar"
   },
@@ -38,9 +38,9 @@
    "loja": "Loja oficial Época Cosméticos no Mercado Livre",
    "foto": "https://http2.mlstatic.com/D_NQ_NP_923489-MLB116832381744_092026-O.jpg",
    "preco_normal": 122.55,
-   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), mesmo shampoo de 200 ml, lido no dia",
+   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), mesmo shampoo de 200 ml, relido em 29/12",
    "preco_hoje": 65.87,
-   "lido_em": "2026-12-28T21:54:00-03:00",
+   "lido_em": "2026-12-29T00:16:00-03:00",
    "queda_pct": 46,
    "cupom": null,
    "preco_com_cupom": null,
@@ -48,8 +48,8 @@
    "link_de_afiliado": true,
    "vale_ate": null,
    "avisos_arte": [
-    "Entrega por volta de 4 de janeiro, com frete a conferir no CEP",
-    "Não escrever \"menor preço\""
+    "Não escrever \"menor preço\"",
+    "Prazo e valor da entrega: conferir no CEP"
    ],
    "texto_final": "#ad · Indicação Radar"
   },
@@ -59,9 +59,9 @@
    "loja": "Loja oficial Época Cosméticos no Mercado Livre",
    "foto": "https://http2.mlstatic.com/D_NQ_NP_642427-MLB118521862500_102026-O.jpg",
    "preco_normal": 89.46,
-   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), lido no dia; no site da Creamy custa R$ 98,99",
+   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), relido em 29/12; no site da Creamy custava R$ 98,99 em 28/12",
    "preco_hoje": 72.29,
-   "lido_em": "2026-12-28T21:54:00-03:00",
+   "lido_em": "2026-12-29T00:16:00-03:00",
    "queda_pct": 19,
    "cupom": null,
    "preco_com_cupom": null,
@@ -69,8 +69,8 @@
    "link_de_afiliado": true,
    "vale_ate": null,
    "avisos_arte": [
-    "Entrega por volta de 4 de janeiro, com frete a conferir no CEP",
-    "Não escrever \"menor preço\""
+    "Não escrever \"menor preço\"",
+    "Prazo e valor da entrega: conferir no CEP"
    ],
    "texto_final": "#ad · Indicação Radar"
   }
