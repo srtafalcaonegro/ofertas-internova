@@ -2,12 +2,12 @@
  "entrega_id": "2026-12-28-22h",
  "dia": "2026-12-28",
  "horario": "22h",
- "publicado_em": "2026-12-28T21:55:12-03:00",
+ "publicado_em": "2026-12-28T21:56:19-03:00",
  "nao_postar_depois_de": "2026-12-29T00:00:00-03:00",
  "tem_oferta": true,
  "avisos": [
   "Conferir se o preço ainda é o mesmo antes de postar",
-  "Os três produtos da Época chegam por volta de 4 de janeiro, depois do Ano-Novo: avisar na arte"
+  "Os três produtos chegam por volta de 4 de janeiro, depois do Ano-Novo: avisar na arte"
  ],
  "ofertas": [
   {
@@ -70,28 +70,6 @@
    "vale_ate": null,
    "avisos_arte": [
     "Entrega por volta de 4 de janeiro, com frete a conferir no CEP",
-    "Não escrever \"menor preço\""
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "STORY",
-   "produto": "Sérum facial NIVEA Luminous630 Skin Glow, 30 ml",
-   "loja": "Loja oficial NIVEA no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_839368-MLA92714224663_092025-O.jpg",
-   "preco_normal": 74.9,
-   "origem_preco_normal": "Farmácia Indiana (farmaciaindiana.com.br), mesmo sérum de 30 ml, lido no dia; na Pague Menos custa R$ 99,99",
-   "preco_hoje": 60.99,
-   "lido_em": "2026-12-28T21:54:00-03:00",
-   "queda_pct": 19,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/22uzX53",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Preço no Pix (R$ 67,77 em outros meios)",
-    "Frete e prazo: conferir no CEP",
     "Não escrever \"menor preço\""
    ],
    "texto_final": "#ad · Indicação Radar"
