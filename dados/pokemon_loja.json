@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T09:53-03:00",
+ "atualizado": "2026-12-29T10:53-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -14,6 +14,20 @@
    "desde": "2026-12-24T01:56:30",
    "visto": "2026-12-29T06:20:49",
    "loja": "Amazon"
+  },
+  {
+   "id": "mlgrupo:MLB88954208",
+   "t": "Celebração de 30 anos – Box coleção Celebração de 30 anos Umbreon (UPC)",
+   "tipo": "Coleção Celebração 30 anos (UPC)",
+   "hoje": 569.0,
+   "sugerido": 599.99,
+   "abaixo": true,
+   "link": "https://meli.la/1Z2T89Y",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_982899-MLA122117003774_122026-AB.webp",
+   "ultima": false,
+   "desde": "2026-12-29T09:54:13",
+   "visto": "2026-12-29T09:54:13",
+   "loja": "Mercado Livre"
   },
   {
    "id": "amazon:B0HDWX4J41",
@@ -54,19 +68,6 @@
    "img": "https://http2.mlstatic.com/D_Q_NP_2X_775851-MLB117431231768_102026-AB-lata-pokemon-umbreon-2026-celebraco-de-30-anos-portugus.webp",
    "ultima": false,
    "desde": "2026-12-24T03:36:37",
-   "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "mlpoke:MLBU5612542836",
-   "t": "Minilata Pokémon 30 Anos Celebração Greninja 2026 Português",
-   "tipo": "Minilata",
-   "hoje": 77.99,
-   "sugerido": 77.99,
-   "abaixo": false,
-   "link": "https://meli.la/1msc36F",
-   "img": "https://http2.mlstatic.com/D_Q_NP_2X_814104-MLB117432112660_102026-AB-minilata-pokemon-30-anos-celebraco-greninja-2026-portugus.webp",
-   "ultima": false,
-   "desde": "2026-12-29T09:53:53",
    "loja": "Loja Oficial Pokémon · Mercado Livre"
   },
   {
