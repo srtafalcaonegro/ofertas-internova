@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T08:53-03:00",
+ "atualizado": "2026-12-29T09:53-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -26,7 +26,7 @@
    "img": "https://m.media-amazon.com/images/I/81vPiJ6dwhL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T15:16:05",
-   "visto": "2026-12-28T11:49:06",
+   "visto": "2026-12-29T09:08:29",
    "loja": "Amazon"
   },
   {
@@ -40,7 +40,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-29T06:20:49",
+   "visto": "2026-12-29T09:08:29",
    "loja": "Amazon"
   },
   {
@@ -57,6 +57,19 @@
    "loja": "Loja Oficial Pokémon · Mercado Livre"
   },
   {
+   "id": "mlpoke:MLBU5612542836",
+   "t": "Minilata Pokémon 30 Anos Celebração Greninja 2026 Português",
+   "tipo": "Minilata",
+   "hoje": 77.99,
+   "sugerido": 77.99,
+   "abaixo": false,
+   "link": "https://meli.la/1msc36F",
+   "img": "https://http2.mlstatic.com/D_Q_NP_2X_814104-MLB117432112660_102026-AB-minilata-pokemon-30-anos-celebraco-greninja-2026-portugus.webp",
+   "ultima": false,
+   "desde": "2026-12-29T09:53:53",
+   "loja": "Loja Oficial Pokémon · Mercado Livre"
+  },
+  {
    "id": "amazon:B0HMDJB39F",
    "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
    "tipo": "Baralho Espeon/Umbreon",
@@ -67,7 +80,7 @@
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-29T06:20:49",
+   "visto": "2026-12-29T09:08:29",
    "loja": "Amazon"
   }
  ]
