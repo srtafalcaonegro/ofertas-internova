@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T21:04-03:00",
+ "atualizado": "2026-12-28T23:03-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -13,6 +13,20 @@
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
    "visto": "2026-12-28T16:44:21",
+   "loja": "Amazon"
+  },
+  {
+   "id": "amazon:B0HFNSM2T3",
+   "t": "Pokémon TCG, Celebração de 30 anos – Blister Duplo Pokémon com moeda",
+   "tipo": "Blister duplo",
+   "hoje": 57.26,
+   "sugerido": 69.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HFNSM2T3",
+   "img": "https://m.media-amazon.com/images/I/61z3WkmMcUL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-28T21:47:44",
+   "visto": "2026-12-28T21:47:44",
    "loja": "Amazon"
   },
   {
@@ -40,7 +54,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-28T16:44:21",
+   "visto": "2026-12-28T21:47:44",
    "loja": "Amazon"
   },
   {
@@ -67,7 +81,7 @@
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-28T16:44:21",
+   "visto": "2026-12-28T21:47:44",
    "loja": "Amazon"
   }
  ]
