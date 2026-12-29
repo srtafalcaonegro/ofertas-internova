@@ -1,76 +1,78 @@
 {
- "entrega_id": "2026-12-28-22h",
- "dia": "2026-12-28",
- "horario": "22h",
- "publicado_em": "2026-12-29T00:16:04-03:00",
- "nao_postar_depois_de": "2026-12-29T01:00:00-03:00",
+ "entrega_id": "2026-12-29-01h",
+ "dia": "2026-12-29",
+ "horario": "01h",
+ "publicado_em": "2026-12-29T00:56:02-03:00",
+ "nao_postar_depois_de": "2026-12-29T03:00:00-03:00",
  "tem_oferta": true,
  "avisos": [
-  "Entrega das 22h renovada: postar só se estes stories ainda não foram postados",
-  "Preços relidos às 00h16 de 29/12; conferir se continuam iguais antes de postar"
+  "Tema da arte: Ruru acordada de madrugada (coruja)",
+  "Conferir se o preço ainda é o mesmo antes de postar"
  ],
  "ofertas": [
   {
    "uso": "STORY",
-   "produto": "Perfume Phebo Folhas de Menta, eau de toilette, 200 ml",
+   "produto": "Balm leave-in Cadiveu Essentials Quartzo Shine, 120 ml",
    "loja": "Loja oficial Época Cosméticos no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_837910-MLA114036163084_072026-O.jpg",
-   "preco_normal": 199.99,
-   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo perfume de 200 ml, lido em 28/12; no site da Época custa R$ 240,50, relido em 29/12",
-   "preco_hoje": 104.5,
-   "lido_em": "2026-12-29T00:16:00-03:00",
-   "queda_pct": 48,
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_711434-MLB119046177888_112026-O.jpg",
+   "preco_normal": 49.41,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo leave-in de 120 ml, lido em 29/12; no site da Época custa R$ 79,90",
+   "preco_hoje": 34.91,
+   "lido_em": "2026-12-29T00:54:00-03:00",
+   "queda_pct": 29,
    "cupom": null,
    "preco_com_cupom": null,
-   "link": "https://meli.la/1A9dA8R",
+   "link": "https://meli.la/1DPh8FU",
    "link_de_afiliado": true,
    "vale_ate": null,
    "avisos_arte": [
-    "Preço no Pix (R$ 110,00 no cartão, em 4x sem juros)",
-    "Não escrever \"menor preço\"",
-    "Prazo e valor da entrega: conferir no CEP"
+    "Preço no Pix (R$ 35,99 nos outros meios)",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
    ],
    "texto_final": "#ad · Indicação Radar"
   },
   {
    "uso": "STORY",
-   "produto": "Shampoo Nioxin Scalp Recovery, 200 ml",
+   "produto": "Body mist Jo Malone English Pear & Freesia, 100 ml",
    "loja": "Loja oficial Época Cosméticos no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_923489-MLB116832381744_092026-O.jpg",
-   "preco_normal": 122.55,
-   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), mesmo shampoo de 200 ml, relido em 29/12",
-   "preco_hoje": 65.87,
-   "lido_em": "2026-12-29T00:16:00-03:00",
-   "queda_pct": 46,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/2ZpL5sK",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Não escrever \"menor preço\"",
-    "Prazo e valor da entrega: conferir no CEP"
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "STORY",
-   "produto": "Creamy Glicointense Peel, gel-creme facial, 30 g",
-   "loja": "Loja oficial Época Cosméticos no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_642427-MLB118521862500_102026-O.jpg",
-   "preco_normal": 89.46,
-   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), relido em 29/12; no site da Creamy custava R$ 98,99 em 28/12",
-   "preco_hoje": 72.29,
-   "lido_em": "2026-12-29T00:16:00-03:00",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_845922-MLA115907682317_082026-O.jpg",
+   "preco_normal": 352.75,
+   "origem_preco_normal": "site da própria Época Cosméticos (epocacosmeticos.com.br), lido em 29/12",
+   "preco_hoje": 284.99,
+   "lido_em": "2026-12-29T00:54:00-03:00",
    "queda_pct": 19,
    "cupom": null,
    "preco_com_cupom": null,
-   "link": "https://meli.la/2KSD35V",
+   "link": "https://meli.la/2VaNse5",
    "link_de_afiliado": true,
    "vale_ate": null,
    "avisos_arte": [
-    "Não escrever \"menor preço\"",
-    "Prazo e valor da entrega: conferir no CEP"
+    "Preço no Pix (R$ 299,99 nos outros meios)",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "STORY",
+   "produto": "Perfume Lancôme La Vie Est Belle L'Elixir Very Cherry, eau de parfum, 30 ml",
+   "loja": "Loja oficial Época Cosméticos no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_796359-MLB118807726982_102026-O.jpg",
+   "preco_normal": 512.92,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo perfume de 30 ml, lido em 29/12; no site da Época custa R$ 598,90",
+   "preco_hoje": 427.99,
+   "lido_em": "2026-12-29T00:54:00-03:00",
+   "queda_pct": 17,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/1qsYsHU",
+   "link_de_afiliado": true,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Em até 8x de R$ 53,50 sem juros",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
    ],
    "texto_final": "#ad · Indicação Radar"
   }
