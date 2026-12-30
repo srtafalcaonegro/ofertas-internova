@@ -18,14 +18,23 @@
    "costume": 114.9,
    "pg": "oferta/eucerin-protetor-solar-facial-oil-control-fps-60-50ml-58256247007/"
   },
-  "oferta/tenis-masculino-e-feminino-esportivo-caminhada-dia-a-dia-do-58268781432/": {
-   "t": "Tenis masculino e feminino esportivo caminhada dia a dia do 33 ao 45 ENVIO IMEDIATO BARATO",
-   "cat": "Moda",
-   "img": "https://cf.shopee.com.br/file/br-11134201-820l5-mti2bchxcgldd0",
+  "oferta/baba-eletronica-sem-fio-digital-com-visao-noturna-8228353101/": {
+   "t": "Babá Eletrônica Sem Fio Digital Com Visão Noturna",
+   "cat": "Bebê",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-7rdvg-mdm2sfc3bz8911",
    "loja": "Shopee",
-   "hoje": 75.53,
-   "costume": 104.9,
-   "pg": "oferta/tenis-masculino-e-feminino-esportivo-caminhada-dia-a-dia-do-58268781432/"
+   "hoje": 170.99,
+   "costume": 234.62,
+   "pg": "oferta/baba-eletronica-sem-fio-digital-com-visao-noturna-8228353101/"
+  },
+  "oferta/cartao-samsung-microsd-256gb-express-para-nintendo-switch-2-58270353626/": {
+   "t": "Cartão Samsung microSD 256GB Express para Nintendo Switch 2",
+   "cat": "Games",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825ba-mu98g4me5gci66",
+   "loja": "Shopee",
+   "hoje": 444.33,
+   "costume": 599.94,
+   "pg": "oferta/cartao-samsung-microsd-256gb-express-para-nintendo-switch-2-58270353626/"
   },
   "oferta/gamela-redonda-com-tampa-de-vidro-madeira-teca-nobre-58268132880/": {
    "t": "Gamela Redonda com Tampa de Vidro Madeira Teca Nobre Churrasco Tabua Tábua Carne Petisco Frios Cozinha Fondue",
@@ -530,15 +539,6 @@
    "hoje": 132.0,
    "costume": 459.0,
    "pg": "oferta/shampoo-automotivo-neutro-concentrado-v-floc-5l-vonixx-5864074778/"
-  },
-  "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/": {
-   "t": "Fadvan W cílios 3D ventiladores de volume premade extensão de cílios fornece cílio naturais de vison",
-   "cat": "Casa",
-   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6mprp9rf10a",
-   "loja": "Shopee",
-   "hoje": 17.99,
-   "costume": 74.96,
-   "pg": "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/"
   }
  },
  "encerradas": {
@@ -1642,26 +1642,6 @@
    "pg": "oferta/kit-12-serra-copo-diamantada-6-35mm-broca-vidro-ceramica-6941724072/",
    "saiu": "2026-12-29"
   },
-  "oferta/cartao-samsung-microsd-256gb-express-para-nintendo-switch-2-58270353626/": {
-   "t": "Cartão Samsung microSD 256GB Express para Nintendo Switch 2",
-   "cat": "Games",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825ba-mu98g4me5gci66",
-   "loja": "Shopee",
-   "hoje": 422.11,
-   "costume": 599.94,
-   "pg": "oferta/cartao-samsung-microsd-256gb-express-para-nintendo-switch-2-58270353626/",
-   "saiu": "2026-12-29"
-  },
-  "oferta/baba-eletronica-sem-fio-digital-com-visao-noturna-8228353101/": {
-   "t": "Babá Eletrônica Sem Fio Digital Com Visão Noturna",
-   "cat": "Bebê",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-7rdvg-mdm2sfc3bz8911",
-   "loja": "Shopee",
-   "hoje": 170.99,
-   "costume": 234.62,
-   "pg": "oferta/baba-eletronica-sem-fio-digital-com-visao-noturna-8228353101/",
-   "saiu": "2026-12-29"
-  },
   "oferta/mamadeira-de-silicone-150ml-240ml-58217827534/": {
    "t": "Mamadeira de Silicone 150ml/240ml",
    "cat": "Bebê",
@@ -2090,6 +2070,26 @@
    "hoje": 99.9,
    "costume": 333.0,
    "pg": "oferta/tenis-asics-revelation-original-couro-leve-treino-academia-4656853177/",
+   "saiu": "2026-12-30"
+  },
+  "oferta/tenis-masculino-e-feminino-esportivo-caminhada-dia-a-dia-do-58268781432/": {
+   "t": "Tenis masculino e feminino esportivo caminhada dia a dia do 33 ao 45 ENVIO IMEDIATO BARATO",
+   "cat": "Moda",
+   "img": "https://cf.shopee.com.br/file/br-11134201-820l5-mti2bchxcgldd0",
+   "loja": "Shopee",
+   "hoje": 75.53,
+   "costume": 104.9,
+   "pg": "oferta/tenis-masculino-e-feminino-esportivo-caminhada-dia-a-dia-do-58268781432/",
+   "saiu": "2026-12-30"
+  },
+  "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/": {
+   "t": "Fadvan W cílios 3D ventiladores de volume premade extensão de cílios fornece cílio naturais de vison",
+   "cat": "Casa",
+   "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwi6mprp9rf10a",
+   "loja": "Shopee",
+   "hoje": 17.99,
+   "costume": 74.96,
+   "pg": "oferta/fadvan-w-cilios-3d-ventiladores-de-volume-premade-extensao-19113537114/",
    "saiu": "2026-12-30"
   }
  }
