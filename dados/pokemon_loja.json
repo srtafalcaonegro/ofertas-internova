@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T01:05-03:00",
+ "atualizado": "2026-12-30T02:14-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -13,20 +13,6 @@
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
    "visto": "2026-12-29T17:07:11",
-   "loja": "Amazon"
-  },
-  {
-   "id": "amazon:B0HFNZP4JX",
-   "t": "Pokémon TCG, Celebração de 30 anos – Box Pokémon Coleção com Pôster",
-   "tipo": "Box com Pôster",
-   "hoje": 94.84,
-   "sugerido": 115.99,
-   "abaixo": true,
-   "link": "https://www.amazon.com.br/dp/B0HFNZP4JX",
-   "img": "https://m.media-amazon.com/images/I/71OchLRX0DL._AC_UL320_.jpg",
-   "ultima": false,
-   "desde": "2026-12-29T23:09:36",
-   "visto": "2026-12-29T23:09:36",
    "loja": "Amazon"
   },
   {
@@ -68,7 +54,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-29T14:05:41",
+   "visto": "2026-12-30T01:14:08",
    "loja": "Amazon"
   },
   {
@@ -95,7 +81,7 @@
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-29T14:05:41",
+   "visto": "2026-12-30T01:14:08",
    "loja": "Amazon"
   }
  ]
