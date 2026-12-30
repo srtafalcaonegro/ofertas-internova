@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-30T08:28-03:00",
+ "atualizado": "2026-12-30T09:37-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
    "t": "Pokémon TCG: 30TH Celebration Mini Tin - Greninja (Night)",
    "tipo": "Box ex Greninja/Sylveon",
-   "hoje": 113.9,
+   "hoje": 139.99,
    "sugerido": 169.99,
    "abaixo": true,
    "link": "https://www.amazon.com.br/dp/B0H77W3H3C",
    "img": "https://m.media-amazon.com/images/I/71wzCBhIYzL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-29T17:07:11",
+   "visto": "2026-12-30T08:39:22",
    "loja": "Amazon"
   },
   {
@@ -33,14 +33,14 @@
    "id": "amazon:B0HDWX4J41",
    "t": "Pokémon TCG: Deck Crafter’s Collection (2026)",
    "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 114.47,
+   "hoje": 114.45,
    "sugerido": 115.99,
    "abaixo": true,
    "link": "https://www.amazon.com.br/dp/B0HDWX4J41",
    "img": "https://m.media-amazon.com/images/I/81vPiJ6dwhL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T15:16:05",
-   "visto": "2026-12-29T09:08:29",
+   "visto": "2026-12-30T08:39:22",
    "loja": "Amazon"
   },
   {
@@ -54,7 +54,7 @@
    "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-30T06:09:43",
+   "visto": "2026-12-30T08:39:22",
    "loja": "Amazon"
   },
   {
@@ -81,7 +81,7 @@
    "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-30T06:09:43",
+   "visto": "2026-12-30T08:39:22",
    "loja": "Amazon"
   }
  ]
