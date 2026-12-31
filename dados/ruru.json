@@ -1,12 +1,124 @@
 {
- "entrega_id": "2026-12-30-22h",
- "dia": "2026-12-30",
- "horario": "22h",
- "publicado_em": "2026-12-30T22:06:05-03:00",
- "nao_postar_depois_de": "2026-12-31T00:00:00-03:00",
- "tem_oferta": false,
+ "entrega_id": "2026-12-31-16h",
+ "dia": "2026-12-31",
+ "horario": "16h",
+ "publicado_em": "2026-12-31T17:09:18-03:00",
+ "nao_postar_depois_de": "2026-12-31T18:00:00-03:00",
+ "tem_oferta": true,
  "avisos": [
-  "Sem oferta verificada neste horário: não postar oferta às 22h"
+  "Conferir se o preço ainda é o mesmo antes de postar"
  ],
- "ofertas": []
+ "ofertas": [
+  {
+   "uso": "FEED",
+   "produto": "Mala Samsonite Bahia Lite EXP, tamanho médio, preta",
+   "loja": "Loja oficial Samsonite no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_841317-MLA100005503265_122025-O.jpg",
+   "preco_normal": 897.99,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesma mala, lido em 31/12",
+   "preco_hoje": 584.99,
+   "lido_em": "2026-12-31T17:09:00-03:00",
+   "queda_pct": 35,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/27aMznE",
+   "link_de_afiliado": true,
+   "vale_ate": "2026-12-31T23:58:00-03:00",
+   "avisos_arte": [
+    "Oferta relâmpago: termina hoje perto da meia-noite",
+    "Em até 10x de R$ 58,50 sem juros",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "STORY",
+   "produto": "LEGO Botanicals Buquê de Girassóis 11502",
+   "loja": "Loja oficial LEGO no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_619409-MLA106592350390_022026-O.jpg",
+   "preco_normal": 449.99,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo conjunto, lido em 31/12",
+   "preco_hoje": 316.15,
+   "lido_em": "2026-12-31T17:09:00-03:00",
+   "queda_pct": 30,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/1YMv3no",
+   "link_de_afiliado": true,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "STORY",
+   "produto": "Mochila para notebook 15 polegadas Xtrem Cleveland 4XT",
+   "loja": "Loja oficial Samsonite no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_902390-MLA99529809288_122025-O.jpg",
+   "preco_normal": 319.0,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesma mochila, lido em 31/12",
+   "preco_hoje": 198.67,
+   "lido_em": "2026-12-31T17:09:00-03:00",
+   "queda_pct": 38,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/2awAhyp",
+   "link_de_afiliado": true,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Em até 6x de R$ 33,11 sem juros",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "STORY",
+   "produto": "Batom líquido mate O Boticário Make B. Exotic Rose, 5 ml",
+   "loja": "Loja oficial O Boticário no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_758062-MLA113989549684_072026-O.jpg",
+   "preco_normal": 79.9,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo batom, lido em 31/12",
+   "preco_hoje": 39.9,
+   "lido_em": "2026-12-31T17:09:00-03:00",
+   "queda_pct": 50,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/1fnW7B7",
+   "link_de_afiliado": true,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Entrega demorada: previsão de 19 a 21/01 na nossa consulta",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  },
+  {
+   "uso": "RESERVA",
+   "produto": "Base em pó mineral O Boticário Make B., cor 20, 5,5 g",
+   "loja": "Loja oficial O Boticário no Mercado Livre",
+   "foto": "https://http2.mlstatic.com/D_NQ_NP_750346-MLA84850504213_052025-O.jpg",
+   "preco_normal": 148.88,
+   "origem_preco_normal": "outro vendedor no Mercado Livre, mesma base e mesma cor, lido em 31/12",
+   "preco_hoje": 84.9,
+   "lido_em": "2026-12-31T17:09:00-03:00",
+   "queda_pct": 43,
+   "cupom": null,
+   "preco_com_cupom": null,
+   "link": "https://meli.la/1bQMLDF",
+   "link_de_afiliado": true,
+   "vale_ate": null,
+   "avisos_arte": [
+    "Entrega demorada: previsão de 19 a 21/01 na nossa consulta",
+    "Em até 3x de R$ 28,30 sem juros",
+    "Prazo e valor da entrega: conferir no CEP",
+    "Não escrever \"menor preço\""
+   ],
+   "texto_final": "#ad · Indicação Radar"
+  }
+ ]
 }
