@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T21:23-03:00",
+ "atualizado": "2026-12-30T22:19-03:00",
  "ofertas": [
   {
    "id": "amazon:B0H77W3H3C",
@@ -16,17 +16,17 @@
    "loja": "Amazon"
   },
   {
-   "id": "amazon:B0HMDDZ7BN",
-   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon ex",
+   "id": "amazon:B0HMDJB39F",
+   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
    "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 109.06,
+   "hoje": 109.54,
    "sugerido": 115.99,
    "abaixo": true,
-   "link": "https://www.amazon.com.br/dp/B0HMDDZ7BN",
-   "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
+   "link": "https://www.amazon.com.br/dp/B0HMDJB39F",
+   "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
    "ultima": false,
    "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-30T16:01:43",
+   "visto": "2026-12-30T21:41:45",
    "loja": "Amazon"
   },
   {
@@ -44,6 +44,20 @@
    "loja": "Amazon"
   },
   {
+   "id": "amazon:B0HMDDZ7BN",
+   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon ex",
+   "tipo": "Baralho Espeon/Umbreon",
+   "hoje": 114.9,
+   "sugerido": 115.99,
+   "abaixo": true,
+   "link": "https://www.amazon.com.br/dp/B0HMDDZ7BN",
+   "img": "https://m.media-amazon.com/images/I/91B9szLZSVL._AC_UL320_.jpg",
+   "ultima": false,
+   "desde": "2026-12-24T01:56:30",
+   "visto": "2026-12-30T21:41:45",
+   "loja": "Amazon"
+  },
+  {
    "id": "mlpoke:MLBU5565857467",
    "t": "Lata Pokémon Umbreon 2026 Celebração De 30 Anos Português",
    "tipo": "Minilata",
@@ -55,20 +69,6 @@
    "ultima": false,
    "desde": "2026-12-24T03:36:37",
    "loja": "Loja Oficial Pokémon · Mercado Livre"
-  },
-  {
-   "id": "amazon:B0HMDJB39F",
-   "t": "Pokémon Celebração de 30 anos – Baralho de Batalha Espeon ex",
-   "tipo": "Baralho Espeon/Umbreon",
-   "hoje": 115.99,
-   "sugerido": 115.99,
-   "abaixo": false,
-   "link": "https://www.amazon.com.br/dp/B0HMDJB39F",
-   "img": "https://m.media-amazon.com/images/I/91ZGkYBbjsL._AC_UL320_.jpg",
-   "ultima": false,
-   "desde": "2026-12-24T01:56:30",
-   "visto": "2026-12-30T16:01:43",
-   "loja": "Amazon"
   }
  ]
 }
