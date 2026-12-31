@@ -1,102 +1,12 @@
 {
- "entrega_id": "2026-12-30-16h",
+ "entrega_id": "2026-12-30-22h",
  "dia": "2026-12-30",
- "horario": "16h",
- "publicado_em": "2026-12-30T16:01:04-03:00",
- "nao_postar_depois_de": "2026-12-30T18:00:00-03:00",
- "tem_oferta": true,
+ "horario": "22h",
+ "publicado_em": "2026-12-30T22:06:05-03:00",
+ "nao_postar_depois_de": "2026-12-31T00:00:00-03:00",
+ "tem_oferta": false,
  "avisos": [
-  "Conferir se o preço ainda é o mesmo antes de postar"
+  "Sem oferta verificada neste horário: não postar oferta às 22h"
  ],
- "ofertas": [
-  {
-   "uso": "FEED",
-   "produto": "LEGO Ideas Lontras Marinhas Flutuantes 21366, 1.234 peças",
-   "loja": "Loja oficial LEGO no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_804709-MLA107242641611_022026-O.jpg",
-   "preco_normal": 879.0,
-   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo conjunto 21366, lido em 30/12",
-   "preco_hoje": 582.9,
-   "lido_em": "2026-12-30T16:00:00-03:00",
-   "queda_pct": 34,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/2Tu7fJT",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Em até 10x de R$ 58,29 sem juros",
-    "Prazo e valor da entrega: conferir no CEP",
-    "Não escrever \"menor preço\""
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "STORY",
-   "produto": "Tênis feminino Puma Karmen SD BDP, cor bege (Toasted Almond)",
-   "loja": "Loja oficial Puma no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_715846-MLB114031592550_072026-O.jpg",
-   "preco_normal": 262.9,
-   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo modelo de tênis, lido em 30/12",
-   "preco_hoje": 172.79,
-   "lido_em": "2026-12-30T16:00:00-03:00",
-   "queda_pct": 34,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/198YVSb",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Preço no Pix (R$ 215,99 em até 6x sem juros no cartão)",
-    "Escolher o tamanho na página (34 a 39); quem comprou diz que a forma é pequena",
-    "Prazo e valor da entrega: conferir no CEP",
-    "Não escrever \"menor preço\""
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "STORY",
-   "produto": "Fone de ouvido aberto JBL Sense Pro, sem fio",
-   "loja": "Loja oficial JBL no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_731417-MLA106731385806_022026-O.jpg",
-   "preco_normal": 809.1,
-   "origem_preco_normal": "loja oficial JBL no site da Fast Shop, mesmo fone, lido em 30/12",
-   "preco_hoje": 598.75,
-   "lido_em": "2026-12-30T16:00:00-03:00",
-   "queda_pct": 26,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/2KG77ZM",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Em até 10x de R$ 59,88 sem juros",
-    "Prazo e valor da entrega: conferir no CEP",
-    "Não escrever \"menor preço\""
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  },
-  {
-   "uso": "RESERVA",
-   "produto": "LEGO One Piece Dorry vs. Brogy 75644, 733 peças",
-   "loja": "Loja oficial LEGO no Mercado Livre",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_903412-MLA116199982455_082026-O.jpg",
-   "preco_normal": 537.03,
-   "origem_preco_normal": "outro vendedor no Mercado Livre, mesmo conjunto 75644, lido em 30/12",
-   "preco_hoje": 417.38,
-   "lido_em": "2026-12-30T16:00:00-03:00",
-   "queda_pct": 22,
-   "cupom": null,
-   "preco_com_cupom": null,
-   "link": "https://meli.la/1GYACLv",
-   "link_de_afiliado": true,
-   "vale_ate": null,
-   "avisos_arte": [
-    "Em até 8x de R$ 52,17 sem juros",
-    "Prazo e valor da entrega: conferir no CEP",
-    "Não escrever \"menor preço\""
-   ],
-   "texto_final": "#ad · Indicação Radar"
-  }
- ]
+ "ofertas": []
 }
