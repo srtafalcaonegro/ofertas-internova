@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T17:13-03:00",
+ "atualizado": "2027-01-01T00:42-03:00",
  "cupons": [
   {
    "id": "14304401",
@@ -12,28 +12,28 @@
    "fim": "2027-01-16T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_706180-CBT118826171967_102026-V.webp",
-    "https://http2.mlstatic.com/D_767295-CBT115410105425_072026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_705378-CBT120266549580_112026-V.webp"
+    "https://http2.mlstatic.com/D_707722-CBT121060967562_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_713855-CBT120028117950_112026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_847896-CBT109286428078_042026-V.webp"
    ],
    "link": "https://meli.la/1QrfRf9"
   },
   {
-   "id": "14957450",
+   "id": "15018910",
    "pct": 25,
    "reais": null,
-   "nome": "Kimberly",
-   "cat": "Outros",
-   "min": 100,
+   "nome": "SBP e Casa",
+   "cat": "Casa",
+   "min": 59.9,
    "max": 40,
-   "fim": "2027-01-01T02:59:00Z",
+   "fim": "2027-01-16T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_749827-MLA99338537280_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_700377-MLA99930638257_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_702581-MLA113353702422_072026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_795685-MLA124643018827_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_782484-MLU78454334976_082024-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_880987-MLA112956839711_062026-V.webp"
    ],
-   "link": "https://meli.la/2tVWuDD"
+   "link": "https://meli.la/1BXMHKc"
   },
   {
    "id": "15107964",
@@ -48,9 +48,26 @@
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_881097-MLB88020664835_072025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_915828-MLA99971131953_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_910726-MLB101436415157_122025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_683522-MLB116360102171_082026-V.webp"
    ],
    "link": "https://meli.la/2JdP17j"
+  },
+  {
+   "id": "13177737",
+   "pct": null,
+   "reais": 400,
+   "nome": "Smartphones",
+   "cat": "Eletrônicos",
+   "min": 2000,
+   "max": 400,
+   "fim": "2027-01-11T02:59:00Z",
+   "esgotando": false,
+   "imgs": [
+    "https://http2.mlstatic.com/D_NQ_NP_972552-MLA114324872016_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_811717-MLA114373005846_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_661759-MLA115726363019_082026-V.webp"
+   ],
+   "link": "https://meli.la/2boGyBa"
   },
   {
    "id": "13265663",
@@ -63,28 +80,11 @@
    "fim": "2027-02-01T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_891224-MLB82597966042_032025-V.webp",
+    "https://http2.mlstatic.com/D_850683-MLB83004675017_032025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_725336-MLA92599077697_092025-V.webp",
     "https://http2.mlstatic.com/D_NQ_NP_765696-MLB113634516808_072026-V.webp"
    ],
    "link": "https://meli.la/1fP8ktf"
-  },
-  {
-   "id": "13979851",
-   "pct": 20,
-   "reais": null,
-   "nome": "Casa",
-   "cat": "Casa",
-   "min": 69.9,
-   "max": 15,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": false,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_687107-MLA99583660338_122025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_949687-MLA107423093255_022026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_650258-MLA110387251743_042026-V.webp"
-   ],
-   "link": "https://meli.la/2C9BZJM"
   },
   {
    "id": "14968770",
@@ -97,9 +97,9 @@
    "fim": "2027-01-07T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_729030-MLB110741538165_042026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_847290-MLA84645970823_052025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_868463-MLB112404322515_052026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_683522-MLB116360102171_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_884470-MLA104120120270_012026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_674741-MLB121009396992_112026-V.webp"
    ],
    "link": "https://meli.la/2GLukeo"
   },
@@ -116,26 +116,26 @@
    "imgs": [
     "https://http2.mlstatic.com/D_NQ_NP_834245-MLA84848492011_052025-V.webp",
     "https://http2.mlstatic.com/D_941452-MLB116750697254_092026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_691217-MLA80100764319_102024-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_907760-MLB88508449749_072025-V.webp"
    ],
    "link": "https://meli.la/2QkUF3y"
   },
   {
-   "id": "16025114",
+   "id": "16079911",
    "pct": 20,
    "reais": null,
-   "nome": "Eucerin",
-   "cat": "Beleza",
-   "min": 249.9,
+   "nome": "Pepsico",
+   "cat": "Mercado",
+   "min": 25,
    "max": 100,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
+   "fim": "2027-01-16T02:59:00Z",
+   "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_771909-MLA103879690815_012026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_807665-MLA118420713816_102026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_676000-MLA113665890219_062026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_900618-MLA96130453179_102025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_653908-MLA95693900768_102025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_969220-MLU74545517797_022024-V.webp"
    ],
-   "link": "https://meli.la/2FUbZfL"
+   "link": "https://meli.la/1NaFT8c"
   },
   {
    "id": "13900449",
@@ -148,62 +148,28 @@
    "fim": "2027-06-01T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_852613-MLA122591670645_112026-V.webp",
     "https://http2.mlstatic.com/D_773138-MLB122981722285_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_692222-MLB82403235469_022025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_888609-MLB114902111658_082026-V.webp",
+    "https://http2.mlstatic.com/D_953858-MLB119729693557_102026-V.webp"
    ],
    "link": "https://meli.la/2DBayKd"
   },
   {
-   "id": "14956518",
+   "id": "16080084",
    "pct": 15,
    "reais": null,
-   "nome": "Vichy",
+   "nome": "Amobeleza (loja oficial)",
    "cat": "Beleza",
-   "min": 299.9,
+   "min": 40,
    "max": 100,
-   "fim": "2027-01-01T02:59:00Z",
+   "fim": "2027-01-29T02:59:59Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_681583-MLA117488015255_092026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_838708-MLA112067051129_052026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_880060-MLA99931287339_112025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_760106-MLB122835435694_122026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_837715-MLA108921341386_032026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_832949-MLA92706133663_092025-V.webp"
    ],
-   "link": "https://meli.la/1hQdF3v"
-  },
-  {
-   "id": "16024273",
-   "pct": 15,
-   "reais": null,
-   "nome": "NIVEA",
-   "cat": "Beleza",
-   "min": 9.9,
-   "max": 100,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_959443-MLA93494140268_102025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_982873-MLA99444295660_112025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_820273-MLA99338537194_112025-V.webp"
-   ],
-   "link": "https://meli.la/1qZswJQ"
-  },
-  {
-   "id": "14221127",
-   "pct": null,
-   "reais": 400,
-   "nome": "Informática",
-   "cat": "Informática",
-   "min": 2999,
-   "max": 400,
-   "fim": "2027-01-01T02:00:00Z",
-   "esgotando": true,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_917273-MLA120941381107_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_987739-MLA119181907710_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_945754-MLA119184315516_112026-V.webp"
-   ],
-   "link": "https://meli.la/1ZSbsk8"
+   "link": "https://meli.la/1sdoerv"
   },
   {
    "id": "14284461",
@@ -216,96 +182,45 @@
    "fim": "2027-01-07T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_654287-MLB114538702616_082026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_994655-MLA99700955240_122025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_890476-MLB117058714782_102026-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_750095-MLB119277541153_102026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_991263-MLA108656137516_032026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_704901-MLB112322895942_062026-V.webp"
    ],
    "link": "https://meli.la/1P7qppY"
   },
   {
-   "id": "14106839",
-   "pct": null,
-   "reais": 80,
-   "nome": "Móveis para casa",
-   "cat": "Casa",
-   "min": 700,
-   "max": 80,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_801689-MLA120019638008_112026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_635410-MLA117251321810_102026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_760892-MLA117525778393_092026-V.webp"
-   ],
-   "link": "https://meli.la/1Vi6jDg"
-  },
-  {
-   "id": "14106987",
-   "pct": null,
-   "reais": 120,
-   "nome": "Móveis para casa",
-   "cat": "Casa",
-   "min": 1100,
-   "max": 120,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_641320-MLB115591748554_092026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_627643-MLA113066560050_072026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_844647-MLA117825799183_092026-V.webp"
-   ],
-   "link": "https://meli.la/25TNTHa"
-  },
-  {
-   "id": "13305789",
+   "id": "14392297",
    "pct": 10,
    "reais": null,
-   "nome": "Maquininhas",
+   "nome": "Skaiky (loja oficial)",
    "cat": "Eletrônicos",
-   "min": 85,
-   "max": 50,
-   "fim": "2027-01-01T02:59:00Z",
-   "esgotando": true,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_742403-MLB122884023669_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_996250-MLB121086978272_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_853760-MLA121086284544_122026-V.webp"
-   ],
-   "link": "https://meli.la/22X14Z7"
-  },
-  {
-   "id": "15018306",
-   "pct": 10,
-   "reais": null,
-   "nome": "Nutella",
-   "cat": "Mercado",
-   "min": 85,
+   "min": 100,
    "max": 10,
-   "fim": "2027-01-01T02:59:00Z",
+   "fim": "2027-01-14T02:59:59Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_963576-MLA121994477586_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_997412-MLA124308635989_122026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_838155-MLA98633999593_112025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_635073-MLA114997587922_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_630610-MLA115301444778_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_920694-MLA115352637576_082026-V.webp"
    ],
-   "link": "https://meli.la/2ATeo1u"
+   "link": "https://meli.la/2vJxBLZ"
   },
   {
-   "id": "15035920",
+   "id": "16001675",
    "pct": 10,
    "reais": null,
-   "nome": "Danone",
-   "cat": "Outros",
-   "min": 159.9,
-   "max": 50,
-   "fim": "2027-01-01T02:59:00Z",
+   "nome": "Moda",
+   "cat": "Moda",
+   "min": 149,
+   "max": 20,
+   "fim": "2027-01-07T02:59:00Z",
    "esgotando": false,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_953528-MLA112540456984_062026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_831456-MLA87178867338_072025-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_927202-MLB52525201098_112022-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_820373-MLB114582572790_082026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_817899-MLB113727208590_072026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_727942-MLB119445577881_102026-V.webp"
    ],
-   "link": "https://meli.la/25LC8F7"
+   "link": "https://meli.la/31XTThp"
   },
   {
    "id": "13682998",
@@ -318,28 +233,11 @@
    "fim": "2027-02-01T02:59:00Z",
    "esgotando": true,
    "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_646042-MLB117878850245_092026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_759742-MLB106677130827_022026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_725336-MLA92599077697_092025-V.webp"
+    "https://http2.mlstatic.com/D_NQ_NP_828819-MLA99336791352_112025-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_608706-MLB117878381087_092026-V.webp",
+    "https://http2.mlstatic.com/D_NQ_NP_759742-MLB106677130827_022026-V.webp"
    ],
    "link": "https://meli.la/1gT7gj1"
-  },
-  {
-   "id": "14272943",
-   "pct": null,
-   "reais": 100,
-   "nome": "Dorel (loja oficial)",
-   "cat": "Brinquedos e bebê",
-   "min": 2000,
-   "max": 100,
-   "fim": "2027-01-01T02:59:59Z",
-   "esgotando": false,
-   "imgs": [
-    "https://http2.mlstatic.com/D_NQ_NP_641865-MLA115990871161_082026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_831116-MLA113072904936_072026-V.webp",
-    "https://http2.mlstatic.com/D_NQ_NP_963506-MLA99547392476_122025-V.webp"
-   ],
-   "link": "https://meli.la/2p4sWUr"
   }
  ]
 }
